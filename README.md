@@ -33,12 +33,16 @@ With Docker and Harbor 0.27.0 installed, try the reference solution first:
 harbor run -p harbor-tasks/swegym/swe-gym--bokeh__bokeh-13289 -a oracle
 ```
 
-To run Codex with the matching draft skill, supply your model and API credentials separately:
+To run Codex with the matching draft skill and xhigh reasoning effort, supply your model ID and API credentials separately:
 
 ```bash
 harbor run -p harbor-tasks/swegym/swe-gym--bokeh__bokeh-13289 \
-  -a codex -m YOUR_MODEL_ID --skill skills/coding-bugfix-v0
+  -a codex -m YOUR_MODEL_ID \
+  --ak reasoning_effort=xhigh \
+  --skill skills/coding-bugfix-v0
 ```
+
+Replace `YOUR_MODEL_ID` with the actual model identifier accepted by your API provider. `--ak reasoning_effort=xhigh` configures the Codex agent's reasoning effort; the selected model and provider must support that setting. Use the same agent, model, reasoning effort, and initial skill version across comparable runs.
 
 These commands have not yet been validated on a Docker host. Verify reference and unchanged-input runs before treating any task as ready.
 
