@@ -1,0 +1,34 @@
+{
+  "task_id": "terminal-bench-1--npm-conflict-resolution",
+  "source_id": "npm-conflict-resolution",
+  "source_commit": "d28711d0da2675d0bb1d56de45ae5df6082438a3",
+  "harbor_mapper_commit": "fc5ab8eb8466df650614aba27e0516d52c20212e",
+  "initial_skill_id": "coding-build-env-v0",
+  "changes": [
+    "reward_wrapper_preserves_upstream_exit_status",
+    "junit_result_logging_only"
+  ],
+  "test_assertions_changed": false,
+  "runtime_validation": "not_run",
+  "network_status": "upstream_network_dependencies_retained_not_offline_ready",
+  "source_files": {
+    "docker-compose.yaml": "34647d3aa02cdec5c5d8b5f86ef203ad978f208fc5d8a7a0551b31993014d3e5",
+    "Dockerfile": "5b8e397566a70eaaf51cc99af8c0e2618fac401a1b4bc04aa04d3e4f79680b81",
+    "run-tests.sh": "e3fa70b2e05352d86f15b5f3676c8d4a3bf8d35320b9706f45f63c7d631bd04d",
+    "solution.sh": "0795b1283e414a1cd35943e6ba02b97488ba9ce7303a0d7000596990921204bc",
+    "task.yaml": "b668bc9a4ef49f8823d41ebb50f47160356e033431b22dd9b9adb563d2028167",
+    "client/Dockerfile": "8b99e75cd1f87e9e7416dfeb2b396d75fdcafc3f6d4b92d5722fbe7f17430888",
+    "tests/test_outputs.py": "fec0b4cd3fbaeb317010747889229ac7a28b5b720fb9ce7ba17fd9d231c9c592",
+    "client/task-deps/package.json": "249824acc6c9bd4a3b26f3c6da69c53ebcc3f64463521f7902de9d286f92e83f"
+  },
+  "generated_files": {
+    "instruction.md": "8d6fd5e568942c6c046bb22e6cc88107031414605f066735fc59aa90b0327abe",
+    "task.toml": "7e808252a55e612f97ee96b4c0f4f69efa98cce34ea73724db982173e39a030f",
+    "environment/Dockerfile": "5b8e397566a70eaaf51cc99af8c0e2618fac401a1b4bc04aa04d3e4f79680b81",
+    "solution/solve.sh": "0795b1283e414a1cd35943e6ba02b97488ba9ce7303a0d7000596990921204bc",
+    "tests/test.sh": "8f57544a4916774b6f3b5b78db23578d5a4696619f237dbe6e9cf90fc8c720ee",
+    "tests/test_outputs.py": "fec0b4cd3fbaeb317010747889229ac7a28b5b720fb9ce7ba17fd9d231c9c592",
+    "tests/upstream-run-tests.sh": "5a01a86c21f9e36ce8bb82ec0be64af2f7aae72e7750bb388a0837a2f27e21c3",
+    "environment/task-deps/package.json": "249824acc6c9bd4a3b26f3c6da69c53ebcc3f64463521f7902de9d286f92e83f"
+  }
+}

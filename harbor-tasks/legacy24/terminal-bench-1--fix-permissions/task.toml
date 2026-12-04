@@ -1,0 +1,48 @@
+schema_version = "1.4"
+artifacts = []
+
+[task]
+name = "rsi/terminal-bench-1--fix-permissions"
+version = "0.1.0"
+description = "修复已有脚本的执行权限，使脚本可正常运行"
+authors = []
+keywords = [ "coding", "build-env", "legacy-migration",]
+
+[metadata]
+author_name = "Alex Shaw"
+author_email = "unknown"
+difficulty = "easy"
+category = "system-administration"
+tags = [ "file-operations", "system",]
+rsi_task_id = "terminal-bench-1--fix-permissions"
+rsi_source_id = "fix-permissions"
+rsi_source_commit = "d28711d0da2675d0bb1d56de45ae5df6082438a3"
+rsi_category = "build_env"
+rsi_initial_skill_id = "coding-build-env-v0"
+rsi_split = "train"
+migration_status = "converted_not_runtime_verified"
+
+[verifier]
+timeout_sec = 180.0
+user = "root"
+environment_mode = "shared"
+collect = []
+
+[verifier.env]
+
+[agent]
+timeout_sec = 900.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 3600.0
+os = "linux"
+cpus = 2
+memory_mb = 4096
+storage_mb = 20480
+gpus = 0
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

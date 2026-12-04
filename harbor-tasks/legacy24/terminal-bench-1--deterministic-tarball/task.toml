@@ -1,0 +1,50 @@
+schema_version = "1.4"
+artifacts = []
+
+[task]
+name = "rsi/terminal-bench-1--deterministic-tarball"
+version = "0.1.0"
+description = "制作构建脚本，规范权限、时间和文本并产出可重复的 tar.zst 发布包"
+authors = []
+keywords = [ "coding", "build-env", "legacy-migration",]
+
+[metadata]
+author_name = "Jiaming"
+author_email = "jh7453@bu.edu"
+difficulty = "medium"
+category = "reproducible-builds"
+tags = [ "reproducible-builds", "deterministic-packaging", "tar", "zstd", "file-operations", "text-processing", "binary-detection", "performance-optimization", "security", "line-endings", "metadata-normalization",]
+expert_time_estimate_min = 180.0
+junior_time_estimate_min = 360.0
+rsi_task_id = "terminal-bench-1--deterministic-tarball"
+rsi_source_id = "deterministic-tarball"
+rsi_source_commit = "d28711d0da2675d0bb1d56de45ae5df6082438a3"
+rsi_category = "build_env"
+rsi_initial_skill_id = "coding-build-env-v0"
+rsi_split = "test"
+migration_status = "converted_not_runtime_verified"
+
+[verifier]
+timeout_sec = 180.0
+user = "root"
+environment_mode = "shared"
+collect = []
+
+[verifier.env]
+
+[agent]
+timeout_sec = 900.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 3600.0
+os = "linux"
+cpus = 2
+memory_mb = 4096
+storage_mb = 20480
+gpus = 0
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

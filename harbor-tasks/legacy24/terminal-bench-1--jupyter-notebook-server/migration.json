@@ -1,0 +1,31 @@
+{
+  "task_id": "terminal-bench-1--jupyter-notebook-server",
+  "source_id": "jupyter-notebook-server",
+  "source_commit": "d28711d0da2675d0bb1d56de45ae5df6082438a3",
+  "harbor_mapper_commit": "fc5ab8eb8466df650614aba27e0516d52c20212e",
+  "initial_skill_id": "coding-build-env-v0",
+  "changes": [
+    "reward_wrapper_preserves_upstream_exit_status",
+    "junit_result_logging_only"
+  ],
+  "test_assertions_changed": false,
+  "runtime_validation": "not_run",
+  "network_status": "upstream_network_dependencies_retained_not_offline_ready",
+  "source_files": {
+    "docker-compose.yaml": "14fdb86e9a0bb3ba90871ddc8369a751dac7dda6886bc1a5c54ebe3825e99839",
+    "Dockerfile": "66f04e9f63b1174ee197bb463ecba62e67ed30315c0484f6c9418a1ba7c63cca",
+    "run-tests.sh": "b6293ad9637e4a698d4b747a5770d604a2b5195d45e23c34ad62161d2efc73db",
+    "solution.sh": "3fb9a5b00d5106eb647d20e6d9fa0b707848bf36dfdebd87d8ae35ccc6f71b14",
+    "task.yaml": "2b343585a5331e3187880c18e03fcf7d7d2989a4f219d25863327679185c275a",
+    "tests/test_outputs.py": "0833b4dc162e7cdd888482d7fef649f7c1095fb6a609869e98163cf25379cb4b"
+  },
+  "generated_files": {
+    "instruction.md": "5b1c429241bf421b23153fe86e260db16631c0cefc913f87bc7d1bbdb6982307",
+    "task.toml": "22c900a6c6f1e76ee21b7b2faeadf2c6f35ae17b2b479c97ec06e31e0847a107",
+    "environment/Dockerfile": "aa3c96b757475184b1d46be96adf2537f19dcd0bf024a9fad52b398fd836ff90",
+    "solution/solve.sh": "3fb9a5b00d5106eb647d20e6d9fa0b707848bf36dfdebd87d8ae35ccc6f71b14",
+    "tests/test.sh": "8f57544a4916774b6f3b5b78db23578d5a4696619f237dbe6e9cf90fc8c720ee",
+    "tests/test_outputs.py": "0833b4dc162e7cdd888482d7fef649f7c1095fb6a609869e98163cf25379cb4b",
+    "tests/upstream-run-tests.sh": "0d33074e3f5daf1b83fc69d58ce1a84a7f8c9138036343661e457330e0803886"
+  }
+}

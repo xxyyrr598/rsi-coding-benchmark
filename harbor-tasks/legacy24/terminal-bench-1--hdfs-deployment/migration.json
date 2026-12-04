@@ -1,0 +1,31 @@
+{
+  "task_id": "terminal-bench-1--hdfs-deployment",
+  "source_id": "hdfs-deployment",
+  "source_commit": "d28711d0da2675d0bb1d56de45ae5df6082438a3",
+  "harbor_mapper_commit": "fc5ab8eb8466df650614aba27e0516d52c20212e",
+  "initial_skill_id": "coding-build-env-v0",
+  "changes": [
+    "reward_wrapper_preserves_upstream_exit_status",
+    "junit_result_logging_only"
+  ],
+  "test_assertions_changed": false,
+  "runtime_validation": "not_run",
+  "network_status": "upstream_network_dependencies_retained_not_offline_ready",
+  "source_files": {
+    "docker-compose.yaml": "1565ff033c795bc49fc8c852a832964856a766fd2d3044f212aa05fe8c980b90",
+    "Dockerfile": "7a5958db2b38560609b7d7938627bf309cfe2e0253c1038dfa03176c485f1be9",
+    "run-tests.sh": "06fb8cbc225c655a1147799d30d87666321b0772c61fb1f6bb3427658e2401d6",
+    "solution.sh": "382710fbd9dcaf1c0ad75549e96cb0b4845b578583db8b7e8d514c66b1bcca51",
+    "task.yaml": "42f6fe59d246c82c845532b749165d917b9631d3865f6bd9b200b2990d0136e7",
+    "tests/test_outputs.py": "ca698f58a74b569a252a3a00f23c55ed3a88db27e24cb2f4b872296f0c777aa9"
+  },
+  "generated_files": {
+    "instruction.md": "3ec7bb166a9a04bb5f6dff416006b487c3b2833b204a20cfa3020e983979323f",
+    "task.toml": "ae785518f89c8043b33364a0edf1c0e4bcfeb709a905726b4495a1ce6e097632",
+    "environment/Dockerfile": "14b8e2ac0ca737f4381208b09d239cf690e3eebbc7e868f4366abfa5e8ec7206",
+    "solution/solve.sh": "382710fbd9dcaf1c0ad75549e96cb0b4845b578583db8b7e8d514c66b1bcca51",
+    "tests/test.sh": "8f57544a4916774b6f3b5b78db23578d5a4696619f237dbe6e9cf90fc8c720ee",
+    "tests/test_outputs.py": "ca698f58a74b569a252a3a00f23c55ed3a88db27e24cb2f4b872296f0c777aa9",
+    "tests/upstream-run-tests.sh": "da09f0a44d9df010b606001efe407df4b72861fa490d526d6865cf957640b80b"
+  }
+}

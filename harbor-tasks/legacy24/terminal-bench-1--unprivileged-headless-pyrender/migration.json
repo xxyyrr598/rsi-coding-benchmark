@@ -1,0 +1,37 @@
+{
+  "task_id": "terminal-bench-1--unprivileged-headless-pyrender",
+  "source_id": "unprivileged-headless-pyrender",
+  "source_commit": "d28711d0da2675d0bb1d56de45ae5df6082438a3",
+  "harbor_mapper_commit": "fc5ab8eb8466df650614aba27e0516d52c20212e",
+  "initial_skill_id": "coding-build-env-v0",
+  "changes": [
+    "reward_wrapper_preserves_upstream_exit_status",
+    "junit_result_logging_only"
+  ],
+  "test_assertions_changed": false,
+  "runtime_validation": "not_run",
+  "network_status": "upstream_network_dependencies_retained_not_offline_ready",
+  "source_files": {
+    "docker-compose.yaml": "3b3b5627e22229debb2fdf84f343a5f8117b0a96576dae8e158d482f8aa27e2b",
+    "Dockerfile": "47dcea2b0cef8321320b99fc8b809085c622baa079cd70e80d8b5cedd0e9353e",
+    "duck.py": "ed8b8f24fa3abb23de7f27d327d91baff78165f884091fb0bf1fa9c6d252f2de",
+    "run-tests.sh": "6271d2ee672b1c418adef6d27d612c4c788e3426123b14b752f73e12bb561d92",
+    "solution.sh": "cca257703adf9bf1062b99e7185e24c74af54d0a15c963a04135802f7b8deba4",
+    "task.yaml": "c338c92aafddeefb616d12b68851e9af4b8dca05d3f71bf92ee3315ca4703b11",
+    "tests/duck_depth_map.png": "ca90f705247c9a9fccfb5b2d93bed52927c9d89cd5b6961b412609183be5d4f8",
+    "tests/rendered_duck.png": "a670743935f404c69289eab1866ad19c2ccceba5c131e61e57f7761425136a78",
+    "tests/test_outputs.py": "8d7d427688e8cc1c9a22b07c63958caba7090ae700f4dbc123d08a714c31ffbc"
+  },
+  "generated_files": {
+    "instruction.md": "189f828ebd24f326d5fc95761ee81aac8c7103fb98832f6c7120b234507ab659",
+    "task.toml": "8a873d6191bcace480da70665a6a1ee49595e1139c1ad7b93a83b35883864524",
+    "environment/Dockerfile": "e43fa3e84db77ece6d05a09bb2966ce02f0a9542cc0ffd70f9de5c7872448e5e",
+    "environment/duck.py": "ed8b8f24fa3abb23de7f27d327d91baff78165f884091fb0bf1fa9c6d252f2de",
+    "solution/solve.sh": "cca257703adf9bf1062b99e7185e24c74af54d0a15c963a04135802f7b8deba4",
+    "tests/duck_depth_map.png": "ca90f705247c9a9fccfb5b2d93bed52927c9d89cd5b6961b412609183be5d4f8",
+    "tests/rendered_duck.png": "a670743935f404c69289eab1866ad19c2ccceba5c131e61e57f7761425136a78",
+    "tests/test.sh": "8f57544a4916774b6f3b5b78db23578d5a4696619f237dbe6e9cf90fc8c720ee",
+    "tests/test_outputs.py": "8d7d427688e8cc1c9a22b07c63958caba7090ae700f4dbc123d08a714c31ffbc",
+    "tests/upstream-run-tests.sh": "609f37a3a0d7713201aad9f8e09ce459afd16357bff8835c4409e2f8f89c111b"
+  }
+}

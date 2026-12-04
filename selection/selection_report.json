@@ -1,0 +1,145 @@
+{
+  "revision": 3,
+  "total": 200,
+  "sources": {
+    "swe-bench-live": 90,
+    "swe-gym": 70,
+    "terminal-bench-1-snapshot": 24,
+    "terminal-bench-2.1": 16
+  },
+  "categories": {
+    "缺陷修复": 80,
+    "构建与环境配置": 40,
+    "功能开发与任务实现": 80
+  },
+  "splits": {
+    "test": 100,
+    "train": 100
+  },
+  "category_split_counts": {
+    "缺陷修复/test": 40,
+    "缺陷修复/train": 40,
+    "构建与环境配置/test": 20,
+    "构建与环境配置/train": 20,
+    "功能开发与任务实现/train": 40,
+    "功能开发与任务实现/test": 40
+  },
+  "source_split_counts": {
+    "swe-bench-live/test": 45,
+    "swe-bench-live/train": 45,
+    "swe-gym/test": 35,
+    "swe-gym/train": 35,
+    "terminal-bench-1-snapshot/test": 12,
+    "terminal-bench-1-snapshot/train": 12,
+    "terminal-bench-2.1/test": 8,
+    "terminal-bench-2.1/train": 8
+  },
+  "source_dataset_counts": {
+    "SWE-bench-Live/SWE-bench-Live": 90,
+    "SWE-Gym/SWE-Gym-Lite": 45,
+    "harbor-framework/terminal-bench-1 repository snapshot": 24,
+    "terminal-bench/terminal-bench-2-1": 16,
+    "SWE-Gym/SWE-Gym": 25
+  },
+  "swe_repositories": 61,
+  "related_groups": [
+    {
+      "ids": [
+        "koxudaxi__datamodel-code-generator-2259",
+        "koxudaxi__datamodel-code-generator-2260"
+      ],
+      "split": "test"
+    },
+    {
+      "ids": [
+        "build-initramfs-qemu",
+        "build-linux-kernel-qemu",
+        "build-tcc-qemu",
+        "qemu-alpine-ssh",
+        "qemu-startup"
+      ],
+      "split": "train"
+    },
+    {
+      "ids": [
+        "build-stp",
+        "install-klee-minimal"
+      ],
+      "split": "test"
+    },
+    {
+      "ids": [
+        "configure-git-webserver",
+        "git-multibranch"
+      ],
+      "split": "test"
+    },
+    {
+      "ids": [
+        "fix-git",
+        "git-leak-recovery"
+      ],
+      "split": "test"
+    },
+    {
+      "ids": [
+        "instructlab__instructlab-2927",
+        "instructlab__instructlab-3125"
+      ],
+      "split": "train"
+    },
+    {
+      "ids": [
+        "python__mypy-14682",
+        "python__mypy-15271"
+      ],
+      "split": "train"
+    },
+    {
+      "ids": [
+        "falconry__falcon-2426",
+        "falconry__falcon-2450"
+      ],
+      "split": "train"
+    }
+  ],
+  "risk_counts": {
+    "runtime_not_verified": 200,
+    "git_answer_leak_cleanup_required": 160,
+    "large_upstream_regression_list": 34,
+    "inspect_network_mocking": 26,
+    "harbor_runtime_validation_pending": 24,
+    "publication_release_not_checked": 24,
+    "task_dependency_prefetch_required": 24,
+    "verifier_dependency_prefetch_required": 40,
+    "native_scientific_dependencies_review": 1,
+    "vm_boot_runtime_review": 2,
+    "kernel_build_runtime_review": 1,
+    "cpu_only_resolution_needs_review": 1,
+    "large_dependency_cache_required": 1,
+    "timing_tolerance_needs_review": 1,
+    "configuration_only_no_slurm_cluster_required_by_prompt": 1,
+    "headless_visual_output_check": 1,
+    "long_source_build_risk": 1,
+    "prefetch_source_required": 3,
+    "prefetch_asset_required": 1,
+    "software_opengl_compatibility_review": 1,
+    "inspect_runtime_network_dependencies": 16,
+    "long_upstream_timeout": 2,
+    "high_upstream_complexity": 1,
+    "prefetch_arviz_example_dataset_required": 1,
+    "inspect_model_or_hardware_dependencies": 3,
+    "mixed_feature_and_bug_requirements": 1,
+    "platform_specific_tests_mocking_review": 1
+  },
+  "checks": {
+    "unique_200_ids": true,
+    "terminal_only_40_build_env": true,
+    "swe_only_bugfix_implementation": true,
+    "category_80_80_40": true,
+    "train_test_100_each": true,
+    "linked_groups_same_split": true,
+    "packaged_build_splits_preserved": true,
+    "runtime_checks": false
+  }
+}

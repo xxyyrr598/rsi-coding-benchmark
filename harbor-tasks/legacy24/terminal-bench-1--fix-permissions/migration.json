@@ -1,0 +1,35 @@
+{
+  "task_id": "terminal-bench-1--fix-permissions",
+  "source_id": "fix-permissions",
+  "source_commit": "d28711d0da2675d0bb1d56de45ae5df6082438a3",
+  "harbor_mapper_commit": "fc5ab8eb8466df650614aba27e0516d52c20212e",
+  "initial_skill_id": "coding-build-env-v0",
+  "changes": [
+    "ordered_solution_yaml_to_bash",
+    "reward_wrapper_preserves_upstream_exit_status",
+    "junit_result_logging_only",
+    "explicit_workdir_app"
+  ],
+  "test_assertions_changed": false,
+  "runtime_validation": "not_run",
+  "network_status": "upstream_network_dependencies_retained_not_offline_ready",
+  "source_files": {
+    "docker-compose.yaml": "14fdb86e9a0bb3ba90871ddc8369a751dac7dda6886bc1a5c54ebe3825e99839",
+    "Dockerfile": "4b2d30e9a8332d066b840ad171f24f93dc742e680b1acbfde4bec0625c59bed7",
+    "process_data.sh": "2c88798ff5e05bc391425acb1b1791806d874c82629e492360923368f21a9e59",
+    "run-tests.sh": "fd7911468d6830532c48ca5049e0f67d1dd4aecd768d1470f21efce55c81be97",
+    "solution.yaml": "c05cc4f0195ed43948e736d7b3fc80eeb8d6a3f02a51f65e770c14d0c19fcaae",
+    "task.yaml": "7e944134d7e807e22678f2eb210bea8ccd800ebff76701fc6c542e9b9405a0e1",
+    "tests/test_outputs.py": "4ea2c9adcaa9dc682ddff3f198c40e929288540201196d8dee006ff4b1be5cb8"
+  },
+  "generated_files": {
+    "instruction.md": "8720f0c940fcf96fe89f30af3c38404ae4ddbfbcb116588ac8da25d38067b774",
+    "task.toml": "34534330c17cb89bf7ced42d27c14d24d904e33d58978a153d1af6e431f7e98a",
+    "environment/Dockerfile": "491576ffd437f365d78e72ff473476e0891b3588ce2d5e31196618ad66862c67",
+    "environment/process_data.sh": "2c88798ff5e05bc391425acb1b1791806d874c82629e492360923368f21a9e59",
+    "solution/solve.sh": "b52a23d1c8e097a4552d157644e0c8b4d537239ab21581946c1642de99a475d2",
+    "tests/test.sh": "8f57544a4916774b6f3b5b78db23578d5a4696619f237dbe6e9cf90fc8c720ee",
+    "tests/test_outputs.py": "4ea2c9adcaa9dc682ddff3f198c40e929288540201196d8dee006ff4b1be5cb8",
+    "tests/upstream-run-tests.sh": "535b31a28efaf925d7a38e403dc4b8fd58e0cfe5a13e6c7f297a3e63d809e608"
+  }
+}

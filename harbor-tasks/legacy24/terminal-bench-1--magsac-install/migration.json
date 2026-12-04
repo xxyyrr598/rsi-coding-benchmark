@@ -1,0 +1,33 @@
+{
+  "task_id": "terminal-bench-1--magsac-install",
+  "source_id": "magsac-install",
+  "source_commit": "d28711d0da2675d0bb1d56de45ae5df6082438a3",
+  "harbor_mapper_commit": "fc5ab8eb8466df650614aba27e0516d52c20212e",
+  "initial_skill_id": "coding-build-env-v0",
+  "changes": [
+    "reward_wrapper_preserves_upstream_exit_status",
+    "junit_result_logging_only",
+    "explicit_workdir_app",
+    "explicit_heavy_build_resource_budget_unverified"
+  ],
+  "test_assertions_changed": false,
+  "runtime_validation": "not_run",
+  "network_status": "upstream_network_dependencies_retained_not_offline_ready",
+  "source_files": {
+    "docker-compose.yaml": "3b3b5627e22229debb2fdf84f343a5f8117b0a96576dae8e158d482f8aa27e2b",
+    "Dockerfile": "02e39690c7bc37f2201091437c125fa4cb04c0934e1189288ce0747c91b67b36",
+    "run-tests.sh": "1112b1a2159a03f082d8bdfed6eb9790218055deceba15711605eaddd5e4d046",
+    "solution.sh": "59f0174bb4f5b324c521ad17a6fa3b99947a53a92fe34e3fd6350f7841d1250e",
+    "task.yaml": "aa6fb7a41b5d958308d878221e580a545e63f4893a9db0427f9ea4d149210507",
+    "tests/test_outputs.py": "8599c0023eee5f50d575c35cd3aa622d2dce1c63850749f2a4be1f3fb4d99009"
+  },
+  "generated_files": {
+    "instruction.md": "9ecb721fb7ecfcc623b73523799e5a702fc048127cf91415665f53c892145de3",
+    "task.toml": "e1e94431e13658ee3d8c1624fb597c28e55c98fa8230f9949ac4cc7b3d616885",
+    "environment/Dockerfile": "657cef8d2e7908bdacf0c804bb2389e1d79f8b01828113fc5a2a8782cd4c61c7",
+    "solution/solve.sh": "59f0174bb4f5b324c521ad17a6fa3b99947a53a92fe34e3fd6350f7841d1250e",
+    "tests/test.sh": "8f57544a4916774b6f3b5b78db23578d5a4696619f237dbe6e9cf90fc8c720ee",
+    "tests/test_outputs.py": "8599c0023eee5f50d575c35cd3aa622d2dce1c63850749f2a4be1f3fb4d99009",
+    "tests/upstream-run-tests.sh": "ee176af955d2a9bdd7021c4f2d20ccce0ecec8fd83384e6e9352f3dc419c0e98"
+  }
+}

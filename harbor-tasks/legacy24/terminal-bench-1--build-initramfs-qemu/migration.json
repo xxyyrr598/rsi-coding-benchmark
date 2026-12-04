@@ -1,0 +1,33 @@
+{
+  "task_id": "terminal-bench-1--build-initramfs-qemu",
+  "source_id": "build-initramfs-qemu",
+  "source_commit": "d28711d0da2675d0bb1d56de45ae5df6082438a3",
+  "harbor_mapper_commit": "fc5ab8eb8466df650614aba27e0516d52c20212e",
+  "initial_skill_id": "coding-build-env-v0",
+  "changes": [
+    "reward_wrapper_preserves_upstream_exit_status",
+    "junit_result_logging_only",
+    "explicit_workdir_app",
+    "explicit_heavy_build_resource_budget_unverified"
+  ],
+  "test_assertions_changed": false,
+  "runtime_validation": "not_run",
+  "network_status": "upstream_network_dependencies_retained_not_offline_ready",
+  "source_files": {
+    "docker-compose.yaml": "14fdb86e9a0bb3ba90871ddc8369a751dac7dda6886bc1a5c54ebe3825e99839",
+    "Dockerfile": "449871b72feb49a9918a77ab3e5010d36b21dcba2913b4f8e50032b26bc05df2",
+    "run-tests.sh": "09fe45f90d447937ca432278d80664cb5fbfda4733767b986c6650515d75832e",
+    "solution.sh": "bb3771d18f420c691a004877d15cbbdddd461afec6ddc41d4e8a73131ab7e28a",
+    "task.yaml": "358fa05c27e9f1a0b5bab45172a74a18dc1ec9211da26fa7e7ba7447bf0ff217",
+    "tests/test_outputs.py": "d634968881317d261cc7264dd3f2ed154c82322c3175ff0050501c2271d506bb"
+  },
+  "generated_files": {
+    "instruction.md": "57833d12f93ffa3c3cafd45417488df3d740d53a6d547efc2ff2a8fc9122ed26",
+    "task.toml": "a59aee99a55b04a2bf98f64ee550033479e593f705c7db434bd7eab55815d115",
+    "environment/Dockerfile": "e2aa265f35bf1b2dd3f6ec32dc16a39e15b0fcb77037eeb907534c282e0a966e",
+    "solution/solve.sh": "bb3771d18f420c691a004877d15cbbdddd461afec6ddc41d4e8a73131ab7e28a",
+    "tests/test.sh": "8f57544a4916774b6f3b5b78db23578d5a4696619f237dbe6e9cf90fc8c720ee",
+    "tests/test_outputs.py": "d634968881317d261cc7264dd3f2ed154c82322c3175ff0050501c2271d506bb",
+    "tests/upstream-run-tests.sh": "b3bdc0277ab03e5ba96d1b91583c9b1b248ab0174bf79d3e687559f6c732dc76"
+  }
+}

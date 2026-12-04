@@ -1,0 +1,50 @@
+schema_version = "1.4"
+artifacts = []
+
+[task]
+name = "rsi/terminal-bench-1--magsac-install"
+version = "0.1.0"
+description = "从源码构建指定 OpenCV 和 MAGSAC，修复绑定兼容并验证安装来源"
+authors = []
+keywords = [ "coding", "build-env", "legacy-migration",]
+
+[metadata]
+author_name = "Yiqing Liang"
+author_email = "lynl7130@gmail.com"
+difficulty = "hard"
+category = "computer-vision"
+tags = [ "coding", "system", "cmake", "opencv",]
+expert_time_estimate_min = 240.0
+junior_time_estimate_min = 720.0
+rsi_task_id = "terminal-bench-1--magsac-install"
+rsi_source_id = "magsac-install"
+rsi_source_commit = "d28711d0da2675d0bb1d56de45ae5df6082438a3"
+rsi_category = "build_env"
+rsi_initial_skill_id = "coding-build-env-v0"
+rsi_split = "test"
+migration_status = "converted_not_runtime_verified"
+
+[verifier]
+timeout_sec = 180.0
+user = "root"
+environment_mode = "shared"
+collect = []
+
+[verifier.env]
+
+[agent]
+timeout_sec = 1500.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 7200.0
+os = "linux"
+cpus = 4
+memory_mb = 8192
+storage_mb = 40960
+gpus = 0
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

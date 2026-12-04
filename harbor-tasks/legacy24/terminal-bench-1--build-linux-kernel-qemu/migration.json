@@ -1,0 +1,35 @@
+{
+  "task_id": "terminal-bench-1--build-linux-kernel-qemu",
+  "source_id": "build-linux-kernel-qemu",
+  "source_commit": "d28711d0da2675d0bb1d56de45ae5df6082438a3",
+  "harbor_mapper_commit": "fc5ab8eb8466df650614aba27e0516d52c20212e",
+  "initial_skill_id": "coding-build-env-v0",
+  "changes": [
+    "reward_wrapper_preserves_upstream_exit_status",
+    "junit_result_logging_only",
+    "explicit_workdir_app",
+    "explicit_heavy_build_resource_budget_unverified"
+  ],
+  "test_assertions_changed": false,
+  "runtime_validation": "not_run",
+  "network_status": "upstream_network_dependencies_retained_not_offline_ready",
+  "source_files": {
+    "docker-compose.yaml": "14fdb86e9a0bb3ba90871ddc8369a751dac7dda6886bc1a5c54ebe3825e99839",
+    "Dockerfile": "b63d04e148cb56ebf2e803b13480e8b0d7ee41a42318eb17e142edfdec055ebe",
+    "init.sh": "40dd3a7efd59aad53052ce4b3def024265518def5bbd8d983758d0dd7444793d",
+    "run-tests.sh": "31bbb4b608120ff90f1dfc378ba54a9bbbfcbd87664e5b283601cf8a1b331730",
+    "solution.sh": "898fa066aa8f51764cb228098f54957506fb8c320e1946f7305c5ae54013e792",
+    "task.yaml": "e1c6cab454bfd68f3f9c90b326a46b1464a19e264d3493d41c1b6974e4fae725",
+    "tests/test_outputs.py": "a54b79c90c8a2e65618c517dd3fd8f51239d9615d1c5f57770a97c5e09100487"
+  },
+  "generated_files": {
+    "instruction.md": "2b25709cc23b2eafbedddd7f13378fdb3b39a7a96a18b8b4f4758c4109ff3999",
+    "task.toml": "b7bce078a183d86dd243604d3c0cb7169af2d65c0354b0b7c9d661372d8f535b",
+    "environment/Dockerfile": "7ac8f2913310eda54d3aa4016bbafaa5a9b4941b4763f9c13b6ef775f367855e",
+    "environment/init.sh": "40dd3a7efd59aad53052ce4b3def024265518def5bbd8d983758d0dd7444793d",
+    "solution/solve.sh": "898fa066aa8f51764cb228098f54957506fb8c320e1946f7305c5ae54013e792",
+    "tests/test.sh": "8f57544a4916774b6f3b5b78db23578d5a4696619f237dbe6e9cf90fc8c720ee",
+    "tests/test_outputs.py": "a54b79c90c8a2e65618c517dd3fd8f51239d9615d1c5f57770a97c5e09100487",
+    "tests/upstream-run-tests.sh": "b3bdc0277ab03e5ba96d1b91583c9b1b248ab0174bf79d3e687559f6c732dc76"
+  }
+}

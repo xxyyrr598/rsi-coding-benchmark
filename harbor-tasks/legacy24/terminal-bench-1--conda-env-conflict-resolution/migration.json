@@ -1,0 +1,40 @@
+{
+  "task_id": "terminal-bench-1--conda-env-conflict-resolution",
+  "source_id": "conda-env-conflict-resolution",
+  "source_commit": "d28711d0da2675d0bb1d56de45ae5df6082438a3",
+  "harbor_mapper_commit": "fc5ab8eb8466df650614aba27e0516d52c20212e",
+  "initial_skill_id": "coding-build-env-v0",
+  "changes": [
+    "reward_wrapper_preserves_upstream_exit_status",
+    "junit_result_logging_only",
+    "explicit_workdir_app"
+  ],
+  "test_assertions_changed": false,
+  "runtime_validation": "not_run",
+  "network_status": "upstream_network_dependencies_retained_not_offline_ready",
+  "source_files": {
+    "docker-compose.yaml": "c67f391e4c499d206ef4e7d75adfead7655e119dd0ecaf2cc0258d95cee38ddd",
+    "run-tests.sh": "c8b74d9f4ed19f03af795cc8929c3e5fe0fe92b465840d26c2868fc713c7a2e5",
+    "solution.sh": "a6d044d693388714cc6119133a7c058bb6f15c9052d96000836af65595ae3f77",
+    "task.yaml": "9fa696c897a21a80ff40562966eb63779112e91a6e9bdcb137934421407488ba",
+    "client/Dockerfile": "30ddc8b5f5681efaadb70595fbf52d8b264f5c041db7cb5cfbe81985fd58fb42",
+    "client/entrypoint.sh": "495f61971eabbf48d5968e2dd639b03ec5f2631bdf4cf48de77ad6df408416fb",
+    "tests/test_imports.py": "1af92f3176b0c00248f954ddbdc1379e66871582298b153e058d09333763c2b0",
+    "tests/test_outputs.py": "dd6b8e8a08c065414c7434be81a95bab001262dfc396b1bb14d7faa5eebeaa4d",
+    "client/task-deps/environment.yml": "5bc5ce226a15b524e51e311cc0e363fc1c778d223ae7f86631005a39e8a33909",
+    "client/task-deps/test_imports.py": "31315b575015c3eb436e9149b530645949d47b28ea2f58940d1c36996dea431f"
+  },
+  "generated_files": {
+    "instruction.md": "b2ca7b0bfc06eb18e1a0ec84dc7f9718da9cbffe41e23d67d4f5b97e6d687ed4",
+    "task.toml": "6bd582430d8502993e03993c8406f1faf754cb5178763a6eebb13df2205d4f2e",
+    "environment/Dockerfile": "0fe601682b579ec36635cd95dffba25fc3215c0cb5f8de2d8037c92f134a4060",
+    "environment/entrypoint.sh": "495f61971eabbf48d5968e2dd639b03ec5f2631bdf4cf48de77ad6df408416fb",
+    "solution/solve.sh": "a6d044d693388714cc6119133a7c058bb6f15c9052d96000836af65595ae3f77",
+    "tests/test.sh": "8f57544a4916774b6f3b5b78db23578d5a4696619f237dbe6e9cf90fc8c720ee",
+    "tests/test_imports.py": "1af92f3176b0c00248f954ddbdc1379e66871582298b153e058d09333763c2b0",
+    "tests/test_outputs.py": "dd6b8e8a08c065414c7434be81a95bab001262dfc396b1bb14d7faa5eebeaa4d",
+    "tests/upstream-run-tests.sh": "bc01b7f04cd4884bd83f876f4e9c23facada9708e598388c7abbd60df534d494",
+    "environment/task-deps/environment.yml": "5bc5ce226a15b524e51e311cc0e363fc1c778d223ae7f86631005a39e8a33909",
+    "environment/task-deps/test_imports.py": "31315b575015c3eb436e9149b530645949d47b28ea2f58940d1c36996dea431f"
+  }
+}

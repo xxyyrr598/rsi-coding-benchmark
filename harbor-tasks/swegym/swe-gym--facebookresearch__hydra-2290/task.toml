@@ -1,0 +1,25 @@
+[metadata]
+benchmark = "SWE-Gym"
+benchmark_url = "https://github.com/SWE-Gym/SWE-Gym"
+author_name = "Jiayi Pan"
+author_email = "jypan@berkeley.edu"
+difficulty = "hard"
+category = "debugging"
+tags = [ "debugging", "swe-bench",]
+rsi_task_id = "swe-gym--facebookresearch__hydra-2290"
+rsi_source_id = "facebookresearch__hydra-2290"
+rsi_split = "train"
+rsi_category = "bugfix"
+rsi_skill = "coding-bugfix-v0"
+
+[verifier]
+timeout_sec = 3000
+
+[agent]
+timeout_sec = 3000
+
+[environment]
+build_timeout_sec = 1800.0
+cpus = 1
+memory_mb = 8192
+storage_mb = 10240

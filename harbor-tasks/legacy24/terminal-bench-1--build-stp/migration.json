@@ -1,0 +1,31 @@
+{
+  "task_id": "terminal-bench-1--build-stp",
+  "source_id": "build-stp",
+  "source_commit": "d28711d0da2675d0bb1d56de45ae5df6082438a3",
+  "harbor_mapper_commit": "fc5ab8eb8466df650614aba27e0516d52c20212e",
+  "initial_skill_id": "coding-build-env-v0",
+  "changes": [
+    "reward_wrapper_preserves_upstream_exit_status",
+    "junit_result_logging_only"
+  ],
+  "test_assertions_changed": false,
+  "runtime_validation": "not_run",
+  "network_status": "upstream_network_dependencies_retained_not_offline_ready",
+  "source_files": {
+    "docker-compose.yaml": "3b3b5627e22229debb2fdf84f343a5f8117b0a96576dae8e158d482f8aa27e2b",
+    "Dockerfile": "d84ba994d981bf608ee59c058d75ab4d196a3b8bfa65beee4f6e7305cb58fdac",
+    "run-tests.sh": "e3fa70b2e05352d86f15b5f3676c8d4a3bf8d35320b9706f45f63c7d631bd04d",
+    "solution.sh": "777e967416e0db156e1e3466d4932e78c785087cc2971254609ea6a3ff1db6ce",
+    "task.yaml": "e9ba36ddbe39a448c6432aec9e628e2217244fa0d88f418c2b6fb18b60478119",
+    "tests/test_outputs.py": "19d6c0d9c14d4e317ae23ea64680a9e2d4a7add93c734e07944105211c7f8a7e"
+  },
+  "generated_files": {
+    "instruction.md": "503f84605f9939007778dc682d6c0c90352c9997fcb6773cf1b227e8abaae8d8",
+    "task.toml": "77de6e9ffab0abb17291c34fa75743f6ffe2212e927efa7dea67d355f8ca0eb0",
+    "environment/Dockerfile": "32e6ea1bfe675baeb04fcdd93fa7575f1a94dbebb36abca01609399d4af4bb24",
+    "solution/solve.sh": "777e967416e0db156e1e3466d4932e78c785087cc2971254609ea6a3ff1db6ce",
+    "tests/test.sh": "8f57544a4916774b6f3b5b78db23578d5a4696619f237dbe6e9cf90fc8c720ee",
+    "tests/test_outputs.py": "19d6c0d9c14d4e317ae23ea64680a9e2d4a7add93c734e07944105211c7f8a7e",
+    "tests/upstream-run-tests.sh": "5a01a86c21f9e36ce8bb82ec0be64af2f7aae72e7750bb388a0837a2f27e21c3"
+  }
+}

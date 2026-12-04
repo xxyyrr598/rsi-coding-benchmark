@@ -1,0 +1,42 @@
+{
+  "task_id": "terminal-bench-1--fix-pandas-version",
+  "source_id": "fix-pandas-version",
+  "source_commit": "d28711d0da2675d0bb1d56de45ae5df6082438a3",
+  "harbor_mapper_commit": "fc5ab8eb8466df650614aba27e0516d52c20212e",
+  "initial_skill_id": "coding-build-env-v0",
+  "changes": [
+    "ordered_solution_yaml_to_bash",
+    "reward_wrapper_preserves_upstream_exit_status",
+    "junit_result_logging_only",
+    "exclude_hidden_test_from_build_context_keep_public_tests_src"
+  ],
+  "test_assertions_changed": false,
+  "runtime_validation": "not_run",
+  "network_status": "upstream_network_dependencies_retained_not_offline_ready",
+  "source_files": {
+    "docker-compose.yaml": "14fdb86e9a0bb3ba90871ddc8369a751dac7dda6886bc1a5c54ebe3825e99839",
+    "Dockerfile": "c2831b73dc552f5495281de8a48b59442fdf9f73150fd0672a5622ca85cae7c8",
+    "run-tests.sh": "1782a445372ab2ee8c8bacbe0b10f110fe49d6bd1b0e61f4b63184aefbc1563e",
+    "solution.yaml": "c92151c3ab6fa42d62f9cb2b35a1351d2c921b2af9b3f4ac2f791cd693e0b2f6",
+    "task.yaml": "b98164fc787af4e63e9e975141d57b784c7baac48b99ea8af31010f760d1fdde",
+    "tests/test_outputs.py": "1e426d8d108c3ea7eb2dd912338714c0d7e32157b298f0bc61dd147afa99df0e",
+    "tests/src/data_loader.py": "42cd38c6e30d7de3e7b5d4ae72f39a7a6cc06117cd7463b445aeddac84fb75da",
+    "tests/src/data_processor.py": "abcd842a4079548f34dbda2d4cae1fd296adf51ad2aef478bd9702ba76f8bef0",
+    "tests/src/__init__.py": "231ecc989529b5ebed2fabacc6fa77eeebd614aeac59cecbbce2d1cf375e505f"
+  },
+  "generated_files": {
+    "instruction.md": "932c28f520426ba2178ebbfe7a33c41537cc78fb7040f04251f01f1bf56a93fd",
+    "task.toml": "03622aa6879b5999bd9ae4181a680e04795ca27172450188e9a63c6ae4699b3d",
+    "environment/Dockerfile": "14ab90b2bc4d2ff21e5cf38d6ae1953a3b2b3db927cc5229246b231cab9bc77a",
+    "solution/solve.sh": "372eff9166cf199700d9dbc4798ca79ac8b78f5a30eb90a26f829d640d17b380",
+    "tests/test.sh": "8f57544a4916774b6f3b5b78db23578d5a4696619f237dbe6e9cf90fc8c720ee",
+    "tests/test_outputs.py": "1e426d8d108c3ea7eb2dd912338714c0d7e32157b298f0bc61dd147afa99df0e",
+    "tests/upstream-run-tests.sh": "2a3ca292815a303da60cc19c8dfa817fbade9884b7ce3c774f18ab5df71d5069",
+    "environment/tests/src/data_loader.py": "42cd38c6e30d7de3e7b5d4ae72f39a7a6cc06117cd7463b445aeddac84fb75da",
+    "environment/tests/src/data_processor.py": "abcd842a4079548f34dbda2d4cae1fd296adf51ad2aef478bd9702ba76f8bef0",
+    "environment/tests/src/__init__.py": "231ecc989529b5ebed2fabacc6fa77eeebd614aeac59cecbbce2d1cf375e505f",
+    "tests/src/data_loader.py": "42cd38c6e30d7de3e7b5d4ae72f39a7a6cc06117cd7463b445aeddac84fb75da",
+    "tests/src/data_processor.py": "abcd842a4079548f34dbda2d4cae1fd296adf51ad2aef478bd9702ba76f8bef0",
+    "tests/src/__init__.py": "231ecc989529b5ebed2fabacc6fa77eeebd614aeac59cecbbce2d1cf375e505f"
+  }
+}

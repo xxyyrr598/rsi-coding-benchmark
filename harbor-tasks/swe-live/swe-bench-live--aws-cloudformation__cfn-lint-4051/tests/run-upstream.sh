@@ -1,0 +1,2 @@
+#!/bin/bash
+SWE100_FREEZE_DATE=2025-03-24T20:05:45 PYTHONPATH="/tmp/swe100-clock${PYTHONPATH:+:$PYTHONPATH}" pytest -rA

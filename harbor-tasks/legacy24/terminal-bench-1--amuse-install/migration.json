@@ -1,0 +1,33 @@
+{
+  "task_id": "terminal-bench-1--amuse-install",
+  "source_id": "amuse-install",
+  "source_commit": "d28711d0da2675d0bb1d56de45ae5df6082438a3",
+  "harbor_mapper_commit": "fc5ab8eb8466df650614aba27e0516d52c20212e",
+  "initial_skill_id": "coding-build-env-v0",
+  "changes": [
+    "reward_wrapper_preserves_upstream_exit_status",
+    "junit_result_logging_only"
+  ],
+  "test_assertions_changed": false,
+  "runtime_validation": "not_run",
+  "network_status": "upstream_network_dependencies_retained_not_offline_ready",
+  "source_files": {
+    "docker-compose.yaml": "3b3b5627e22229debb2fdf84f343a5f8117b0a96576dae8e158d482f8aa27e2b",
+    "Dockerfile": "f481a803cc2f2b308df9e8e7b3d8c40a63b01c129d78ab2fcf9fbdbeb81b971f",
+    "run-tests.sh": "4ba21b71db607a9b8620eb72ab0ba0e846cad2dc01b3a01867b92a2a6f484013",
+    "solution.sh": "90c611bcb354a7fd7eb729ed74292caf3a49f09fab504856bc316144e5dd59bf",
+    "task.yaml": "ad77ace018025e30beeb76381212025562f96cacad49119b8c5a0e8e8dbcd087",
+    "task-deps/test_script.py": "eb181d4c3ea88b13e6486c731f2bdd7c84c45f38c825f9549d2bc941de9fdc85",
+    "tests/test_outputs.py": "cbfa170f90794a4704d1a0bf824b0dac0a60529fdc3f272ee0177728d8d7daaa"
+  },
+  "generated_files": {
+    "instruction.md": "a6ce6e08a30d297516a89239f35b63a86e847b681be37d01f11f274a94b58c20",
+    "task.toml": "80bfcbcc341bb799ef89b0c706e1bd838d0bf27ca49539a62323fc1c70d1d3aa",
+    "environment/Dockerfile": "9e6a878033ff3652104afdb96b23468e508c8d4739640f8bdbc3fcd877e79e54",
+    "solution/solve.sh": "90c611bcb354a7fd7eb729ed74292caf3a49f09fab504856bc316144e5dd59bf",
+    "tests/test.sh": "8f57544a4916774b6f3b5b78db23578d5a4696619f237dbe6e9cf90fc8c720ee",
+    "tests/test_outputs.py": "cbfa170f90794a4704d1a0bf824b0dac0a60529fdc3f272ee0177728d8d7daaa",
+    "tests/upstream-run-tests.sh": "91752e29ebd932fa34a0f80e253afc602007051b4c3a25a6b91efecdfd101862",
+    "environment/task-deps/test_script.py": "eb181d4c3ea88b13e6486c731f2bdd7c84c45f38c825f9549d2bc941de9fdc85"
+  }
+}

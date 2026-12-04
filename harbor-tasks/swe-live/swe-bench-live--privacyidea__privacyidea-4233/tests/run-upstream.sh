@@ -1,0 +1,2 @@
+#!/bin/bash
+SWE100_FREEZE_DATE=2025-02-10T09:49:08 PYTHONPATH="/tmp/swe100-clock${PYTHONPATH:+:$PYTHONPATH}" PYTEST_PLUGINS="swe100_fixture_clock${PYTEST_PLUGINS:+,$PYTEST_PLUGINS}" python -c 'import importlib.util,sys,pytest; args=sys.argv[1:]; args += ['"'"'-n'"'"','"'"'2'"'"'] if importlib.util.find_spec('"'"'xdist'"'"') is not None else []; sys.exit(pytest.main(args))' -v -rA --cov=privacyidea --cov-report=html tests/

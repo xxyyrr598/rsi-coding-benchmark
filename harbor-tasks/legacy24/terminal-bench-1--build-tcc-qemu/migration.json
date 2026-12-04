@@ -1,0 +1,37 @@
+{
+  "task_id": "terminal-bench-1--build-tcc-qemu",
+  "source_id": "build-tcc-qemu",
+  "source_commit": "d28711d0da2675d0bb1d56de45ae5df6082438a3",
+  "harbor_mapper_commit": "fc5ab8eb8466df650614aba27e0516d52c20212e",
+  "initial_skill_id": "coding-build-env-v0",
+  "changes": [
+    "reward_wrapper_preserves_upstream_exit_status",
+    "junit_result_logging_only",
+    "explicit_workdir_app",
+    "explicit_heavy_build_resource_budget_unverified"
+  ],
+  "test_assertions_changed": false,
+  "runtime_validation": "not_run",
+  "network_status": "upstream_network_dependencies_retained_not_offline_ready",
+  "source_files": {
+    "docker-compose.yaml": "14fdb86e9a0bb3ba90871ddc8369a751dac7dda6886bc1a5c54ebe3825e99839",
+    "Dockerfile": "b1e6df5fc6b5254d259e15e799d6d86223c69c4f4d16263af5976c23dcebc145",
+    "init.sh": "87788ed59d70e453f9f79cf395a7f8f7c389f270a9e5cf5fb7543cc275e48771",
+    "run-tests.sh": "fd7911468d6830532c48ca5049e0f67d1dd4aecd768d1470f21efce55c81be97",
+    "setup.sh": "b322cb1990553f566cf98fab2767ec4619e58bd38e578b271d95a4781edaa13e",
+    "solution.sh": "5b2ee7e4c2f29642e71a815517b3ffd7df64cab08aa65f1fbd1a62acd2ecdd74",
+    "task.yaml": "b5a945fe392618e6ea971e401e032cd75f1f27934a1949b2832f5ad4039d8a15",
+    "tests/test_outputs.py": "4b36d0e8117c7160f181a5c52a4155328a7395b9cf3f14ac434519671e8d9de7"
+  },
+  "generated_files": {
+    "instruction.md": "d4fa75b808906dd10e3b5742662aafdeaea266c4bb93f46c72572b031e5cf05b",
+    "task.toml": "2e915720d58787007f114583047da85a0d5102b501c67dc8354761ef82cf4e15",
+    "environment/Dockerfile": "26626fc5df45c69a2c8835df86e2754785fe557fa91c2cc6f4db1e2a0b84af01",
+    "environment/init.sh": "87788ed59d70e453f9f79cf395a7f8f7c389f270a9e5cf5fb7543cc275e48771",
+    "environment/setup.sh": "b322cb1990553f566cf98fab2767ec4619e58bd38e578b271d95a4781edaa13e",
+    "solution/solve.sh": "5b2ee7e4c2f29642e71a815517b3ffd7df64cab08aa65f1fbd1a62acd2ecdd74",
+    "tests/test.sh": "8f57544a4916774b6f3b5b78db23578d5a4696619f237dbe6e9cf90fc8c720ee",
+    "tests/test_outputs.py": "4b36d0e8117c7160f181a5c52a4155328a7395b9cf3f14ac434519671e8d9de7",
+    "tests/upstream-run-tests.sh": "535b31a28efaf925d7a38e403dc4b8fd58e0cfe5a13e6c7f297a3e63d809e608"
+  }
+}

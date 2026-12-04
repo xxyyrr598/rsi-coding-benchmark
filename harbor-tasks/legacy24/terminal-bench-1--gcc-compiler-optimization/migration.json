@@ -1,0 +1,51 @@
+{
+  "task_id": "terminal-bench-1--gcc-compiler-optimization",
+  "source_id": "gcc-compiler-optimization",
+  "source_commit": "d28711d0da2675d0bb1d56de45ae5df6082438a3",
+  "harbor_mapper_commit": "fc5ab8eb8466df650614aba27e0516d52c20212e",
+  "initial_skill_id": "coding-build-env-v0",
+  "changes": [
+    "reward_wrapper_preserves_upstream_exit_status",
+    "junit_result_logging_only"
+  ],
+  "test_assertions_changed": false,
+  "runtime_validation": "not_run",
+  "network_status": "upstream_network_dependencies_retained_not_offline_ready",
+  "source_files": {
+    "docker-compose.yaml": "14fdb86e9a0bb3ba90871ddc8369a751dac7dda6886bc1a5c54ebe3825e99839",
+    "Dockerfile": "f24fdc838ef2f8797e4d4ace2f95f6e1c524abee948c8db115f66446274a8ba5",
+    "run-tests.sh": "f460092fa39d85910090a45481863c16dfc0793bf5dbe36c198e2c50916c6621",
+    "solution.sh": "29a2682dceed18eb343d62f3f98c1178d53bcc3e062932303a4d783985acb4e4",
+    "task.yaml": "36c029e3fb873262ad9c458d364beec122d9eabc40536a9cc761a1e179e28c30",
+    "program/fib.c": "c164b389ce9899a40ae0124beeb6c8ecb5995ff9184fb5957f8c1880f7babbb6",
+    "program/fib.h": "a483ef50d43b4df51a4f629018dfae2b084f1b20faf0db3c60260cb2e50f5415",
+    "program/main.c": "3f41abda61e10946a5b6e9eaa8f84af985c32b3dedf649302e446fc369bdcd61",
+    "program/utils.c": "031c42830d083129560551725bb7b218473d0fbb6cefe297c736e681f9369b3d",
+    "program/utils.h": "66cf8fbdf7cfa5f537937d19199a25076e3465e9723a48598989c37613dfa571",
+    "tests/test_outputs.py": "b51f971594a25178f632be33b0dc5a491331e320ec6d38a86849928cbd9f46b2",
+    "tests/program/fib.c": "c164b389ce9899a40ae0124beeb6c8ecb5995ff9184fb5957f8c1880f7babbb6",
+    "tests/program/fib.h": "a483ef50d43b4df51a4f629018dfae2b084f1b20faf0db3c60260cb2e50f5415",
+    "tests/program/main.c": "3f41abda61e10946a5b6e9eaa8f84af985c32b3dedf649302e446fc369bdcd61",
+    "tests/program/utils.c": "031c42830d083129560551725bb7b218473d0fbb6cefe297c736e681f9369b3d",
+    "tests/program/utils.h": "66cf8fbdf7cfa5f537937d19199a25076e3465e9723a48598989c37613dfa571"
+  },
+  "generated_files": {
+    "instruction.md": "803a6568895f052241e2aafbac04a3b6a13cdea09ad5b2103f10aaab72db0e92",
+    "task.toml": "c5bae333f44bc79616d7ddfb796076d5f7bd3679c75c98979eb68498781218fe",
+    "environment/Dockerfile": "466e0206267268be0780795302630ccbb67171373817310f8f8f96dde0182c4b",
+    "solution/solve.sh": "29a2682dceed18eb343d62f3f98c1178d53bcc3e062932303a4d783985acb4e4",
+    "tests/test.sh": "8f57544a4916774b6f3b5b78db23578d5a4696619f237dbe6e9cf90fc8c720ee",
+    "tests/test_outputs.py": "b51f971594a25178f632be33b0dc5a491331e320ec6d38a86849928cbd9f46b2",
+    "tests/upstream-run-tests.sh": "e68936567954e485167132206e3142ca5bfea04a8a510db4d2d476f0fe967a52",
+    "environment/program/fib.c": "c164b389ce9899a40ae0124beeb6c8ecb5995ff9184fb5957f8c1880f7babbb6",
+    "environment/program/fib.h": "a483ef50d43b4df51a4f629018dfae2b084f1b20faf0db3c60260cb2e50f5415",
+    "environment/program/main.c": "3f41abda61e10946a5b6e9eaa8f84af985c32b3dedf649302e446fc369bdcd61",
+    "environment/program/utils.c": "031c42830d083129560551725bb7b218473d0fbb6cefe297c736e681f9369b3d",
+    "environment/program/utils.h": "66cf8fbdf7cfa5f537937d19199a25076e3465e9723a48598989c37613dfa571",
+    "tests/program/fib.c": "c164b389ce9899a40ae0124beeb6c8ecb5995ff9184fb5957f8c1880f7babbb6",
+    "tests/program/fib.h": "a483ef50d43b4df51a4f629018dfae2b084f1b20faf0db3c60260cb2e50f5415",
+    "tests/program/main.c": "3f41abda61e10946a5b6e9eaa8f84af985c32b3dedf649302e446fc369bdcd61",
+    "tests/program/utils.c": "031c42830d083129560551725bb7b218473d0fbb6cefe297c736e681f9369b3d",
+    "tests/program/utils.h": "66cf8fbdf7cfa5f537937d19199a25076e3465e9723a48598989c37613dfa571"
+  }
+}

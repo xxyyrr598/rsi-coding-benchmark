@@ -1,0 +1,51 @@
+schema_version = "1.4"
+artifacts = []
+
+[task]
+name = "rsi/terminal-bench-1--hydra-debug-slurm-mode"
+version = "0.1.0"
+description = "安装 Hydra launcher 插件并增加 debug、SLURM YAML 配置，不改原程序"
+authors = []
+keywords = [ "coding", "build-env", "legacy-migration",]
+
+[metadata]
+author_name = "Zizhao Chen"
+author_email = "czz@cs.cornell.edu"
+difficulty = "easy"
+category = "software-engineering"
+tags = [ "coding", "file-operations",]
+estimated_duration_sec = 210.0
+expert_time_estimate_min = 30.0
+junior_time_estimate_min = 90.0
+rsi_task_id = "terminal-bench-1--hydra-debug-slurm-mode"
+rsi_source_id = "hydra-debug-slurm-mode"
+rsi_source_commit = "d28711d0da2675d0bb1d56de45ae5df6082438a3"
+rsi_category = "build_env"
+rsi_initial_skill_id = "coding-build-env-v0"
+rsi_split = "train"
+migration_status = "converted_not_runtime_verified"
+
+[verifier]
+timeout_sec = 60.0
+user = "root"
+environment_mode = "shared"
+collect = []
+
+[verifier.env]
+
+[agent]
+timeout_sec = 360.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 3600.0
+os = "linux"
+cpus = 2
+memory_mb = 4096
+storage_mb = 20480
+gpus = 0
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

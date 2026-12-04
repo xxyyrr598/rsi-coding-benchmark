@@ -1,0 +1,21 @@
+schema_version = "1.4"
+
+[metadata]
+rsi_task_id = "swe-bench-live--joke2k__faker-2099"
+rsi_source_id = "joke2k__faker-2099"
+rsi_split = "test"
+rsi_category = "implementation"
+rsi_skill = "coding-implementation-v0"
+
+[verifier]
+timeout_sec = 9000.0
+environment_mode = "shared"
+
+[agent]
+timeout_sec = 3000.0
+
+[environment]
+build_timeout_sec = 1800.0
+cpus = 2
+memory_mb = 8192
+storage_mb = 20480

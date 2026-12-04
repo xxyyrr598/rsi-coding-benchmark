@@ -1,0 +1,32 @@
+{
+  "task_id": "terminal-bench-1--acl-permissions-inheritance",
+  "source_id": "acl-permissions-inheritance",
+  "source_commit": "d28711d0da2675d0bb1d56de45ae5df6082438a3",
+  "harbor_mapper_commit": "fc5ab8eb8466df650614aba27e0516d52c20212e",
+  "initial_skill_id": "coding-build-env-v0",
+  "changes": [
+    "reward_wrapper_preserves_upstream_exit_status",
+    "junit_result_logging_only",
+    "explicit_workdir_app"
+  ],
+  "test_assertions_changed": false,
+  "runtime_validation": "not_run",
+  "network_status": "upstream_network_dependencies_retained_not_offline_ready",
+  "source_files": {
+    "docker-compose.yaml": "3b3b5627e22229debb2fdf84f343a5f8117b0a96576dae8e158d482f8aa27e2b",
+    "Dockerfile": "cc532ff150f7b8a55843935e2774cedd4c39d4420c43e3140d04aaee86d419f1",
+    "run-tests.sh": "aa4d0cad165fc769f590b2d4fcb2a0f738e987481452d50f47cbbe6df7a31a41",
+    "solution.sh": "1e13760c5c91378e720a19e7f2ebf697076a54f53c522f303a15fd1480fbdc83",
+    "task.yaml": "0ae714456ac5a9168f412ee190915e45e17418f75bfbb0d1a77b08896a2b1994",
+    "tests/test_outputs.py": "1bd4ed484f00aa5f0b8532d61ba46f1e6aa3ed5a3ac062a2485c2b7ed5bc00dd"
+  },
+  "generated_files": {
+    "instruction.md": "1431d889e224eb7e58ba7c1742759e967ca77c339135679d7de5dc449bea3b78",
+    "task.toml": "27bcc90bdd88d98d38e5c14365cdf82d69da0e14dff3fe511497ddfccf935649",
+    "environment/Dockerfile": "8ab92561025b422b12fa8d0b561e3500de3f7dfeb4d491933043115db3d3d224",
+    "solution/solve.sh": "1e13760c5c91378e720a19e7f2ebf697076a54f53c522f303a15fd1480fbdc83",
+    "tests/test.sh": "8f57544a4916774b6f3b5b78db23578d5a4696619f237dbe6e9cf90fc8c720ee",
+    "tests/test_outputs.py": "1bd4ed484f00aa5f0b8532d61ba46f1e6aa3ed5a3ac062a2485c2b7ed5bc00dd",
+    "tests/upstream-run-tests.sh": "a7d80d04fe820415491fc672bdb20ac4935eb17c6ef2a0118b6cc55bedbb5777"
+  }
+}

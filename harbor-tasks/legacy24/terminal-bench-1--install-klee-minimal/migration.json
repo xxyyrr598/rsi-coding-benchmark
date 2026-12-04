@@ -1,0 +1,33 @@
+{
+  "task_id": "terminal-bench-1--install-klee-minimal",
+  "source_id": "install-klee-minimal",
+  "source_commit": "d28711d0da2675d0bb1d56de45ae5df6082438a3",
+  "harbor_mapper_commit": "fc5ab8eb8466df650614aba27e0516d52c20212e",
+  "initial_skill_id": "coding-build-env-v0",
+  "changes": [
+    "reward_wrapper_preserves_upstream_exit_status",
+    "junit_result_logging_only",
+    "explicit_workdir_app",
+    "explicit_heavy_build_resource_budget_unverified"
+  ],
+  "test_assertions_changed": false,
+  "runtime_validation": "not_run",
+  "network_status": "upstream_network_dependencies_retained_not_offline_ready",
+  "source_files": {
+    "docker-compose.yaml": "3b3b5627e22229debb2fdf84f343a5f8117b0a96576dae8e158d482f8aa27e2b",
+    "Dockerfile": "3e1faf6702d62f8ce1fe4006f417c05515eb4c2af8df7b4055ea79aa4da2b1a3",
+    "run-tests.sh": "09fe45f90d447937ca432278d80664cb5fbfda4733767b986c6650515d75832e",
+    "solution.sh": "9d64df901645b374e217943bebce1e4f78ebb88a1f96f512934876eeb9ea3c05",
+    "task.yaml": "75a8089390368a917eab60e85751a62bfb3acfb17d581bbbf6bade5150992975",
+    "tests/test_outputs.py": "dc59f18106f2fca1afcdaaf25f1dc3df72186a9746b1c487ca07cce439d8b722"
+  },
+  "generated_files": {
+    "instruction.md": "9606533fba071a739511a100d75f51a39260a0cf8e544b8cd2239bc20d6e538f",
+    "task.toml": "b2294219d15ea51a6ff02d4228059b827b2101c0e7f158e69aca710031ccce20",
+    "environment/Dockerfile": "ac45dc443865f4ea2d19f53a543c2fef704ef7ca058c6b7f9bd5fd1c65d225e6",
+    "solution/solve.sh": "9d64df901645b374e217943bebce1e4f78ebb88a1f96f512934876eeb9ea3c05",
+    "tests/test.sh": "8f57544a4916774b6f3b5b78db23578d5a4696619f237dbe6e9cf90fc8c720ee",
+    "tests/test_outputs.py": "dc59f18106f2fca1afcdaaf25f1dc3df72186a9746b1c487ca07cce439d8b722",
+    "tests/upstream-run-tests.sh": "b3bdc0277ab03e5ba96d1b91583c9b1b248ab0174bf79d3e687559f6c732dc76"
+  }
+}

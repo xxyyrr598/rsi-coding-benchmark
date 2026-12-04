@@ -1,0 +1,33 @@
+{
+  "task_id": "terminal-bench-1--incompatible-python-fasttext",
+  "source_id": "incompatible-python-fasttext",
+  "source_commit": "d28711d0da2675d0bb1d56de45ae5df6082438a3",
+  "harbor_mapper_commit": "fc5ab8eb8466df650614aba27e0516d52c20212e",
+  "initial_skill_id": "coding-build-env-v0",
+  "changes": [
+    "ordered_solution_yaml_to_bash",
+    "reward_wrapper_preserves_upstream_exit_status",
+    "junit_result_logging_only",
+    "explicit_workdir_app"
+  ],
+  "test_assertions_changed": false,
+  "runtime_validation": "not_run",
+  "network_status": "upstream_network_dependencies_retained_not_offline_ready",
+  "source_files": {
+    "docker-compose.yaml": "14fdb86e9a0bb3ba90871ddc8369a751dac7dda6886bc1a5c54ebe3825e99839",
+    "Dockerfile": "e1984022085853077dbe6f6abac487b7b13dbbfe2ec1b363e80540baaf40593e",
+    "run-tests.sh": "dfd64e80e10f32f61334f9d5cc67c406455625a47f25887041feb4aa7ca2fe6d",
+    "solution.yaml": "1dc1063e2e262232c2d5290956b819cb9726cab45a49eae5a7bdadfd0d5c07e1",
+    "task.yaml": "7f90a2a1e733debeda1cbf7d87ab418a409c2b2d15e5d2b324e63ece3cd5d676",
+    "tests/test_outputs.py": "f3475abedc3a406047a76b1ee668196c27621cd23d0a2cac8242326e5dc1ec5b"
+  },
+  "generated_files": {
+    "instruction.md": "5c94d19be69881ae5c1763a29f2b7d5e1c463575104c796019175e49d035fbce",
+    "task.toml": "8037a84f1de07cc7e3e870f59584e4062478be334238188147b7f164c78f7c26",
+    "environment/Dockerfile": "4823c815ae3a5e6255b07bc56c14643a32e6f6577a21546f735696c4da2e09b5",
+    "solution/solve.sh": "1b3dd1dfdbf27b0183e56f5de91b38893190f0befb5fb72508b93ecbc5c333ef",
+    "tests/test.sh": "8f57544a4916774b6f3b5b78db23578d5a4696619f237dbe6e9cf90fc8c720ee",
+    "tests/test_outputs.py": "f3475abedc3a406047a76b1ee668196c27621cd23d0a2cac8242326e5dc1ec5b",
+    "tests/upstream-run-tests.sh": "85ecf3c526a91a20fbf077aad5aa6a024f43c81b8d000c9ae6d8f9a9f233bc14"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "task_id": "terminal-bench-1--hydra-debug-slurm-mode",
+  "source_id": "hydra-debug-slurm-mode",
+  "source_commit": "d28711d0da2675d0bb1d56de45ae5df6082438a3",
+  "harbor_mapper_commit": "fc5ab8eb8466df650614aba27e0516d52c20212e",
+  "initial_skill_id": "coding-build-env-v0",
+  "changes": [
+    "reward_wrapper_preserves_upstream_exit_status",
+    "junit_result_logging_only"
+  ],
+  "test_assertions_changed": false,
+  "runtime_validation": "not_run",
+  "network_status": "upstream_network_dependencies_retained_not_offline_ready",
+  "source_files": {
+    "docker-compose.yaml": "3b3b5627e22229debb2fdf84f343a5f8117b0a96576dae8e158d482f8aa27e2b",
+    "Dockerfile": "4c99eceb9b55df41c4fefe82a1baf80b4002690638d2d197d24a2a9a9975b9d2",
+    "run-tests.sh": "eeef979126a06b2100611b925877213551065f43cde495fea72c397adeaecbc8",
+    "solution.sh": "0c91eb047f7ca195147efe2ba29da8fcb77c7db5144ca9d0d8a0a59aa008f202",
+    "task.yaml": "e1bda4496189e4a92d4156403e9cf9624387ddf38a47c38c5f3d2fb66b00ef54",
+    "src/main.py": "1ee55c7fdd0d8427ba72c4f1c962b3df82dce5eb6807d91bd382b4251ce172e1",
+    "tests/ref_config.yaml": "3659154fe8bbf8c3eef528b6eaaf4301c40daa20a7d92daf7a92dc27a794850e",
+    "tests/ref_debug.yaml": "1429fd8f713c50170c06121d18f95a980cb7e69bcfee19969dd6700d89dd7f33",
+    "tests/ref_main.py": "1ee55c7fdd0d8427ba72c4f1c962b3df82dce5eb6807d91bd382b4251ce172e1",
+    "tests/ref_original.yaml": "63f6ebd4e9a0130d66d382cc85ed463651814f1bd3138d9252f8877037907c0c",
+    "tests/ref_slurm_hydra.yaml": "34f9305fc20c0efbf1a86c207a54ba6593d56d955bc016b712218497472a405e",
+    "tests/test_outputs.py": "05ff907274bcc32867b7de548277ad71875becb8d56416fe6ceb03b5fb9ce37b",
+    "src/config/config.yaml": "3659154fe8bbf8c3eef528b6eaaf4301c40daa20a7d92daf7a92dc27a794850e"
+  },
+  "generated_files": {
+    "instruction.md": "b9cd1e61b4f735279e56b43f9aee6168028afc8c22ab2a526e1905923ad2712b",
+    "task.toml": "7b54b5eaaf2d4a4430bf50d457d2d557d769d68377c487723b3c957d9aaa6f64",
+    "environment/Dockerfile": "eec90d871950264e754be703d9f99377c9d3634114411c454aed6dce6f6eb0fc",
+    "solution/solve.sh": "0c91eb047f7ca195147efe2ba29da8fcb77c7db5144ca9d0d8a0a59aa008f202",
+    "tests/ref_config.yaml": "3659154fe8bbf8c3eef528b6eaaf4301c40daa20a7d92daf7a92dc27a794850e",
+    "tests/ref_debug.yaml": "1429fd8f713c50170c06121d18f95a980cb7e69bcfee19969dd6700d89dd7f33",
+    "tests/ref_main.py": "1ee55c7fdd0d8427ba72c4f1c962b3df82dce5eb6807d91bd382b4251ce172e1",
+    "tests/ref_original.yaml": "63f6ebd4e9a0130d66d382cc85ed463651814f1bd3138d9252f8877037907c0c",
+    "tests/ref_slurm_hydra.yaml": "34f9305fc20c0efbf1a86c207a54ba6593d56d955bc016b712218497472a405e",
+    "tests/test.sh": "8f57544a4916774b6f3b5b78db23578d5a4696619f237dbe6e9cf90fc8c720ee",
+    "tests/test_outputs.py": "05ff907274bcc32867b7de548277ad71875becb8d56416fe6ceb03b5fb9ce37b",
+    "tests/upstream-run-tests.sh": "3325ea1e8edcfce9b27bf9859f0ff92543b3e3af4d0acb68243a3dca4d03e612",
+    "environment/src/main.py": "1ee55c7fdd0d8427ba72c4f1c962b3df82dce5eb6807d91bd382b4251ce172e1",
+    "environment/src/config/config.yaml": "3659154fe8bbf8c3eef528b6eaaf4301c40daa20a7d92daf7a92dc27a794850e"
+  }
+}

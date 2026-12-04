@@ -1,0 +1,31 @@
+{
+  "task_id": "terminal-bench-1--decommissioning-service-with-sensitive-data",
+  "source_id": "decommissioning-service-with-sensitive-data",
+  "source_commit": "d28711d0da2675d0bb1d56de45ae5df6082438a3",
+  "harbor_mapper_commit": "fc5ab8eb8466df650614aba27e0516d52c20212e",
+  "initial_skill_id": "coding-build-env-v0",
+  "changes": [
+    "reward_wrapper_preserves_upstream_exit_status",
+    "junit_result_logging_only"
+  ],
+  "test_assertions_changed": false,
+  "runtime_validation": "not_run",
+  "network_status": "upstream_network_dependencies_retained_not_offline_ready",
+  "source_files": {
+    "docker-compose.yaml": "14fdb86e9a0bb3ba90871ddc8369a751dac7dda6886bc1a5c54ebe3825e99839",
+    "Dockerfile": "c955bf449e6a570c37a2e17524d625f3ff8c03de16599572540fc2452186691b",
+    "run-tests.sh": "fd7911468d6830532c48ca5049e0f67d1dd4aecd768d1470f21efce55c81be97",
+    "solution.sh": "b96d3eea0e7e864aa71c0c634db507d43850cb9f277725767ae668087c29a1d4",
+    "task.yaml": "5eba6131f49beec44ea2af177ffdefbcb5b9cecf47b68225ca73a1eb0296988e",
+    "tests/test_outputs.py": "af1da1fa7295e9f8773f5b523ca570eaa5e42d9d264260cc69e7b63ee68e6721"
+  },
+  "generated_files": {
+    "instruction.md": "bcd9315575773e8645a60e1a30737b5a4057696fcab4bd979177bd385778cb0d",
+    "task.toml": "ee3b9a66b0cbbddf4f47b870c2882a87ad9d20b499901042cf0b1e408f33c29f",
+    "environment/Dockerfile": "774d4d0d7b8f644fb1a36727c0898937c13396facde3ed9a2ce0fb92b9c29ea6",
+    "solution/solve.sh": "b96d3eea0e7e864aa71c0c634db507d43850cb9f277725767ae668087c29a1d4",
+    "tests/test.sh": "8f57544a4916774b6f3b5b78db23578d5a4696619f237dbe6e9cf90fc8c720ee",
+    "tests/test_outputs.py": "af1da1fa7295e9f8773f5b523ca570eaa5e42d9d264260cc69e7b63ee68e6721",
+    "tests/upstream-run-tests.sh": "535b31a28efaf925d7a38e403dc4b8fd58e0cfe5a13e6c7f297a3e63d809e608"
+  }
+}

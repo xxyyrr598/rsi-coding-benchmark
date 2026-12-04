@@ -1,0 +1,37 @@
+{
+  "task_id": "terminal-bench-1--modernize-fortran-build",
+  "source_id": "modernize-fortran-build",
+  "source_commit": "d28711d0da2675d0bb1d56de45ae5df6082438a3",
+  "harbor_mapper_commit": "fc5ab8eb8466df650614aba27e0516d52c20212e",
+  "initial_skill_id": "coding-build-env-v0",
+  "changes": [
+    "reward_wrapper_preserves_upstream_exit_status",
+    "junit_result_logging_only"
+  ],
+  "test_assertions_changed": false,
+  "runtime_validation": "not_run",
+  "network_status": "upstream_network_dependencies_retained_not_offline_ready",
+  "source_files": {
+    "docker-compose.yaml": "14fdb86e9a0bb3ba90871ddc8369a751dac7dda6886bc1a5c54ebe3825e99839",
+    "Dockerfile": "30fc64fa24c8398e89d104d29caf3f0b11a367432c27116f93fecb5f871634bc",
+    "run-tests.sh": "fd7911468d6830532c48ca5049e0f67d1dd4aecd768d1470f21efce55c81be97",
+    "solution.sh": "d0fdae9cde4a45ee6f804b642f85cdd53d39f5326d41d5d74a49081e048f6e68",
+    "task.yaml": "cfec57afeadeed5319a487f70dbfcbda2340be81cc8c23ffb209854a9716662e",
+    "src/Makefile": "98ef8a6201dbe57170d9e9260ff62294b6105926b65904c4164789973e081994",
+    "src/my_lib.f90": "7f24e09e67d5194fdfcb74d6108d36e8674ae71dc85787833d6b089a84905cb4",
+    "src/test_main.f90": "6cac1f377b8741460e6b89fc5d657fd0500ec1eabeecb12bebaab8311c49ea6e",
+    "tests/test_outputs.py": "ab05a4b00e916dbd52e2d7f4c708e31cc0f5811f8928855667afeb490d65709a"
+  },
+  "generated_files": {
+    "instruction.md": "9a58f680530e3500c6c705a39b6617afb7b02a371bd4b57ad20a8c1d18153fa9",
+    "task.toml": "3e6556ed5c10b11d2525440e53a2f17dee32e62c205cd4ac79376360ce4aeda1",
+    "environment/Dockerfile": "3d8e994f1be6f2279b240bb2022150408265d61d3c802a6482a733426c735ca8",
+    "solution/solve.sh": "d0fdae9cde4a45ee6f804b642f85cdd53d39f5326d41d5d74a49081e048f6e68",
+    "tests/test.sh": "8f57544a4916774b6f3b5b78db23578d5a4696619f237dbe6e9cf90fc8c720ee",
+    "tests/test_outputs.py": "ab05a4b00e916dbd52e2d7f4c708e31cc0f5811f8928855667afeb490d65709a",
+    "tests/upstream-run-tests.sh": "535b31a28efaf925d7a38e403dc4b8fd58e0cfe5a13e6c7f297a3e63d809e608",
+    "environment/src/Makefile": "98ef8a6201dbe57170d9e9260ff62294b6105926b65904c4164789973e081994",
+    "environment/src/my_lib.f90": "7f24e09e67d5194fdfcb74d6108d36e8674ae71dc85787833d6b089a84905cb4",
+    "environment/src/test_main.f90": "6cac1f377b8741460e6b89fc5d657fd0500ec1eabeecb12bebaab8311c49ea6e"
+  }
+}

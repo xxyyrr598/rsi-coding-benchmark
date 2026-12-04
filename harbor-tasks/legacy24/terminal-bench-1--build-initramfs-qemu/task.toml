@@ -1,0 +1,50 @@
+schema_version = "1.4"
+artifacts = []
+
+[task]
+name = "rsi/terminal-bench-1--build-initramfs-qemu"
+version = "0.1.0"
+description = "制作 initramfs，让预置 Linux 内核在 QEMU 中启动到登录"
+authors = []
+keywords = [ "coding", "build-env", "legacy-migration",]
+
+[metadata]
+author_name = "Nicholas Carlini"
+author_email = "nicholas@carlini.com"
+difficulty = "medium"
+category = "system-administration"
+tags = []
+expert_time_estimate_min = 60.0
+junior_time_estimate_min = 600.0
+rsi_task_id = "terminal-bench-1--build-initramfs-qemu"
+rsi_source_id = "build-initramfs-qemu"
+rsi_source_commit = "d28711d0da2675d0bb1d56de45ae5df6082438a3"
+rsi_category = "build_env"
+rsi_initial_skill_id = "coding-build-env-v0"
+rsi_split = "train"
+migration_status = "converted_not_runtime_verified"
+
+[verifier]
+timeout_sec = 180.0
+user = "root"
+environment_mode = "shared"
+collect = []
+
+[verifier.env]
+
+[agent]
+timeout_sec = 900.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 7200.0
+os = "linux"
+cpus = 4
+memory_mb = 8192
+storage_mb = 40960
+gpus = 0
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

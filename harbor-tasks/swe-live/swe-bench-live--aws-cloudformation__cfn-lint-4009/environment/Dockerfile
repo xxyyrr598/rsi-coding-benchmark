@@ -1,0 +1,2 @@
+FROM starryzhang/sweb.eval.x86_64.aws-cloudformation_1776_cfn-lint-4009@sha256:880b7bf3de044be24521ff994d2bc3c671e4a8127bdc12ff668f00c391f22ef4
+WORKDIR /testbed

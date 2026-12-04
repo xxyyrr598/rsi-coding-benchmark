@@ -1,0 +1,31 @@
+{
+  "task_id": "terminal-bench-1--sudo-llvm-ir",
+  "source_id": "sudo-llvm-ir",
+  "source_commit": "d28711d0da2675d0bb1d56de45ae5df6082438a3",
+  "harbor_mapper_commit": "fc5ab8eb8466df650614aba27e0516d52c20212e",
+  "initial_skill_id": "coding-build-env-v0",
+  "changes": [
+    "reward_wrapper_preserves_upstream_exit_status",
+    "junit_result_logging_only"
+  ],
+  "test_assertions_changed": false,
+  "runtime_validation": "not_run",
+  "network_status": "upstream_network_dependencies_retained_not_offline_ready",
+  "source_files": {
+    "docker-compose.yaml": "3b3b5627e22229debb2fdf84f343a5f8117b0a96576dae8e158d482f8aa27e2b",
+    "Dockerfile": "e9757c2600d966dd36b72dc68e75d5c4fec784f8fab403f289207d4d04112615",
+    "run-tests.sh": "cfbc568d916a1de0fcb2be82e404638aa7b5a5a59b0c47fe4251eb8db0d07e1b",
+    "solution.sh": "bf9ac88cccbc000dc4b397f5b054f9fde59ae6972dfa3d4ee8ba2d5e3f2ba8ca",
+    "task.yaml": "2dd2dcc41b6b48d838fd576f28607fcf543a640fc8f658419677af7a037e7511",
+    "tests/test_outputs.py": "4e6043494e14385dc0a561dd4fb5b7c751b9fc68c71b914cbb11d16acf43e9e8"
+  },
+  "generated_files": {
+    "instruction.md": "2a9a85e770848d59e7ef3ddec889d140d249db0da75b39d68f1f0e122a85c7fc",
+    "task.toml": "c05e701e7191bcc05bb654fa0c76dfd4aa6d4cedb602a99ca81d645ededdcc56",
+    "environment/Dockerfile": "1604f371c13610dd6e462b8b8c0672beeb29ae76c79845d1d393cb9a7e8c1246",
+    "solution/solve.sh": "bf9ac88cccbc000dc4b397f5b054f9fde59ae6972dfa3d4ee8ba2d5e3f2ba8ca",
+    "tests/test.sh": "8f57544a4916774b6f3b5b78db23578d5a4696619f237dbe6e9cf90fc8c720ee",
+    "tests/test_outputs.py": "4e6043494e14385dc0a561dd4fb5b7c751b9fc68c71b914cbb11d16acf43e9e8",
+    "tests/upstream-run-tests.sh": "25113de1456db10383aed74b8f92fb5f48d64e69568d805f7c0d6a85aa884ed0"
+  }
+}

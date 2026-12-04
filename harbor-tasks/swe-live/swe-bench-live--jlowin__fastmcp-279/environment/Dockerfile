@@ -1,0 +1,2 @@
+FROM starryzhang/sweb.eval.x86_64.jlowin_1776_fastmcp-279
+WORKDIR /testbed
