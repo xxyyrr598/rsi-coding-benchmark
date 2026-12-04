@@ -16,6 +16,7 @@
 - `harbor-tasks/legacy24/`: 24 tasks from the `terminal-bench-1` repository snapshot, converted to Harbor.
 - `skills/`: draft initial skills.
 - `selection/`: source IDs, provisional splits, categories, skill mapping, and package paths.
+- `office/`: a separate, provisional 200-task Office selection manifest and preparation status; these candidates are not yet packaged or validated as project Harbor tasks.
 
 The per-task tests and reference solutions are included and will be publicly readable if this repository is public. They must not be included in the agent's working input during evaluation. Public access also means that test answers cannot be considered secret from web-enabled agents or future training data.
 
