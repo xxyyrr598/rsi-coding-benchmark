@@ -1,0 +1,1 @@
+In `/workspace/respondent_counts.xlsx`, create a formatted sheet based on unformatted. Make top-header backgrounds sky blue (#87CEEB) and horizontally center all cell values. Preserve the unformatted sheet and save the workbook at the same path.

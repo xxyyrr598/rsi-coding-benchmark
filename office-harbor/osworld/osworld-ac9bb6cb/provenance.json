@@ -1,0 +1,19 @@
+{
+  "source": "OSWorld",
+  "source_id": "ac9bb6cb-1888-43ab-81e4-a98a547918cd",
+  "source_revision": "98c0c7082d428ab7c713446b7e740b9c502374d9",
+  "split": "train",
+  "source_metrics": "check_page_number_colors",
+  "input_paths": [
+    "/home/user/Desktop/saa-format-guide.pptx"
+  ],
+  "upstream_gui_postconfig_omitted": true,
+  "warnings": [],
+  "reference_solution": "not_provided",
+  "reference_validation": "not_run",
+  "noop_validation": "not_run",
+  "runtime_validation": "not_run",
+  "category": "presentation",
+  "planned_skill_id": "office-presentation-v0",
+  "planned_skill_status": "not_included"
+}

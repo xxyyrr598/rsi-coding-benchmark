@@ -1,0 +1,28 @@
+{
+  "source": "OSWorld",
+  "source_id": "1f18aa87-af6f-41ef-9853-cdb8f32ebdea",
+  "source_revision": "98c0c7082d428ab7c713446b7e740b9c502374d9",
+  "split": "train",
+  "source_metrics": "compare_docx_files",
+  "input_paths": [
+    "/home/user/Desktop/Grammer test 1.docx",
+    "/home/user/Desktop/Grammer test 2.docx",
+    "/home/user/Desktop/Grammer test 3.docx",
+    "/home/user/Desktop/Answer.docx",
+    "/home/user/Desktop/Grammar rules PDF/irregularrules02.pdf",
+    "/home/user/Desktop/Grammar rules PDF/irregularrules01.pdf",
+    "/home/user/Desktop/Grammar rules PDF/fragrules.pdf",
+    "/home/user/Desktop/Grammar rules PDF/csfsrules.pdf",
+    "/home/user/Desktop/Public Lecture Teaching Plan.docx",
+    "/home/user/Desktop/Course Timetable.xlsx"
+  ],
+  "upstream_gui_postconfig_omitted": true,
+  "warnings": [],
+  "reference_solution": "not_provided",
+  "reference_validation": "not_run",
+  "noop_validation": "not_run",
+  "runtime_validation": "not_run",
+  "category": "document",
+  "planned_skill_id": "office-document-v0",
+  "planned_skill_status": "not_included"
+}

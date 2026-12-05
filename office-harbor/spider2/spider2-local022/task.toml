@@ -1,0 +1,18 @@
+[metadata]
+source = "Spider2-Lite"
+source_id = "local022"
+split = "train"
+reference_status = "provided"
+
+[verifier]
+timeout_sec = 600
+
+[agent]
+timeout_sec = 1200
+
+[environment]
+build_timeout_sec = 1200
+cpus = 1
+memory_mb = 4096
+storage_mb = 10240
+gpus = 0

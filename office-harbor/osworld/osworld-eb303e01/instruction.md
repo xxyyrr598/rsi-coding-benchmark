@@ -1,0 +1,8 @@
+Tomorrow, I'm scheduled to deliver a talk, and my PowerPoint slides and speaking notes are saved on the desktop. Help me insert my planned remarks for each slide into the "note" section of the PowerPoint as a reminder. I've completed this task for some slides; assist me in completing the remaining part.
+
+Local initial files:
+- `/home/user/Desktop/lecture1-2021-with-ink.pptx`
+- `/home/user/Desktop/notes.docx`
+
+Required output file paths:
+- `/home/user/Desktop/lecture1-2021-with-ink.pptx`

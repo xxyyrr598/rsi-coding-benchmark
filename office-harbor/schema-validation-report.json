@@ -1,0 +1,9 @@
+{
+  "passed": {
+    "docops": 29,
+    "osworld": 112,
+    "spider2": 50,
+    "theagentcompany": 9
+  },
+  "errors": []
+}

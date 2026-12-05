@@ -1,0 +1,19 @@
+{
+  "source": "Spider2-Lite",
+  "source_id": "local210",
+  "database": "delivery_center",
+  "split": "test",
+  "reference_sql": "provided",
+  "reference_validation": "not_run",
+  "noop_validation": "not_run",
+  "scoring": "SQLite execution + upstream Spider2 compare_pandas_table; parity not validated",
+  "database_sha256": "d882e3e6552634e27739beab4c65fe8ec2086b84155489762f9052a663913f9e",
+  "host_reference_pilot": {
+    "result": "mismatch_or_error",
+    "seconds": 1.09,
+    "harbor_runtime": "not_run"
+  },
+  "category": "sql",
+  "planned_skill_id": "office-sql-analysis-v0",
+  "planned_skill_status": "not_included"
+}

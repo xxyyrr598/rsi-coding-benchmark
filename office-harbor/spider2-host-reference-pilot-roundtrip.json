@@ -1,0 +1,125 @@
+[
+  {
+    "id": "spider2-local003",
+    "pass": false,
+    "error": "re USING (customer_unique_id)\n)\n\nSELECT RFM_Bucket, \n       AVG(total_spent / total_orders) AS avg_sales_per_customer\nFROM RFM\nGROUP BY RFM_Bucket': interrupted",
+    "seconds": 15.06
+  },
+  {
+    "id": "spider2-local004",
+    "pass": true,
+    "seconds": 10.5
+  },
+  {
+    "id": "spider2-local008",
+    "pass": true,
+    "seconds": 1.19
+  },
+  {
+    "id": "spider2-local017",
+    "pass": true,
+    "seconds": 0.92
+  },
+  {
+    "id": "spider2-local019",
+    "pass": true,
+    "seconds": 0.5
+  },
+  {
+    "id": "spider2-local022",
+    "pass": true,
+    "seconds": 0.34
+  },
+  {
+    "id": "spider2-local023",
+    "pass": false,
+    "seconds": 0.06
+  },
+  {
+    "id": "spider2-local029",
+    "pass": false,
+    "seconds": 9.2
+  },
+  {
+    "id": "spider2-local038",
+    "pass": true,
+    "seconds": 0.01
+  },
+  {
+    "id": "spider2-local039",
+    "pass": true,
+    "seconds": 0.12
+  },
+  {
+    "id": "spider2-local058",
+    "pass": true,
+    "seconds": 2.17
+  },
+  {
+    "id": "spider2-local065",
+    "pass": true,
+    "seconds": 0.02
+  },
+  {
+    "id": "spider2-local066",
+    "pass": false,
+    "seconds": 0.02
+  },
+  {
+    "id": "spider2-local075",
+    "pass": false,
+    "error": " = t1.page_id\nJOIN\n    product_purchased AS t3 \nON \n    t3.page_id = t1.page_id\nJOIN\n    product_abandoned AS t4 \nON \n    t4.page_id = t1.page_id;': interrupted",
+    "seconds": 15.01
+  },
+  {
+    "id": "spider2-local078",
+    "pass": true,
+    "seconds": 0.09
+  },
+  {
+    "id": "spider2-local099",
+    "pass": false,
+    "error": "       SELECT\n            DISTINCT ACTOR_PID\n        FROM\n            ACTORS_MOV_COMPARISION\n        WHERE\n            MORE_MOV_BY_YC = 'Y'\n    );': interrupted",
+    "seconds": 15.02
+  },
+  {
+    "id": "spider2-local131",
+    "pass": false,
+    "seconds": 0.01
+  },
+  {
+    "id": "spider2-local163",
+    "pass": true,
+    "seconds": 0.02
+  },
+  {
+    "id": "spider2-local197",
+    "pass": true,
+    "seconds": 0.06
+  },
+  {
+    "id": "spider2-local199",
+    "pass": true,
+    "seconds": 0.08
+  },
+  {
+    "id": "spider2-local210",
+    "pass": false,
+    "seconds": 1.09
+  },
+  {
+    "id": "spider2-local219",
+    "pass": false,
+    "seconds": 3.08
+  },
+  {
+    "id": "spider2-local301",
+    "pass": true,
+    "seconds": 0.06
+  },
+  {
+    "id": "spider2-local309",
+    "pass": false,
+    "seconds": 0.25
+  }
+]

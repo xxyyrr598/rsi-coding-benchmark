@@ -1,0 +1,13 @@
+{
+  "database_sha256": "49446afd935721ee12fc95316fbee9666a3e1bd4872dfa194fe4625d6762a81a",
+  "gold_files": [
+    "local004_a.csv",
+    "local004_b.csv"
+  ],
+  "condition_cols": [
+    0,
+    1,
+    2
+  ],
+  "ignore_order": true
+}

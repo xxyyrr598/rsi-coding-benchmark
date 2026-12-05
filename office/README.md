@@ -1,6 +1,6 @@
 # Office benchmark candidates
 
-This directory contains a **provisional selection manifest**, not 200 runnable Harbor tasks. It covers spreadsheet work, documents, presentations, and SQL data analysis. Task selection, environment setup, reference solutions, verifier adaptation, and validation remain in progress.
+This directory contains a **provisional selection manifest**. Conversion drafts for these tasks are in [`../office-harbor/`](../office-harbor/); they still require external input preparation and runtime verification. Task selection, reference solutions, verifier adaptation, and validation remain in progress.
 
 | Category | OSWorld | TheAgentCompany | DocOps | Spider 2.0 Lite | Total |
 | --- | ---: | ---: | ---: | ---: | ---: |

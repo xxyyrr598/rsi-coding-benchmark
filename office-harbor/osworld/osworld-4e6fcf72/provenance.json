@@ -1,0 +1,21 @@
+{
+  "source": "OSWorld",
+  "source_id": "4e6fcf72-daf3-439f-a232-c434ce416af6",
+  "source_revision": "98c0c7082d428ab7c713446b7e740b9c502374d9",
+  "split": "train",
+  "source_metrics": "compare_table",
+  "input_paths": [
+    "/home/user/Employee_Age_By_Birthday.xlsx"
+  ],
+  "upstream_gui_postconfig_omitted": true,
+  "warnings": [
+    "manual_initial_state:host_reference_date"
+  ],
+  "reference_solution": "not_provided",
+  "reference_validation": "not_run",
+  "noop_validation": "not_run",
+  "runtime_validation": "not_run",
+  "category": "spreadsheet",
+  "planned_skill_id": "office-spreadsheet-v0",
+  "planned_skill_status": "not_included"
+}

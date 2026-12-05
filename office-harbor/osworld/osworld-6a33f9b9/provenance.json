@@ -1,0 +1,19 @@
+{
+  "source": "OSWorld",
+  "source_id": "6a33f9b9-0a56-4844-9c3f-96ec3ffb3ba2",
+  "source_revision": "98c0c7082d428ab7c713446b7e740b9c502374d9",
+  "split": "test",
+  "source_metrics": "check_highlighted_words",
+  "input_paths": [
+    "/home/user/Desktop/sample-recruitment-phone-script.odt"
+  ],
+  "upstream_gui_postconfig_omitted": true,
+  "warnings": [],
+  "reference_solution": "not_provided",
+  "reference_validation": "not_run",
+  "noop_validation": "not_run",
+  "runtime_validation": "not_run",
+  "category": "document",
+  "planned_skill_id": "office-document-v0",
+  "planned_skill_status": "not_included"
+}

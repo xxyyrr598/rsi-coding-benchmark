@@ -1,0 +1,1 @@
+Use `/workspace/inputs/april-attendance-data.csv` and `/workspace/inputs/salary-rates.pdf` to calculate each employee’s total earnings. Round up total hours per employee, not each individual day. Save `/workspace/april-payroll.xlsx` with Name and Total Earnings columns.

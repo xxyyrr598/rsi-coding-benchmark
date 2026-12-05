@@ -1,0 +1,25 @@
+{
+  "source": "OSWorld",
+  "source_id": "bf4e9888-f10f-47af-8dba-76413038b73c",
+  "source_revision": "98c0c7082d428ab7c713446b7e740b9c502374d9",
+  "split": "train",
+  "source_metrics": "compare_pptx_files",
+  "input_paths": [
+    "/home/user/Desktop/4.3-Template_4.29.2016.pptx",
+    "/home/user/Desktop/pic1.png",
+    "/home/user/Desktop/pic2.png",
+    "/home/user/Desktop/pic3.png",
+    "/home/user/Desktop/pic4.png",
+    "/home/user/Desktop/pic5.png",
+    "/home/user/Desktop/pic6.png"
+  ],
+  "upstream_gui_postconfig_omitted": true,
+  "warnings": [],
+  "reference_solution": "not_provided",
+  "reference_validation": "not_run",
+  "noop_validation": "not_run",
+  "runtime_validation": "not_run",
+  "category": "presentation",
+  "planned_skill_id": "office-presentation-v0",
+  "planned_skill_status": "not_included"
+}

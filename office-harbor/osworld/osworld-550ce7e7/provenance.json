@@ -1,0 +1,24 @@
+{
+  "source": "OSWorld",
+  "source_id": "550ce7e7-747b-495f-b122-acdc4d0b8e54",
+  "source_revision": "98c0c7082d428ab7c713446b7e740b9c502374d9",
+  "split": "test",
+  "source_metrics": [
+    "compare_pptx_files",
+    "compare_pptx_files"
+  ],
+  "input_paths": [
+    "/home/user/Desktop/New_Club_Spring_2018_Training.pptx"
+  ],
+  "upstream_gui_postconfig_omitted": true,
+  "warnings": [
+    "manual_initial_state:execute"
+  ],
+  "reference_solution": "not_provided",
+  "reference_validation": "not_run",
+  "noop_validation": "not_run",
+  "runtime_validation": "not_run",
+  "category": "presentation",
+  "planned_skill_id": "office-presentation-v0",
+  "planned_skill_status": "not_included"
+}

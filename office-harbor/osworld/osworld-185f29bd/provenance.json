@@ -1,0 +1,20 @@
+{
+  "source": "OSWorld",
+  "source_id": "185f29bd-5da0-40a6-b69c-ba7f4e0324ef",
+  "source_revision": "98c0c7082d428ab7c713446b7e740b9c502374d9",
+  "split": "test",
+  "source_metrics": "compare_pdf_form_fields",
+  "input_paths": [
+    "/home/user/Desktop/Employee Performance Evaluation Summary.xlsx",
+    "/home/user/Desktop/review_template.pdf"
+  ],
+  "upstream_gui_postconfig_omitted": true,
+  "warnings": [],
+  "reference_solution": "not_provided",
+  "reference_validation": "not_run",
+  "noop_validation": "not_run",
+  "runtime_validation": "not_run",
+  "category": "document",
+  "planned_skill_id": "office-document-v0",
+  "planned_skill_status": "not_included"
+}

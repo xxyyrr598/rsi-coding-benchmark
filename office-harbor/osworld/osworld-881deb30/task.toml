@@ -1,0 +1,18 @@
+[metadata]
+source = "OSWorld"
+source_id = "881deb30-9549-4583-a841-8270c65f2a17"
+split = "test"
+reference_status = "no_executable_reference"
+
+[verifier]
+timeout_sec = 600
+
+[agent]
+timeout_sec = 1200
+
+[environment]
+build_timeout_sec = 2400
+cpus = 1
+memory_mb = 4096
+storage_mb = 10240
+gpus = 0

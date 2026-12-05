@@ -1,0 +1,13 @@
+{
+  "mode": "selected_file_checkpoints",
+  "checks": [
+    [
+      "grade_checkpoint2",
+      1
+    ],
+    [
+      "grade_checkpoint3",
+      1
+    ]
+  ]
+}

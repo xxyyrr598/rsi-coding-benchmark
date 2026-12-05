@@ -1,0 +1,3 @@
+Could you help me find the sellers who excel in the following categories, considering only delivered orders: the seller with the highest number of distinct customer unique IDs, the seller with the highest profit (calculated as price minus freight value), the seller with the highest number of distinct orders, and the seller with the most 5-star ratings? For each category, please provide the seller ID and the corresponding value, labeling each row with a description of the achievement.
+
+The SQLite database is at `/workspace/database.sqlite`. Write one SQLite query to `/workspace/solution.sql`. Do not modify the database.
