@@ -1,0 +1,426 @@
+[
+ {
+  "task_id": "docops-07f46b2c727c",
+  "source_id": "composite_same_type__wordc_008_reorder_sections_and_apply_blue_heading_theme_seed",
+  "path": "harbor-tasks/office/docops/docops-07f46b2c727c",
+  "removed_skill_copy_count": 8,
+  "reference_solution": "handwritten_solve_sh",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "docops-0816bbebcf4e",
+  "source_id": "atomic__ppt_006_delete_outdated_slide_seed",
+  "path": "harbor-tasks/office/docops/docops-0816bbebcf4e",
+  "removed_skill_copy_count": 8,
+  "reference_solution": "handwritten_solve_sh",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "docops-16ab103c57a0",
+  "source_id": "atomic__ppt_003_theme_transfer_seed",
+  "path": "harbor-tasks/office/docops/docops-16ab103c57a0",
+  "removed_skill_copy_count": 8,
+  "reference_solution": "handwritten_solve_sh",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "docops-1c3caa84c6ed",
+  "source_id": "atomic__ppt_001_generate_risk_points_seed",
+  "path": "harbor-tasks/office/docops/docops-1c3caa84c6ed",
+  "removed_skill_copy_count": 8,
+  "reference_solution": "handwritten_solve_sh",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "docops-3dcaf2b4dabd",
+  "source_id": "atomic__ppt_008_bullet_editing_seed",
+  "path": "harbor-tasks/office/docops/docops-3dcaf2b4dabd",
+  "removed_skill_copy_count": 8,
+  "reference_solution": "handwritten_solve_sh",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "docops-492837bf4fc3",
+  "source_id": "composite_same_type__wordc_005_extract_fields_into_cover_table_and_highlight_seed",
+  "path": "harbor-tasks/office/docops/docops-492837bf4fc3",
+  "removed_skill_copy_count": 8,
+  "reference_solution": "handwritten_solve_sh",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "docops-58bc2e734a4a",
+  "source_id": "atomic__word_012_table_structure_seed",
+  "path": "harbor-tasks/office/docops/docops-58bc2e734a4a",
+  "removed_skill_copy_count": 8,
+  "reference_solution": "handwritten_solve_sh",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "docops-59e3f40e200b",
+  "source_id": "composite_same_type__wordc_003_find_conflict_and_highlight_evidence_seed",
+  "path": "harbor-tasks/office/docops/docops-59e3f40e200b",
+  "removed_skill_copy_count": 8,
+  "reference_solution": "handwritten_solve_sh",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "docops-617d95d5f0c0",
+  "source_id": "atomic__ppt_004_slide_reorder_seed",
+  "path": "harbor-tasks/office/docops/docops-617d95d5f0c0",
+  "removed_skill_copy_count": 8,
+  "reference_solution": "handwritten_solve_sh",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "docops-77a54eb5bc5e",
+  "source_id": "atomic__word_009_clause_highlighting_seed",
+  "path": "harbor-tasks/office/docops/docops-77a54eb5bc5e",
+  "removed_skill_copy_count": 8,
+  "reference_solution": "handwritten_solve_sh",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "docops-802b5bc41101",
+  "source_id": "atomic__word_004_transcript_style_consistency_seed",
+  "path": "harbor-tasks/office/docops/docops-802b5bc41101",
+  "removed_skill_copy_count": 8,
+  "reference_solution": "handwritten_solve_sh",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "docops-848be3232121",
+  "source_id": "composite_same_type__wordc_002_reorder_sections_then_generate_summary_seed",
+  "path": "harbor-tasks/office/docops/docops-848be3232121",
+  "removed_skill_copy_count": 8,
+  "reference_solution": "handwritten_solve_sh",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "docops-86f1476da6b9",
+  "source_id": "cross_doc_docops__wordxr_004_mou_template_scope_term_and_contacts_seed",
+  "path": "harbor-tasks/office/docops/docops-86f1476da6b9",
+  "removed_skill_copy_count": 8,
+  "reference_solution": "handwritten_solve_sh",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "docops-883f2724c110",
+  "source_id": "atomic__word_011_theme_transfer_seed",
+  "path": "harbor-tasks/office/docops/docops-883f2724c110",
+  "removed_skill_copy_count": 8,
+  "reference_solution": "handwritten_solve_sh",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "docops-916221e19ef5",
+  "source_id": "composite_same_type__wordc_007_delete_blank_page_and_generate_profile_seed",
+  "path": "harbor-tasks/office/docops/docops-916221e19ef5",
+  "removed_skill_copy_count": 8,
+  "reference_solution": "handwritten_solve_sh",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "docops-92f71d029cfe",
+  "source_id": "atomic__word_007_summary_generation_seed",
+  "path": "harbor-tasks/office/docops/docops-92f71d029cfe",
+  "removed_skill_copy_count": 8,
+  "reference_solution": "handwritten_solve_sh",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "docops-a37761a92627",
+  "source_id": "composite_same_type__wordc_010_reason_and_rewrite_summary_note_seed",
+  "path": "harbor-tasks/office/docops/docops-a37761a92627",
+  "removed_skill_copy_count": 8,
+  "reference_solution": "handwritten_solve_sh",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "docops-b25d49cd2dbb",
+  "source_id": "atomic__word_010_image_layout_seed",
+  "path": "harbor-tasks/office/docops/docops-b25d49cd2dbb",
+  "removed_skill_copy_count": 8,
+  "reference_solution": "handwritten_solve_sh",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "docops-b6bbcd4514de",
+  "source_id": "atomic__word_003_client_letter_editing_seed",
+  "path": "harbor-tasks/office/docops/docops-b6bbcd4514de",
+  "removed_skill_copy_count": 8,
+  "reference_solution": "handwritten_solve_sh",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "docops-baee614b65c6",
+  "source_id": "cross_doc_docops__wordxr_001_publish_minutes_from_agenda_attendance_and_motion_log_seed",
+  "path": "harbor-tasks/office/docops/docops-baee614b65c6",
+  "removed_skill_copy_count": 0,
+  "reference_solution": "handwritten_solve_sh",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "docops-cb93455651f8",
+  "source_id": "atomic__ppt_005_table_structure_seed",
+  "path": "harbor-tasks/office/docops/docops-cb93455651f8",
+  "removed_skill_copy_count": 8,
+  "reference_solution": "handwritten_solve_sh",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "docops-cfd1b39ca485",
+  "source_id": "composite_same_type__wordc_006_rewrite_letter_and_match_body_style_seed",
+  "path": "harbor-tasks/office/docops/docops-cfd1b39ca485",
+  "removed_skill_copy_count": 8,
+  "reference_solution": "handwritten_solve_sh",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "docops-d9ea4fb290c6",
+  "source_id": "atomic__word_006_section_reorder_seed",
+  "path": "harbor-tasks/office/docops/docops-d9ea4fb290c6",
+  "removed_skill_copy_count": 8,
+  "reference_solution": "handwritten_solve_sh",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "docops-dca37e0b0b20",
+  "source_id": "atomic__word_002_resume_blank_first_page_seed",
+  "path": "harbor-tasks/office/docops/docops-dca37e0b0b20",
+  "removed_skill_copy_count": 8,
+  "reference_solution": "handwritten_solve_sh",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "docops-dce2495cbaee",
+  "source_id": "atomic__word_001_engineering_report_toc_hierarchy_seed",
+  "path": "harbor-tasks/office/docops/docops-dce2495cbaee",
+  "removed_skill_copy_count": 8,
+  "reference_solution": "handwritten_solve_sh",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "docops-e96e613b67ad",
+  "source_id": "atomic__ppt_002_alignment_layout_seed",
+  "path": "harbor-tasks/office/docops/docops-e96e613b67ad",
+  "removed_skill_copy_count": 8,
+  "reference_solution": "handwritten_solve_sh",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "docops-f578ab0f40d2",
+  "source_id": "composite_same_type__wordc_001_repair_hierarchy_and_standardize_styles_seed",
+  "path": "harbor-tasks/office/docops/docops-f578ab0f40d2",
+  "removed_skill_copy_count": 8,
+  "reference_solution": "handwritten_solve_sh",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "docops-fce03fed532d",
+  "source_id": "composite_same_type__wordc_004_insert_status_column_and_formalize_notes_seed",
+  "path": "harbor-tasks/office/docops/docops-fce03fed532d",
+  "removed_skill_copy_count": 8,
+  "reference_solution": "handwritten_solve_sh",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "docops-ffc005652bd3",
+  "source_id": "composite_same_type__wordc_009_insert_status_column_from_notes_seed",
+  "path": "harbor-tasks/office/docops/docops-ffc005652bd3",
+  "removed_skill_copy_count": 8,
+  "reference_solution": "handwritten_solve_sh",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "docops-e5097bbf4855",
+  "source_id": "atomic__excel_003_risk_highlighting_seed",
+  "path": "harbor-tasks/office/docops/docops-e5097bbf4855",
+  "removed_skill_copy_count": 8,
+  "reference_solution": "handwritten_solve_sh",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "docops-7e6bed6a8738",
+  "source_id": "atomic__excel_004_project_sheet_structure_seed",
+  "path": "harbor-tasks/office/docops/docops-7e6bed6a8738",
+  "removed_skill_copy_count": 8,
+  "reference_solution": "handwritten_solve_sh",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "docops-07e9cc933387",
+  "source_id": "atomic__excel_012_archive_sheet_delete_seed",
+  "path": "harbor-tasks/office/docops/docops-07e9cc933387",
+  "removed_skill_copy_count": 8,
+  "reference_solution": "handwritten_solve_sh",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "docops-01ec8e93d61c",
+  "source_id": "atomic__excel_013_workbook_reorder_seed",
+  "path": "harbor-tasks/office/docops/docops-01ec8e93d61c",
+  "removed_skill_copy_count": 8,
+  "reference_solution": "handwritten_solve_sh",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "docops-c877ce862dad",
+  "source_id": "atomic__excel_001_budget_bucket_totals_seed",
+  "path": "harbor-tasks/office/docops/docops-c877ce862dad",
+  "removed_skill_copy_count": 8,
+  "reference_solution": "handwritten_solve_sh",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "docops-86ae5cb71c58",
+  "source_id": "atomic__excel_002_last_nonblank_lookup_seed",
+  "path": "harbor-tasks/office/docops/docops-86ae5cb71c58",
+  "removed_skill_copy_count": 8,
+  "reference_solution": "handwritten_solve_sh",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "docops-cb7f8c8b41ea",
+  "source_id": "atomic__excel_005_summary_conflict_reasoning_seed",
+  "path": "harbor-tasks/office/docops/docops-cb7f8c8b41ea",
+  "removed_skill_copy_count": 8,
+  "reference_solution": "handwritten_solve_sh",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "docops-b5919206f2ec",
+  "source_id": "atomic__excel_006_summary_generation_seed",
+  "path": "harbor-tasks/office/docops/docops-b5919206f2ec",
+  "removed_skill_copy_count": 8,
+  "reference_solution": "handwritten_solve_sh",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "docops-2342ac7b1390",
+  "source_id": "atomic__excel_007_exception_credit_extraction_seed",
+  "path": "harbor-tasks/office/docops/docops-2342ac7b1390",
+  "removed_skill_copy_count": 8,
+  "reference_solution": "handwritten_solve_sh",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "docops-6030690bc068",
+  "source_id": "atomic__excel_008_client_update_editing_seed",
+  "path": "harbor-tasks/office/docops/docops-6030690bc068",
+  "removed_skill_copy_count": 8,
+  "reference_solution": "handwritten_solve_sh",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "docops-16d116b39d50",
+  "source_id": "atomic__excel_009_body_style_consistency_seed",
+  "path": "harbor-tasks/office/docops/docops-16d116b39d50",
+  "removed_skill_copy_count": 8,
+  "reference_solution": "handwritten_solve_sh",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "docops-9958b2a92ee4",
+  "source_id": "atomic__excel_010_print_layout_control_seed",
+  "path": "harbor-tasks/office/docops/docops-9958b2a92ee4",
+  "removed_skill_copy_count": 8,
+  "reference_solution": "handwritten_solve_sh",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "docops-142e216bb755",
+  "source_id": "atomic__excel_011_theme_transfer_seed",
+  "path": "harbor-tasks/office/docops/docops-142e216bb755",
+  "removed_skill_copy_count": 8,
+  "reference_solution": "handwritten_solve_sh",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "docops-61ca9d554fca",
+  "source_id": "atomic__excel_014_outline_hierarchy_seed",
+  "path": "harbor-tasks/office/docops/docops-61ca9d554fca",
+  "removed_skill_copy_count": 8,
+  "reference_solution": "handwritten_solve_sh",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "docops-c78726cdab34",
+  "source_id": "atomic__ppt_007_cross_slide_extraction_seed",
+  "path": "harbor-tasks/office/docops/docops-c78726cdab34",
+  "removed_skill_copy_count": 8,
+  "reference_solution": "handwritten_solve_sh",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "docops-c8e738678fa6",
+  "source_id": "atomic__ppt_009_metric_conflict_reasoning_seed",
+  "path": "harbor-tasks/office/docops/docops-c8e738678fa6",
+  "removed_skill_copy_count": 8,
+  "reference_solution": "handwritten_solve_sh",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "docops-2d87e2609d79",
+  "source_id": "atomic__ppt_010_style_consistency_seed",
+  "path": "harbor-tasks/office/docops/docops-2d87e2609d79",
+  "removed_skill_copy_count": 8,
+  "reference_solution": "handwritten_solve_sh",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "docops-d77aa255b85a",
+  "source_id": "atomic__ppt_011_highlight_key_item_seed",
+  "path": "harbor-tasks/office/docops/docops-d77aa255b85a",
+  "removed_skill_copy_count": 8,
+  "reference_solution": "handwritten_solve_sh",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "docops-3ba20027254c",
+  "source_id": "atomic__ppt_012_outline_hierarchy_seed",
+  "path": "harbor-tasks/office/docops/docops-3ba20027254c",
+  "removed_skill_copy_count": 8,
+  "reference_solution": "handwritten_solve_sh",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "docops-1bbc364b0f62",
+  "source_id": "atomic__word_005_meeting_minutes_extraction_seed",
+  "path": "harbor-tasks/office/docops/docops-1bbc364b0f62",
+  "removed_skill_copy_count": 8,
+  "reference_solution": "handwritten_solve_sh",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "docops-2795b24546a5",
+  "source_id": "atomic__word_008_policy_conflict_reasoning_seed",
+  "path": "harbor-tasks/office/docops/docops-2795b24546a5",
+  "removed_skill_copy_count": 8,
+  "reference_solution": "handwritten_solve_sh",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "docops-2abd356d98b1",
+  "source_id": "composite_same_type__excelc_007_delete_archive_and_generate_cover_note_seed",
+  "path": "harbor-tasks/office/docops/docops-2abd356d98b1",
+  "removed_skill_copy_count": 8,
+  "reference_solution": "handwritten_solve_sh",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "docops-7c15f4461627",
+  "source_id": "composite_same_type__excelc_008_reorder_tabs_and_apply_review_theme_seed",
+  "path": "harbor-tasks/office/docops/docops-7c15f4461627",
+  "removed_skill_copy_count": 8,
+  "reference_solution": "handwritten_solve_sh",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "docops-8917776cba81",
+  "source_id": "composite_same_type__excelc_009_insert_owner_column_from_lookup_seed",
+  "path": "harbor-tasks/office/docops/docops-8917776cba81",
+  "removed_skill_copy_count": 8,
+  "reference_solution": "handwritten_solve_sh",
+  "runtime_validation": "oracle_run"
+ }
+]

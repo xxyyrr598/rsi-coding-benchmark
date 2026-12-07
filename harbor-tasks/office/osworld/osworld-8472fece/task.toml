@@ -1,0 +1,23 @@
+[metadata]
+source = "OSWorld"
+source_id = "8472fece-c7dd-4241-8d65-9b3cd1a0b568"
+split = "test"
+reference_status = "verified"
+
+rsi_task_id = "osworld-8472fece"
+rsi_source_id = "8472fece-c7dd-4241-8d65-9b3cd1a0b568"
+rsi_split = "test"
+rsi_skill = "office-osworld-v0"
+
+[verifier]
+timeout_sec = 600
+
+[agent]
+timeout_sec = 1200
+
+[environment]
+build_timeout_sec = 2400
+cpus = 1
+memory_mb = 4096
+storage_mb = 10240
+gpus = 0

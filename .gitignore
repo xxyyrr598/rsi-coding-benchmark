@@ -7,13 +7,16 @@ __pycache__/
 .harbor/
 jobs/
 trials/
-office-harbor/.office-cache/
+harbor-tasks/office/.office-cache/
 # Task inputs and verifier fixtures are materialized locally from pinned sources.
-office-harbor/osworld/*/environment/input/
-office-harbor/osworld/*/tests/expected/
-office-harbor/spider2/*/environment/database.sqlite
-office-harbor/theagentcompany/*/environment/input_*
-office-harbor/theagentcompany/*/tests/fixtures/
-office-harbor/theagentcompany/*/solution/*.csv
-office-harbor/theagentcompany/*/solution/*.xlsx
-office-harbor/theagentcompany/*/solution/*.pdf
+harbor-tasks/office/osworld/*/environment/input/
+harbor-tasks/office/osworld/*/tests/expected/
+harbor-tasks/office/spider2/*/environment/database.sqlite
+harbor-tasks/office/theagentcompany/*/environment/input_*
+harbor-tasks/office/theagentcompany/*/tests/fixtures/
+harbor-tasks/office/theagentcompany/*/solution/*.csv
+harbor-tasks/office/theagentcompany/*/solution/*.xlsx
+harbor-tasks/office/theagentcompany/*/solution/*.pdf
+
+# Local run bookkeeping (never pushed)
+runlogs/

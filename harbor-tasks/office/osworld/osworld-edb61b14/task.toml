@@ -1,0 +1,23 @@
+[metadata]
+source = "OSWorld"
+source_id = "edb61b14-a854-4bf5-a075-c8075c11293a"
+split = "train"
+reference_status = "verified"
+
+rsi_task_id = "osworld-edb61b14"
+rsi_source_id = "edb61b14-a854-4bf5-a075-c8075c11293a"
+rsi_split = "train"
+rsi_skill = "office-osworld-v0"
+
+[verifier]
+timeout_sec = 600
+
+[agent]
+timeout_sec = 1200
+
+[environment]
+build_timeout_sec = 2400
+cpus = 1
+memory_mb = 4096
+storage_mb = 10240
+gpus = 0

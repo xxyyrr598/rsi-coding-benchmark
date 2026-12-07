@@ -1,0 +1,17 @@
+{
+  "source": "TheAgentCompany",
+  "source_id": "finance-create-10k-income-report",
+  "split": "train",
+  "upstream_revision": "98b68ef82a47690c316f42fddb05baafaab56851",
+  "original_service_and_trajectory_checkpoints": "not preserved; see local instruction and selected checks",
+  "warnings": [
+    "chat and access checkpoints omitted; upstream grade_checkpoint3 company-name check is weak"
+  ],
+  "reference_solution": "ground_truth_artifact_copy",
+  "reference_validation": "passed",
+  "noop_validation": "correctly_failed",
+  "runtime_validation": "oracle_run",
+  "category": "spreadsheet",
+  "planned_skill_id": "office-spreadsheet-v0",
+  "planned_skill_status": "not_included"
+}

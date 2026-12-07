@@ -1,0 +1,19 @@
+{
+  "source": "OSWorld",
+  "source_id": "1e8df695-bd1b-45b3-b557-e7d599cf7597",
+  "source_revision": "98c0c7082d428ab7c713446b7e740b9c502374d9",
+  "split": "test",
+  "source_metrics": "compare_table",
+  "input_paths": [
+    "/home/user/WeeklySales.xlsx"
+  ],
+  "upstream_gui_postconfig_omitted": true,
+  "warnings": [],
+  "reference_solution": "ground_truth_artifact_copy",
+  "reference_validation": "passed",
+  "noop_validation": "correctly_failed",
+  "runtime_validation": "oracle_run",
+  "category": "spreadsheet",
+  "planned_skill_id": "office-spreadsheet-v0",
+  "planned_skill_status": "not_included"
+}

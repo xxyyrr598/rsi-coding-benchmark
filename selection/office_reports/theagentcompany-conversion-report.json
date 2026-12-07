@@ -1,0 +1,66 @@
+[
+ {
+  "task_id": "tac-0262a8e0b7d9",
+  "source_id": "admin-make-spreadsheet",
+  "path": "harbor-tasks/office/theagentcompany/tac-0262a8e0b7d9",
+  "removed_skill_copy_count": 0,
+  "reference_solution": "ground_truth_artifact_copy",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "tac-90c83d413678",
+  "source_id": "admin-remove-pages-pdf",
+  "path": "harbor-tasks/office/theagentcompany/tac-90c83d413678",
+  "removed_skill_copy_count": 0,
+  "reference_solution": "ground_truth_artifact_copy",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "tac-96abc12146df",
+  "source_id": "admin-mass-forms-filling",
+  "path": "harbor-tasks/office/theagentcompany/tac-96abc12146df",
+  "removed_skill_copy_count": 0,
+  "reference_solution": "ground_truth_artifact_copy",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "tac-aad5c4be2070",
+  "source_id": "hr-organize-talent-info",
+  "path": "harbor-tasks/office/theagentcompany/tac-aad5c4be2070",
+  "removed_skill_copy_count": 0,
+  "reference_solution": "ground_truth_artifact_copy",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "tac-e78081639fa7",
+  "source_id": "finance-expense-validation",
+  "path": "harbor-tasks/office/theagentcompany/tac-e78081639fa7",
+  "removed_skill_copy_count": 0,
+  "reference_solution": "ground_truth_artifact_copy",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "tac-f31e0f38701e",
+  "source_id": "ds-format-excel-sheets",
+  "path": "harbor-tasks/office/theagentcompany/tac-f31e0f38701e",
+  "removed_skill_copy_count": 0,
+  "reference_solution": "ground_truth_artifact_copy",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "tac-f8621c9a0c06",
+  "source_id": "ds-fix-table-values-and-missing-answers",
+  "path": "harbor-tasks/office/theagentcompany/tac-f8621c9a0c06",
+  "removed_skill_copy_count": 0,
+  "reference_solution": "ground_truth_artifact_copy",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "tac-fab95ba0702a",
+  "source_id": "finance-create-10k-income-report",
+  "path": "harbor-tasks/office/theagentcompany/tac-fab95ba0702a",
+  "removed_skill_copy_count": 0,
+  "reference_solution": "ground_truth_artifact_copy",
+  "runtime_validation": "oracle_run"
+ }
+]

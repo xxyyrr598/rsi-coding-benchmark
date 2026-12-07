@@ -1,6 +1,15 @@
-# RSI Coding Benchmark (candidate)
+# RSI Benchmark: 200 Coding + 200 Office tasks
 
-200 candidate Coding tasks in Harbor format, with three initial skills. This is a work in progress; reference-solution, no-op and model baseline runs have not been completed.
+Two 200-task halves in Harbor format, with three initial skills for the coding
+half. Every task has a reference solution that scores `oracle = 1.0`; model
+baseline runs have not been measured yet.
+
+| Half | Tasks | Oracle 1.0 | No-op 0.0 | Sources |
+| --- | ---: | ---: | ---: | --- |
+| Coding | 200 | 200 | - | SWE-Gym, SWE-bench-Live, Terminal-Bench 2.1, terminal-bench-1 |
+| Office | 200 | 200 | 198 | OSWorld, DocOps, Spider2-Lite, TheAgentCompany |
+
+Coding task categories:
 
 | Category | Total | Train | Test | Skill |
 | --- | ---: | ---: | ---: | --- |
@@ -10,20 +19,48 @@
 
 ## Contents
 
-- `harbor-tasks/swegym/`: 70 SWE-Gym tasks.
-- `harbor-tasks/swe-live/`: 90 SWE-bench-Live tasks.
-- `harbor-tasks/terminal21/`: 16 Terminal-Bench 2.1 tasks.
-- `harbor-tasks/legacy24/`: 24 tasks from the `terminal-bench-1` repository snapshot, converted to Harbor.
-- `skills/`: draft initial skills.
-- `selection/`: source IDs, provisional splits, categories, skill mapping, and package paths.
-- `office/`: a separate, provisional 200-task Office selection manifest and preparation status; the converted drafts have not yet been runtime-validated.
-- `office-harbor/`: 200 Office Harbor conversion drafts. Prepare external inputs as described there before building; none has completed Harbor runtime validation.
+Both halves use the same Harbor task layout under one root:
+
+```
+harbor-tasks/
+├── coding/           200 tasks (validated: oracle = 1.0)
+│   ├── swegym/       70  SWE-Gym
+│   ├── swe-live/     90  SWE-bench-Live
+│   ├── terminal21/   16  Terminal-Bench 2.1
+│   └── legacy24/     24  terminal-bench-1 snapshot
+└── office/           200 tasks (validated: oracle = 1.0)
+    ├── osworld/      99  OSWorld Calc / Writer / Impress
+    ├── docops/       53  DocOps DocumentBenchmark
+    ├── spider2/      40  Spider2-Lite local SQLite
+    └── theagentcompany/ 8  TheAgentCompany file tasks
+```
+
+- `skills/`: three draft initial skills for the coding half.
+- `selection/`: source IDs, provisional splits, categories, skill mapping and
+  package paths for **both** halves (`coding_manifest.*`, `office_manifest.*`),
+  plus the office validation index (`office_index.jsonl`), the pinned download
+  manifest (`office_asset_manifest.json`) and per-source conversion reports
+  (`office_reports/`).
+- `harbor-tasks/office/README.md`: how to prepare office inputs, current
+  validation state, and the known differences from the coding half.
+- `harbor-tasks/office/known-issues.md`: upstream tasks that cannot pass, and
+  why; they are not part of the 200.
 
 The per-task tests and reference solutions are included and will be publicly readable if this repository is public. They must not be included in the agent's working input during evaluation. Public access also means that test answers cannot be considered secret from web-enabled agents or future training data.
 
 ## Status and scope
 
-All task directories passed static checks, but no task image has been built or executed locally. Images and the repositories contained in them are not distributed here; they are referenced by the task's Dockerfile or configuration and may need to be downloaded. The Live scoring integration is custom and has not been compared with upstream results through real execution. Test dependencies may require internet access. Initial skills are examples and have not been evaluated.
+- **Coding half**: all 200 tasks passed a reference-solution run (`-a oracle`) in
+  Harbor 0.27.0; see `runlogs/results.tsv` for the recorded rewards.
+- **Office half**: all 200 tasks passed `-a oracle`, and 198 of 200 also fail
+  `-a nop`; the two exceptions are documented in
+  `harbor-tasks/office/REFERENCE_VALIDATION.md`.
+- Images and the repositories contained in them are not distributed here; they
+  are referenced by each task's Dockerfile and may need to be downloaded. Office
+  inputs are materialized with `harbor-tasks/office/tools/materialize_inputs.py`.
+  The Live scoring integration is custom and has not been compared with upstream
+  results through real execution. Test dependencies may require internet access.
+  Initial skills are examples and have not been evaluated.
 
 The full upstream dataset snapshots and selection scripts are not included. `source_snapshot_path` fields in the manifest refer to the original local preparation cache; those paths are provenance records and are not present in this repository. `source_snapshot_sha256` records the original cache hash. See the individual `source_url` and `source_id` fields for upstream provenance.
 
@@ -32,13 +69,13 @@ The full upstream dataset snapshots and selection scripts are not included. `sou
 With Docker and Harbor 0.27.0 installed, try the reference solution first:
 
 ```bash
-harbor run -p harbor-tasks/swegym/swe-gym--bokeh__bokeh-13289 -a oracle
+harbor run -p harbor-tasks/coding/swegym/swe-gym--bokeh__bokeh-13289 -a oracle
 ```
 
 To run Codex with the matching draft skill and xhigh reasoning effort, supply your model ID and API credentials separately:
 
 ```bash
-harbor run -p harbor-tasks/swegym/swe-gym--bokeh__bokeh-13289 \
+harbor run -p harbor-tasks/coding/swegym/swe-gym--bokeh__bokeh-13289 \
   -a codex -m YOUR_MODEL_ID \
   --ak reasoning_effort=xhigh \
   --skill skills/coding-bugfix-v0
@@ -46,7 +83,9 @@ harbor run -p harbor-tasks/swegym/swe-gym--bokeh__bokeh-13289 \
 
 Replace `YOUR_MODEL_ID` with the actual model identifier accepted by your API provider. `--ak reasoning_effort=xhigh` configures the Codex agent's reasoning effort; the selected model and provider must support that setting. Use the same agent, model, reasoning effort, and initial skill version across comparable runs.
 
-These commands have not yet been validated on a Docker host. Verify reference and unchanged-input runs before treating any task as ready.
+Reference and unchanged-input runs were verified on a Docker host for all 400
+task directories. Model baselines are still unmeasured, so the 30%-60%
+difficulty target remains unvalidated.
 
 ## Sources
 

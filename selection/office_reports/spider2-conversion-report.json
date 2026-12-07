@@ -1,0 +1,322 @@
+[
+ {
+  "task_id": "spider2-local004",
+  "source_id": "local004",
+  "path": "harbor-tasks/office/spider2/spider2-local004",
+  "removed_skill_copy_count": 0,
+  "reference_solution": "ground_truth_artifact_copy",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "spider2-local007",
+  "source_id": "local007",
+  "path": "harbor-tasks/office/spider2/spider2-local007",
+  "removed_skill_copy_count": 0,
+  "reference_solution": "ground_truth_artifact_copy",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "spider2-local008",
+  "source_id": "local008",
+  "path": "harbor-tasks/office/spider2/spider2-local008",
+  "removed_skill_copy_count": 0,
+  "reference_solution": "ground_truth_artifact_copy",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "spider2-local017",
+  "source_id": "local017",
+  "path": "harbor-tasks/office/spider2/spider2-local017",
+  "removed_skill_copy_count": 0,
+  "reference_solution": "ground_truth_artifact_copy",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "spider2-local018",
+  "source_id": "local018",
+  "path": "harbor-tasks/office/spider2/spider2-local018",
+  "removed_skill_copy_count": 0,
+  "reference_solution": "ground_truth_artifact_copy",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "spider2-local019",
+  "source_id": "local019",
+  "path": "harbor-tasks/office/spider2/spider2-local019",
+  "removed_skill_copy_count": 0,
+  "reference_solution": "ground_truth_artifact_copy",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "spider2-local020",
+  "source_id": "local020",
+  "path": "harbor-tasks/office/spider2/spider2-local020",
+  "removed_skill_copy_count": 0,
+  "reference_solution": "ground_truth_artifact_copy",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "spider2-local021",
+  "source_id": "local021",
+  "path": "harbor-tasks/office/spider2/spider2-local021",
+  "removed_skill_copy_count": 0,
+  "reference_solution": "ground_truth_artifact_copy",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "spider2-local022",
+  "source_id": "local022",
+  "path": "harbor-tasks/office/spider2/spider2-local022",
+  "removed_skill_copy_count": 0,
+  "reference_solution": "ground_truth_artifact_copy",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "spider2-local024",
+  "source_id": "local024",
+  "path": "harbor-tasks/office/spider2/spider2-local024",
+  "removed_skill_copy_count": 0,
+  "reference_solution": "ground_truth_artifact_copy",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "spider2-local025",
+  "source_id": "local025",
+  "path": "harbor-tasks/office/spider2/spider2-local025",
+  "removed_skill_copy_count": 0,
+  "reference_solution": "ground_truth_artifact_copy",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "spider2-local028",
+  "source_id": "local028",
+  "path": "harbor-tasks/office/spider2/spider2-local028",
+  "removed_skill_copy_count": 0,
+  "reference_solution": "ground_truth_artifact_copy",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "spider2-local030",
+  "source_id": "local030",
+  "path": "harbor-tasks/office/spider2/spider2-local030",
+  "removed_skill_copy_count": 0,
+  "reference_solution": "ground_truth_artifact_copy",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "spider2-local031",
+  "source_id": "local031",
+  "path": "harbor-tasks/office/spider2/spider2-local031",
+  "removed_skill_copy_count": 0,
+  "reference_solution": "ground_truth_artifact_copy",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "spider2-local032",
+  "source_id": "local032",
+  "path": "harbor-tasks/office/spider2/spider2-local032",
+  "removed_skill_copy_count": 0,
+  "reference_solution": "ground_truth_artifact_copy",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "spider2-local034",
+  "source_id": "local034",
+  "path": "harbor-tasks/office/spider2/spider2-local034",
+  "removed_skill_copy_count": 0,
+  "reference_solution": "ground_truth_artifact_copy",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "spider2-local037",
+  "source_id": "local037",
+  "path": "harbor-tasks/office/spider2/spider2-local037",
+  "removed_skill_copy_count": 0,
+  "reference_solution": "ground_truth_artifact_copy",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "spider2-local038",
+  "source_id": "local038",
+  "path": "harbor-tasks/office/spider2/spider2-local038",
+  "removed_skill_copy_count": 0,
+  "reference_solution": "ground_truth_artifact_copy",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "spider2-local039",
+  "source_id": "local039",
+  "path": "harbor-tasks/office/spider2/spider2-local039",
+  "removed_skill_copy_count": 0,
+  "reference_solution": "ground_truth_artifact_copy",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "spider2-local041",
+  "source_id": "local041",
+  "path": "harbor-tasks/office/spider2/spider2-local041",
+  "removed_skill_copy_count": 0,
+  "reference_solution": "ground_truth_artifact_copy",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "spider2-local049",
+  "source_id": "local049",
+  "path": "harbor-tasks/office/spider2/spider2-local049",
+  "removed_skill_copy_count": 0,
+  "reference_solution": "ground_truth_artifact_copy",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "spider2-local054",
+  "source_id": "local054",
+  "path": "harbor-tasks/office/spider2/spider2-local054",
+  "removed_skill_copy_count": 0,
+  "reference_solution": "ground_truth_artifact_copy",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "spider2-local055",
+  "source_id": "local055",
+  "path": "harbor-tasks/office/spider2/spider2-local055",
+  "removed_skill_copy_count": 0,
+  "reference_solution": "ground_truth_artifact_copy",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "spider2-local056",
+  "source_id": "local056",
+  "path": "harbor-tasks/office/spider2/spider2-local056",
+  "removed_skill_copy_count": 0,
+  "reference_solution": "ground_truth_artifact_copy",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "spider2-local058",
+  "source_id": "local058",
+  "path": "harbor-tasks/office/spider2/spider2-local058",
+  "removed_skill_copy_count": 0,
+  "reference_solution": "ground_truth_artifact_copy",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "spider2-local059",
+  "source_id": "local059",
+  "path": "harbor-tasks/office/spider2/spider2-local059",
+  "removed_skill_copy_count": 0,
+  "reference_solution": "ground_truth_artifact_copy",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "spider2-local065",
+  "source_id": "local065",
+  "path": "harbor-tasks/office/spider2/spider2-local065",
+  "removed_skill_copy_count": 0,
+  "reference_solution": "ground_truth_artifact_copy",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "spider2-local068",
+  "source_id": "local068",
+  "path": "harbor-tasks/office/spider2/spider2-local068",
+  "removed_skill_copy_count": 0,
+  "reference_solution": "ground_truth_artifact_copy",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "spider2-local070",
+  "source_id": "local070",
+  "path": "harbor-tasks/office/spider2/spider2-local070",
+  "removed_skill_copy_count": 0,
+  "reference_solution": "ground_truth_artifact_copy",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "spider2-local071",
+  "source_id": "local071",
+  "path": "harbor-tasks/office/spider2/spider2-local071",
+  "removed_skill_copy_count": 0,
+  "reference_solution": "ground_truth_artifact_copy",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "spider2-local074",
+  "source_id": "local074",
+  "path": "harbor-tasks/office/spider2/spider2-local074",
+  "removed_skill_copy_count": 0,
+  "reference_solution": "ground_truth_artifact_copy",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "spider2-local075",
+  "source_id": "local075",
+  "path": "harbor-tasks/office/spider2/spider2-local075",
+  "removed_skill_copy_count": 0,
+  "reference_solution": "ground_truth_artifact_copy",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "spider2-local078",
+  "source_id": "local078",
+  "path": "harbor-tasks/office/spider2/spider2-local078",
+  "removed_skill_copy_count": 0,
+  "reference_solution": "ground_truth_artifact_copy",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "spider2-local081",
+  "source_id": "local081",
+  "path": "harbor-tasks/office/spider2/spider2-local081",
+  "removed_skill_copy_count": 0,
+  "reference_solution": "ground_truth_artifact_copy",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "spider2-local085",
+  "source_id": "local085",
+  "path": "harbor-tasks/office/spider2/spider2-local085",
+  "removed_skill_copy_count": 0,
+  "reference_solution": "ground_truth_artifact_copy",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "spider2-local099",
+  "source_id": "local099",
+  "path": "harbor-tasks/office/spider2/spider2-local099",
+  "removed_skill_copy_count": 0,
+  "reference_solution": "ground_truth_artifact_copy",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "spider2-local163",
+  "source_id": "local163",
+  "path": "harbor-tasks/office/spider2/spider2-local163",
+  "removed_skill_copy_count": 0,
+  "reference_solution": "ground_truth_artifact_copy",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "spider2-local197",
+  "source_id": "local197",
+  "path": "harbor-tasks/office/spider2/spider2-local197",
+  "removed_skill_copy_count": 0,
+  "reference_solution": "ground_truth_artifact_copy",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "spider2-local199",
+  "source_id": "local199",
+  "path": "harbor-tasks/office/spider2/spider2-local199",
+  "removed_skill_copy_count": 0,
+  "reference_solution": "ground_truth_artifact_copy",
+  "runtime_validation": "oracle_run"
+ },
+ {
+  "task_id": "spider2-local301",
+  "source_id": "local301",
+  "path": "harbor-tasks/office/spider2/spider2-local301",
+  "removed_skill_copy_count": 0,
+  "reference_solution": "ground_truth_artifact_copy",
+  "runtime_validation": "oracle_run"
+ }
+]
