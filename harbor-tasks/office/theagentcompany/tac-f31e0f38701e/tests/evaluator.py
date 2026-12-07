@@ -46,8 +46,21 @@ def grade_checkpoint1():
     df_init = load_spreadsheet(INIT_FILE_PATH, sheet_name="unformatted", return_type="dataframe")
     df = load_spreadsheet(FILE_PATH, sheet_name="unformatted", return_type="dataframe")
     
+    # Local adaptation: the checkpoint only means something once the agent has
+    # actually produced the requested "formatted" sheet. Without this guard a
+    # no-op run trivially scores this checkpoint, because the source workbook
+    # already exists in the image with an untouched "unformatted" sheet.
+    if df is None:
+        return False
+    try:
+        sheetnames = openpyxl.load_workbook(FILE_PATH).sheetnames
+    except Exception:
+        return False
+    if 'formatted' not in sheetnames:
+        return False
+
     # Check if the 'unformatted' sheet remains unchanged
-    return df is not None and df_init.equals(df)
+    return df_init.equals(df)
     
 
 @grader

@@ -1,7 +1,6 @@
 # Reference status
 
 - reference_solution: handwritten_solve_sh
-- source: upstream ground-truth artifact(s) shipped with the task fixture
 - oracle_validation: 1.0
-- noop_validation: 0.25
-- notes:  noop_reward=0.25
+- noop_validation: 0.0
+- local_adaptations: checkpoint 1 requires the formatted sheet to exist before asserting the source sheet is unchanged

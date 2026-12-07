@@ -1,7 +1,6 @@
 # Reference status
 
 - reference_solution: handwritten_solve_sh
-- source: upstream ground-truth artifact(s) shipped with the task fixture
 - oracle_validation: 1.0
-- noop_validation: error
-- notes:  noop_reward=error
+- noop_validation: 0.0
+- local_adaptations: evaluate.py returns 0 when no output form exists (upstream divided by num_fields == 0)

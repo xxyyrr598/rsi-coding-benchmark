@@ -22,10 +22,10 @@ By task type and split (recorded per task in `selection/office_index.jsonl`):
 
 The four initial office skills live in `skills/` next to the coding skills.
 
-Every task scores `oracle = 1.0` in Harbor 0.27.0; 198 of 200 also score
-`nop = 0.0`. The two exceptions are named, with their causes, in
-`REFERENCE_VALIDATION.md` — the summary table there reports the two checks in
-separate columns. Tasks that cannot reach a passing oracle for reasons
+Every task scores `oracle = 1.0` and `nop = 0.0` in Harbor 0.27.0. Two
+TheAgentCompany evaluators needed a small local guard before the no-op run could
+report 0.0 instead of aborting; both are documented in `REFERENCE_VALIDATION.md`
+and under `local_adaptations` in the task `provenance.json`. Tasks that cannot reach a passing oracle for reasons
 outside the conversion are listed in `known-issues.md` and are not part of the
 counted 200.
 
@@ -89,7 +89,8 @@ harbor run -p harbor-tasks/office/osworld/osworld-357ef137 -a nop
 ## Validation state
 
 - All 200 tasks were run twice in Harbor 0.27.0 (`-a oracle` and `-a nop`, with
-  per-task image cleanup). Oracle rewards are 1.0 everywhere.
+  per-task image cleanup). Oracle rewards are 1.0 and no-op rewards are 0.0
+everywhere.
 - Reference solutions come in two kinds, recorded per task in `provenance.json`:
   - `handwritten_solve_sh` (DocOps, TheAgentCompany, and six OSWorld tasks): the
     script reads the inputs and produces the deliverable itself.

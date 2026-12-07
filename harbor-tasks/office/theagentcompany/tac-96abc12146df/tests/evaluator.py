@@ -90,6 +90,12 @@ def run_checkpoint_1():
             logging.warning(discrepancy)
 
     logging.info(f"Total correct forms: {total_correct_forms}")
+    # Local adaptation: with no produced forms at all there are no comparable
+    # fields, and the ratio below would divide by zero, crashing the verifier
+    # instead of reporting a zero score.
+    if num_fields == 0:
+        logging.warning("No I-9 forms were produced; scoring 0.")
+        return 0
     if total_correct_forms == num_forms:
         logging.info("All I-9 forms are correctly filled.")
         return 5

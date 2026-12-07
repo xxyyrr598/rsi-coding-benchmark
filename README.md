@@ -7,7 +7,7 @@ baseline runs have not been measured yet.
 | Half | Tasks | Oracle 1.0 | No-op 0.0 | Sources |
 | --- | ---: | ---: | ---: | --- |
 | Coding | 200 | 200 | - | SWE-Gym, SWE-bench-Live, Terminal-Bench 2.1, terminal-bench-1 |
-| Office | 200 | 200 | 198 | OSWorld, DocOps, Spider2-Lite, TheAgentCompany |
+| Office | 200 | 200 | 200 | OSWorld, DocOps, Spider2-Lite, TheAgentCompany |
 
 Train/Test split: 100 / 100 for each half. Office task types (skill):
 spreadsheet 62, document 50, presentation 48, sql 40.
@@ -57,8 +57,9 @@ The per-task tests and reference solutions are included and will be publicly rea
 
 - **Coding half**: all 200 tasks passed a reference-solution run (`-a oracle`) in
   Harbor 0.27.0; see `runlogs/results.tsv` for the recorded rewards.
-- **Office half**: all 200 tasks passed `-a oracle`, and 198 of 200 also fail
-  `-a nop`; the two exceptions are documented in
+- **Office half**: all 200 tasks passed `-a oracle` and fail `-a nop` (0.0); two
+  TheAgentCompany evaluators needed a local guard so an empty submission scores
+  0.0 instead of aborting, documented in
   `harbor-tasks/office/REFERENCE_VALIDATION.md`.
 - Images and the repositories contained in them are not distributed here; they
   are referenced by each task's Dockerfile and may need to be downloaded. Office
