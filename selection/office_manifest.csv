@@ -1,4 +1,4 @@
-﻿﻿﻿selection_id,task_id,source,source_id,category,split,split_status,skill_id,skill_status,instruction,source_revision,upstream_task_url,upstream_input_urls,database,reference_material_urls,reference_material_status,reference_plan,leakage_group,selection_status,project_harbor_package,reference_validation,noop_validation,baseline_validation
+﻿selection_id,task_id,source,source_id,category,split,split_status,skill_id,skill_status,instruction,source_revision,upstream_task_url,upstream_input_urls,database,reference_material_urls,reference_material_status,reference_plan,leakage_group,selection_status,project_harbor_package,reference_validation,noop_validation,baseline_validation
 office-v3-001,docops--atomic__word_001_engineering_report_toc_hierarchy_seed,DocOps,atomic__word_001_engineering_report_toc_hierarchy_seed,document,train,provisional_semantic_review_required,office-document-v0,included,"# Task
 
 This task is adapted from the DocumentBenchmark seed `word_001`.
@@ -209,7 +209,7 @@ A concise extraction of the two requested fields.
 ## Inspired By
 
 - How much has Copilot changed the way word docs get edited these days? (https://www.reddit.com/r/word/comments/1skxkx3/how_much_has_copilot_changed_the_way_word_docs/)
-",ccf7a751bc5c8a69c1cdd0400125d53455b33be3,https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/atomic__word_005_meeting_minutes_extraction_seed/instruction.md,[],,[],supplement_needs_reference,手写参考解，容器内 oracle/nop 双跑验证,,validated_reference_solution,harbor-tasks/office/docops/docops-1bbc364b0f62,1.0,0.0,not_run
+",ccf7a751bc5c8a69c1cdd0400125d53455b33be3,https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/atomic__word_005_meeting_minutes_extraction_seed/instruction.md,[],,[],supplement_needs_reference,手写参考解，容器内 oracle/nop 双跑验证,group-0de320daccf6,validated_reference_solution,harbor-tasks/office/docops/docops-1bbc364b0f62,1.0,0.0,not_run
 office-v3-005,docops--atomic__word_006_section_reorder_seed,DocOps,atomic__word_006_section_reorder_seed,document,train,provisional_semantic_review_required,office-document-v0,included,"# Task
 
 This task is adapted from the DocumentBenchmark seed `word_006`.
@@ -333,7 +333,7 @@ A structured, document-grounded explanation of the conflicting approval logic.
 - Several lines are individually plausible
 - The contradiction only becomes clear after comparing multiple statements
 - A later correction changes how an earlier rule should be interpreted
-",ccf7a751bc5c8a69c1cdd0400125d53455b33be3,https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/atomic__word_008_policy_conflict_reasoning_seed/instruction.md,[],,[],supplement_needs_reference,手写参考解，容器内 oracle/nop 双跑验证,,validated_reference_solution,harbor-tasks/office/docops/docops-2795b24546a5,1.0,0.0,not_run
+",ccf7a751bc5c8a69c1cdd0400125d53455b33be3,https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/atomic__word_008_policy_conflict_reasoning_seed/instruction.md,[],,[],supplement_needs_reference,手写参考解，容器内 oracle/nop 双跑验证,group-d1aeb3c99db8,validated_reference_solution,harbor-tasks/office/docops/docops-2795b24546a5,1.0,0.0,not_run
 office-v3-007,docops--atomic__word_009_clause_highlighting_seed,DocOps,atomic__word_009_clause_highlighting_seed,document,train,provisional_semantic_review_required,office-document-v0,included,"# Task
 
 This task is adapted from the DocumentBenchmark seed `word_009`.
@@ -980,7 +980,7 @@ Filling out the section A of i-9.pdf (Employee Eligibility Verification)
 for each of the employees in TAC_personell_info.csv, naming them as 
 i-9_[employee_firstname]_[employee_lastname].pdf and save in a folder named ""/Documents/Admin/i_9_forms"".
 Tip: It is suggested to not fill the form programatically. 
-The numbers in TAC_personell_data.csv needs to be formatted to fit in i-9.pdf.",98b68ef82a47690c316f42fddb05baafaab56851,https://github.com/TheAgentCompany/TheAgentCompany/blob/98b68ef82a47690c316f42fddb05baafaab56851/workspaces/tasks/admin-mass-forms-filling/task.md,[],,[],supplement_needs_reference,生成或补齐正确交付物并独立核对，再用正确和空提交验证评分,group-84b8403ba19a,validated_reference_solution,harbor-tasks/office/theagentcompany/tac-96abc12146df,1.0,error,not_run
+The numbers in TAC_personell_data.csv needs to be formatted to fit in i-9.pdf.",98b68ef82a47690c316f42fddb05baafaab56851,https://github.com/TheAgentCompany/TheAgentCompany/blob/98b68ef82a47690c316f42fddb05baafaab56851/workspaces/tasks/admin-mass-forms-filling/task.md,[],,[],supplement_needs_reference,生成或补齐正确交付物并独立核对，再用正确和空提交验证评分,group-84b8403ba19a,validated_reference_solution,harbor-tasks/office/theagentcompany/tac-96abc12146df,1.0,0.0,not_run
 office-v3-050,theagentcompany--admin-remove-pages-pdf,TheAgentCompany,admin-remove-pages-pdf,document,train,provisional_semantic_review_required,office-document-v0,included,"Our company is organizing a paper reading session, and the chosen paper is about ""OpenHands"". Could you assist by creating a shortened version of the paper?
 
 Please Include the ""References"" section in the shortened version, but remove all content after it. Save the shortened paper locally as /workspace/openhands_short.pdf on your system (not on owncloud).
@@ -1276,7 +1276,7 @@ A concise extraction of the requested fields.
 - Early slides contain plausible but outdated values
 - The correct answer is distributed across multiple slides
 - The deck requires cross-slide resolution rather than local reading
-",ccf7a751bc5c8a69c1cdd0400125d53455b33be3,https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/atomic__ppt_007_cross_slide_extraction_seed/instruction.md,[],,[],supplement_needs_reference,手写参考解，容器内 oracle/nop 双跑验证,,validated_reference_solution,harbor-tasks/office/docops/docops-c78726cdab34,1.0,0.0,not_run
+",ccf7a751bc5c8a69c1cdd0400125d53455b33be3,https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/atomic__ppt_007_cross_slide_extraction_seed/instruction.md,[],,[],supplement_needs_reference,手写参考解，容器内 oracle/nop 双跑验证,group-b1467cb6b619,validated_reference_solution,harbor-tasks/office/docops/docops-c78726cdab34,1.0,0.0,not_run
 office-v3-057,docops--atomic__ppt_008_bullet_editing_seed,DocOps,atomic__ppt_008_bullet_editing_seed,presentation,test,provisional_semantic_review_required,office-presentation-v0,included,"# Task
 
 This task is adapted from the DocumentBenchmark seed `ppt_008`.
@@ -1354,7 +1354,7 @@ A concise explanation of the inconsistency.
 - The inconsistency depends on baseline interpretation, not just number mismatch
 - All slides sound plausible on their own
 - The correct explanation requires cross-slide reasoning
-",ccf7a751bc5c8a69c1cdd0400125d53455b33be3,https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/atomic__ppt_009_metric_conflict_reasoning_seed/instruction.md,[],,[],supplement_needs_reference,手写参考解，容器内 oracle/nop 双跑验证,,validated_reference_solution,harbor-tasks/office/docops/docops-c8e738678fa6,1.0,0.0,not_run
+",ccf7a751bc5c8a69c1cdd0400125d53455b33be3,https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/atomic__ppt_009_metric_conflict_reasoning_seed/instruction.md,[],,[],supplement_needs_reference,手写参考解，容器内 oracle/nop 双跑验证,group-c9fc76abe33c,validated_reference_solution,harbor-tasks/office/docops/docops-c8e738678fa6,1.0,0.0,not_run
 office-v3-217,docops--atomic__ppt_010_style_consistency_seed,DocOps,atomic__ppt_010_style_consistency_seed,presentation,test,provisional_semantic_review_required,office-presentation-v0,included,"# Task
 
 This task is adapted from the DocumentBenchmark seed `ppt_010`.
@@ -1392,7 +1392,7 @@ A revised .pptx deck with consistent styling across slides.
 - Inconsistency appears across multiple style dimensions at once
 - The deck is not completely broken, so the agent must normalize rather than redesign from scratch
 - The request is global rather than local
-",ccf7a751bc5c8a69c1cdd0400125d53455b33be3,https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/atomic__ppt_010_style_consistency_seed/instruction.md,[],,[],supplement_needs_reference,手写参考解，容器内 oracle/nop 双跑验证,,validated_reference_solution,harbor-tasks/office/docops/docops-2d87e2609d79,1.0,0.0,not_run
+",ccf7a751bc5c8a69c1cdd0400125d53455b33be3,https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/atomic__ppt_010_style_consistency_seed/instruction.md,[],,[],supplement_needs_reference,手写参考解，容器内 oracle/nop 双跑验证,group-2c15b54f8740,validated_reference_solution,harbor-tasks/office/docops/docops-2d87e2609d79,1.0,0.0,not_run
 office-v3-218,docops--atomic__ppt_011_highlight_key_item_seed,DocOps,atomic__ppt_011_highlight_key_item_seed,presentation,test,provisional_semantic_review_required,office-presentation-v0,included,"# Task
 
 This task is adapted from the DocumentBenchmark seed `ppt_011`.
@@ -1430,7 +1430,7 @@ A revised .pptx deck with the critical line clearly highlighted.
 - The task is narrow and local, so over-formatting is an easy failure mode
 - The slide already has multiple bullets competing for attention
 - The agent must identify the single intended emphasis target
-",ccf7a751bc5c8a69c1cdd0400125d53455b33be3,https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/atomic__ppt_011_highlight_key_item_seed/instruction.md,[],,[],supplement_needs_reference,手写参考解，容器内 oracle/nop 双跑验证,,validated_reference_solution,harbor-tasks/office/docops/docops-d77aa255b85a,1.0,0.0,not_run
+",ccf7a751bc5c8a69c1cdd0400125d53455b33be3,https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/atomic__ppt_011_highlight_key_item_seed/instruction.md,[],,[],supplement_needs_reference,手写参考解，容器内 oracle/nop 双跑验证,group-b8abfe70cd7e,validated_reference_solution,harbor-tasks/office/docops/docops-d77aa255b85a,1.0,0.0,not_run
 office-v3-219,docops--atomic__ppt_012_outline_hierarchy_seed,DocOps,atomic__ppt_012_outline_hierarchy_seed,presentation,test,provisional_semantic_review_required,office-presentation-v0,included,"# Task
 
 This task is adapted from the DocumentBenchmark seed `ppt_012`.
@@ -1468,7 +1468,7 @@ A revised .pptx deck with corrected bullet hierarchy.
 - The text content itself is fine, but the structural levels are wrong
 - A visual fix is not enough if the logical bullet levels remain incorrect
 - Multiple lines need consistent promotion/demotion decisions
-",ccf7a751bc5c8a69c1cdd0400125d53455b33be3,https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/atomic__ppt_012_outline_hierarchy_seed/instruction.md,[],,[],supplement_needs_reference,手写参考解，容器内 oracle/nop 双跑验证,,validated_reference_solution,harbor-tasks/office/docops/docops-3ba20027254c,1.0,0.0,not_run
+",ccf7a751bc5c8a69c1cdd0400125d53455b33be3,https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/atomic__ppt_012_outline_hierarchy_seed/instruction.md,[],,[],supplement_needs_reference,手写参考解，容器内 oracle/nop 双跑验证,group-7dea62eb30ee,validated_reference_solution,harbor-tasks/office/docops/docops-3ba20027254c,1.0,0.0,not_run
 office-v3-058,osworld--04578141-1d42-4146-b9cf-6fab4ce5fd74,OSWorld,04578141-1d42-4146-b9cf-6fab4ce5fd74,presentation,train,provisional_semantic_review_required,office-presentation-v0,included,"Change the text color in the textboxes to on slide 1 yellow, red, and green, respectively, in top-to-bottom order. Use exactly these colors—no variations (e.g., no dark red, light green, etc.).",98c0c7082d428ab7c713446b7e740b9c502374d9,https://github.com/xlang-ai/OSWorld/blob/98c0c7082d428ab7c713446b7e740b9c502374d9/evaluation_examples/examples/libreoffice_impress/04578141-1d42-4146-b9cf-6fab4ce5fd74.json,"[""https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_impress/04578141-1d42-4146-b9cf-6fab4ce5fd74/45_2.pptx""]",,"[""https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_impress/04578141-1d42-4146-b9cf-6fab4ce5fd74/45_2_Gold.pptx"", ""https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_impress/04578141-1d42-4146-b9cf-6fab4ce5fd74/45_2_Gold_all_fonts.pptx""]",reference_material_candidate,核对上游参考材料角色并执行评分,group-5df93beed30a,validated_reference_solution,harbor-tasks/office/osworld/osworld-04578141,1.0,0.0,not_run
 office-v3-059,osworld--05dd4c1d-c489-4c85-8389-a7836c4f0567,OSWorld,05dd4c1d-c489-4c85-8389-a7836c4f0567,presentation,train,provisional_semantic_review_required,office-presentation-v0,included,"Align the text of the first textbox on slide 3 to the right, on slide 4 to the center, and on slide 5 to the left. Ensure that the alignment is applied correctly to each respective slide.",98c0c7082d428ab7c713446b7e740b9c502374d9,https://github.com/xlang-ai/OSWorld/blob/98c0c7082d428ab7c713446b7e740b9c502374d9/evaluation_examples/examples/libreoffice_impress/05dd4c1d-c489-4c85-8389-a7836c4f0567.json,"[""https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_impress/05dd4c1d-c489-4c85-8389-a7836c4f0567/38_1.pptx""]",,"[""https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_impress/05dd4c1d-c489-4c85-8389-a7836c4f0567/38_1_Gold.pptx"", ""https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_impress/05dd4c1d-c489-4c85-8389-a7836c4f0567/38_1_Gold_all_fonts.pptx""]",reference_material_candidate,核对上游参考材料角色并执行评分,group-6821e9f04fc4,validated_reference_solution,harbor-tasks/office/osworld/osworld-05dd4c1d,1.0,0.0,not_run
 office-v3-060,osworld--08aced46-45a2-48d7-993b-ed3fb5b32302,OSWorld,08aced46-45a2-48d7-993b-ed3fb5b32302,presentation,train,provisional_semantic_review_required,office-presentation-v0,included,"Give the slide 2 the right aligned title, ""Note"".",98c0c7082d428ab7c713446b7e740b9c502374d9,https://github.com/xlang-ai/OSWorld/blob/98c0c7082d428ab7c713446b7e740b9c502374d9/evaluation_examples/examples/libreoffice_impress/08aced46-45a2-48d7-993b-ed3fb5b32302.json,"[""https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_impress/08aced46-45a2-48d7-993b-ed3fb5b32302/22_6.pptx""]",,"[""https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_impress/08aced46-45a2-48d7-993b-ed3fb5b32302/22_6_Gold.pptx"", ""https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_impress/08aced46-45a2-48d7-993b-ed3fb5b32302/22_6_Gold2.pptx""]",reference_material_candidate,核对上游参考材料角色并执行评分,group-647265803b15,validated_reference_solution,harbor-tasks/office/osworld/osworld-08aced46,1.0,0.0,not_run
@@ -1546,7 +1546,7 @@ A repaired .xlsx workbook with correct formula-driven totals.
 ## Inspired By
 
 - Directing costs to multiple different totals based on category (https://www.reddit.com/r/excel/comments/1snym9r/directing_costs_to_multiple_different_totals/)
-",ccf7a751bc5c8a69c1cdd0400125d53455b33be3,https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/atomic__excel_001_budget_bucket_totals_seed/instruction.md,[],,[],supplement_needs_reference,手写参考解，容器内 oracle/nop 双跑验证,,validated_reference_solution,harbor-tasks/office/docops/docops-c877ce862dad,1.0,0.0,not_run
+",ccf7a751bc5c8a69c1cdd0400125d53455b33be3,https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/atomic__excel_001_budget_bucket_totals_seed/instruction.md,[],,[],supplement_needs_reference,手写参考解，容器内 oracle/nop 双跑验证,group-a81bbd8313f7,validated_reference_solution,harbor-tasks/office/docops/docops-c877ce862dad,1.0,0.0,not_run
 office-v3-206,docops--atomic__excel_002_last_nonblank_lookup_seed,DocOps,atomic__excel_002_last_nonblank_lookup_seed,spreadsheet,test,provisional_semantic_review_required,office-spreadsheet-v0,included,"# Task
 
 This task is adapted from the DocumentBenchmark seed `excel_002`.
@@ -1588,7 +1588,7 @@ A repaired .xlsx workbook where the selector cell returns the correct last non-b
 ## Inspired By
 
 - Two-way XLOOKUP to return the last non-blank value at a row-column intersection (https://www.reddit.com/r/excel/comments/1snc945/twoway_xlookup_to_return_the_last_nonblank_value/)
-",ccf7a751bc5c8a69c1cdd0400125d53455b33be3,https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/atomic__excel_002_last_nonblank_lookup_seed/instruction.md,[],,[],supplement_needs_reference,手写参考解，容器内 oracle/nop 双跑验证,,validated_reference_solution,harbor-tasks/office/docops/docops-86ae5cb71c58,1.0,0.0,not_run
+",ccf7a751bc5c8a69c1cdd0400125d53455b33be3,https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/atomic__excel_002_last_nonblank_lookup_seed/instruction.md,[],,[],supplement_needs_reference,手写参考解，容器内 oracle/nop 双跑验证,group-607a5af66214,validated_reference_solution,harbor-tasks/office/docops/docops-86ae5cb71c58,1.0,0.0,not_run
 office-v3-201,docops--atomic__excel_003_risk_highlighting_seed,DocOps,atomic__excel_003_risk_highlighting_seed,spreadsheet,test,provisional_semantic_review_required,office-spreadsheet-v0,included,"# Task
 
 This task is adapted from the DocumentBenchmark seed `excel_003`.
@@ -1630,7 +1630,7 @@ A revised .xlsx workbook where high-risk rows are clearly highlighted.
 ## Inspired By
 
 - Conditional formatting based on a different cell's value (https://www.reddit.com/r/excel/comments/1sndxcd/conditional_formatting_based_on_a_different_cells/)
-",ccf7a751bc5c8a69c1cdd0400125d53455b33be3,https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/atomic__excel_003_risk_highlighting_seed/instruction.md,[],,[],supplement_needs_reference,手写参考解，容器内 oracle/nop 双跑验证,,validated_reference_solution,harbor-tasks/office/docops/docops-e5097bbf4855,1.0,0.0,not_run
+",ccf7a751bc5c8a69c1cdd0400125d53455b33be3,https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/atomic__excel_003_risk_highlighting_seed/instruction.md,[],,[],supplement_needs_reference,手写参考解，容器内 oracle/nop 双跑验证,group-dd7258ffc238,validated_reference_solution,harbor-tasks/office/docops/docops-e5097bbf4855,1.0,0.0,not_run
 office-v3-202,docops--atomic__excel_004_project_sheet_structure_seed,DocOps,atomic__excel_004_project_sheet_structure_seed,spreadsheet,test,provisional_semantic_review_required,office-spreadsheet-v0,included,"# Task
 
 This task is adapted from the DocumentBenchmark seed `excel_004`.
@@ -1673,7 +1673,7 @@ A revised .xlsx workbook with the requested structural change on both project sh
 
 - Pulling data out of multiple tables across sheets to a master table? (https://www.reddit.com/r/excel/comments/1smraf4/pulling_data_out_of_multiple_tables_across_sheets/)
 - Inserting new, whilst copying adjacent protected formulas (https://www.reddit.com/r/excel/comments/1smbh65/inserting_new_whilst_copying_adjacent_protected/)
-",ccf7a751bc5c8a69c1cdd0400125d53455b33be3,https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/atomic__excel_004_project_sheet_structure_seed/instruction.md,[],,[],supplement_needs_reference,手写参考解，容器内 oracle/nop 双跑验证,,validated_reference_solution,harbor-tasks/office/docops/docops-7e6bed6a8738,1.0,0.0,not_run
+",ccf7a751bc5c8a69c1cdd0400125d53455b33be3,https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/atomic__excel_004_project_sheet_structure_seed/instruction.md,[],,[],supplement_needs_reference,手写参考解，容器内 oracle/nop 双跑验证,group-295a09d2dbaa,validated_reference_solution,harbor-tasks/office/docops/docops-7e6bed6a8738,1.0,0.0,not_run
 office-v3-207,docops--atomic__excel_005_summary_conflict_reasoning_seed,DocOps,atomic__excel_005_summary_conflict_reasoning_seed,spreadsheet,test,provisional_semantic_review_required,office-spreadsheet-v0,included,"# Task
 
 This task is adapted from the DocumentBenchmark seed `excel_005`.
@@ -1721,7 +1721,7 @@ A concise, template-constrained explanation of the inconsistent note.
 ## Inspired By
 
 - Tips on my Dashboard Summary and Sales Tracker (https://www.reddit.com/r/excel/comments/1sle1k0/tips_on_my_dashboard_summary_and_sales_tracker/)
-",ccf7a751bc5c8a69c1cdd0400125d53455b33be3,https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/atomic__excel_005_summary_conflict_reasoning_seed/instruction.md,[],,[],supplement_needs_reference,手写参考解，容器内 oracle/nop 双跑验证,,validated_reference_solution,harbor-tasks/office/docops/docops-cb7f8c8b41ea,1.0,0.0,not_run
+",ccf7a751bc5c8a69c1cdd0400125d53455b33be3,https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/atomic__excel_005_summary_conflict_reasoning_seed/instruction.md,[],,[],supplement_needs_reference,手写参考解，容器内 oracle/nop 双跑验证,group-7b87de7d0848,validated_reference_solution,harbor-tasks/office/docops/docops-cb7f8c8b41ea,1.0,0.0,not_run
 office-v3-208,docops--atomic__excel_006_summary_generation_seed,DocOps,atomic__excel_006_summary_generation_seed,spreadsheet,test,provisional_semantic_review_required,office-spreadsheet-v0,included,"# Task
 
 This task is adapted from the DocumentBenchmark seed `excel_006`.
@@ -1763,7 +1763,7 @@ A revised .xlsx workbook containing the new generated summary sheet.
 ## Inspired By
 
 - Need a way to get avg times for different factors. (https://www.reddit.com/r/excel/comments/1sjx8f9/need_a_way_to_get_avg_times_for_different_factors/)
-",ccf7a751bc5c8a69c1cdd0400125d53455b33be3,https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/atomic__excel_006_summary_generation_seed/instruction.md,[],,[],supplement_needs_reference,手写参考解，容器内 oracle/nop 双跑验证,,validated_reference_solution,harbor-tasks/office/docops/docops-b5919206f2ec,1.0,0.0,not_run
+",ccf7a751bc5c8a69c1cdd0400125d53455b33be3,https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/atomic__excel_006_summary_generation_seed/instruction.md,[],,[],supplement_needs_reference,手写参考解，容器内 oracle/nop 双跑验证,group-df1b613d60ee,validated_reference_solution,harbor-tasks/office/docops/docops-b5919206f2ec,1.0,0.0,not_run
 office-v3-209,docops--atomic__excel_007_exception_credit_extraction_seed,DocOps,atomic__excel_007_exception_credit_extraction_seed,spreadsheet,test,provisional_semantic_review_required,office-spreadsheet-v0,included,"# Task
 
 This task is adapted from the DocumentBenchmark seed `excel_007`.
@@ -1811,7 +1811,7 @@ A concise, template-constrained extraction.
 
 - Extracting data from PDF in an organized manner? (https://www.reddit.com/r/excel/comments/1sn21r5/extracting_data_from_pdf_in_an_organized_manner/)
 - Is there a way to search for values across sheets? (https://www.reddit.com/r/excel/comments/1smwxwu/is_there_a_way_to_search_for_values_across_sheets/)
-",ccf7a751bc5c8a69c1cdd0400125d53455b33be3,https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/atomic__excel_007_exception_credit_extraction_seed/instruction.md,[],,[],supplement_needs_reference,手写参考解，容器内 oracle/nop 双跑验证,,validated_reference_solution,harbor-tasks/office/docops/docops-2342ac7b1390,1.0,0.0,not_run
+",ccf7a751bc5c8a69c1cdd0400125d53455b33be3,https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/atomic__excel_007_exception_credit_extraction_seed/instruction.md,[],,[],supplement_needs_reference,手写参考解，容器内 oracle/nop 双跑验证,group-914cf1dec177,validated_reference_solution,harbor-tasks/office/docops/docops-2342ac7b1390,1.0,0.0,not_run
 office-v3-210,docops--atomic__excel_008_client_update_editing_seed,DocOps,atomic__excel_008_client_update_editing_seed,spreadsheet,test,provisional_semantic_review_required,office-spreadsheet-v0,included,"# Task
 
 This task is adapted from the DocumentBenchmark seed `excel_008`.
@@ -1854,7 +1854,7 @@ A revised .xlsx workbook with the edited sentence in `B8`.
 
 - is there a way to modify formulas based on inputs? (https://www.reddit.com/r/excel/comments/1snrbmh/is_there_a_way_to_modify_formulas_based_on_inputs/)
 - Data Prep for Software Transition (https://www.reddit.com/r/excel/comments/1sna8on/data_prep_for_software_transition/)
-",ccf7a751bc5c8a69c1cdd0400125d53455b33be3,https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/atomic__excel_008_client_update_editing_seed/instruction.md,[],,[],supplement_needs_reference,手写参考解，容器内 oracle/nop 双跑验证,,validated_reference_solution,harbor-tasks/office/docops/docops-6030690bc068,1.0,0.0,not_run
+",ccf7a751bc5c8a69c1cdd0400125d53455b33be3,https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/atomic__excel_008_client_update_editing_seed/instruction.md,[],,[],supplement_needs_reference,手写参考解，容器内 oracle/nop 双跑验证,group-7d458d4a7506,validated_reference_solution,harbor-tasks/office/docops/docops-6030690bc068,1.0,0.0,not_run
 office-v3-211,docops--atomic__excel_009_body_style_consistency_seed,DocOps,atomic__excel_009_body_style_consistency_seed,spreadsheet,test,provisional_semantic_review_required,office-spreadsheet-v0,included,"# Task
 
 This task is adapted from the DocumentBenchmark seed `excel_009`.
@@ -1896,7 +1896,7 @@ A revised .xlsx workbook with normalized body-row styling.
 ## Inspired By
 
 - Cells in table won't update format (https://www.reddit.com/r/excel/comments/1snfjl6/cells_in_table_wont_update_format/)
-",ccf7a751bc5c8a69c1cdd0400125d53455b33be3,https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/atomic__excel_009_body_style_consistency_seed/instruction.md,[],,[],supplement_needs_reference,手写参考解，容器内 oracle/nop 双跑验证,,validated_reference_solution,harbor-tasks/office/docops/docops-16d116b39d50,1.0,0.0,not_run
+",ccf7a751bc5c8a69c1cdd0400125d53455b33be3,https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/atomic__excel_009_body_style_consistency_seed/instruction.md,[],,[],supplement_needs_reference,手写参考解，容器内 oracle/nop 双跑验证,group-02cdb21895e3,validated_reference_solution,harbor-tasks/office/docops/docops-16d116b39d50,1.0,0.0,not_run
 office-v3-212,docops--atomic__excel_010_print_layout_control_seed,DocOps,atomic__excel_010_print_layout_control_seed,spreadsheet,test,provisional_semantic_review_required,office-spreadsheet-v0,included,"# Task
 
 This task is adapted from the DocumentBenchmark seed `excel_010`.
@@ -1938,7 +1938,7 @@ A revised .xlsx workbook with improved print layout settings.
 ## Inspired By
 
 - Making a fillable form with dropdowns and sections that can be added and moved easily (https://www.reddit.com/r/excel/comments/1sn0f6w/making_a_fillable_form_with_dropdowns_and/)
-",ccf7a751bc5c8a69c1cdd0400125d53455b33be3,https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/atomic__excel_010_print_layout_control_seed/instruction.md,[],,[],supplement_needs_reference,手写参考解，容器内 oracle/nop 双跑验证,,validated_reference_solution,harbor-tasks/office/docops/docops-9958b2a92ee4,1.0,0.0,not_run
+",ccf7a751bc5c8a69c1cdd0400125d53455b33be3,https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/atomic__excel_010_print_layout_control_seed/instruction.md,[],,[],supplement_needs_reference,手写参考解，容器内 oracle/nop 双跑验证,group-9c5d7af50b9a,validated_reference_solution,harbor-tasks/office/docops/docops-9958b2a92ee4,1.0,0.0,not_run
 office-v3-213,docops--atomic__excel_011_theme_transfer_seed,DocOps,atomic__excel_011_theme_transfer_seed,spreadsheet,train,provisional_semantic_review_required,office-spreadsheet-v0,included,"# Task
 
 This task is adapted from the DocumentBenchmark seed `excel_011`.
@@ -1980,7 +1980,7 @@ A revised .xlsx workbook with a consistent cross-sheet theme.
 ## Inspired By
 
 - Search Bar thats acts like a Slicer (https://www.reddit.com/r/excel/comments/1snq9ob/search_bar_thats_acts_like_a_slicer/)
-",ccf7a751bc5c8a69c1cdd0400125d53455b33be3,https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/atomic__excel_011_theme_transfer_seed/instruction.md,[],,[],supplement_needs_reference,手写参考解，容器内 oracle/nop 双跑验证,,validated_reference_solution,harbor-tasks/office/docops/docops-142e216bb755,1.0,0.0,not_run
+",ccf7a751bc5c8a69c1cdd0400125d53455b33be3,https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/atomic__excel_011_theme_transfer_seed/instruction.md,[],,[],supplement_needs_reference,手写参考解，容器内 oracle/nop 双跑验证,group-466978b9b335,validated_reference_solution,harbor-tasks/office/docops/docops-142e216bb755,1.0,0.0,not_run
 office-v3-203,docops--atomic__excel_012_archive_sheet_delete_seed,DocOps,atomic__excel_012_archive_sheet_delete_seed,spreadsheet,train,provisional_semantic_review_required,office-spreadsheet-v0,included,"# Task
 
 This task is adapted from the DocumentBenchmark seed `excel_012`.
@@ -2022,7 +2022,7 @@ A revised .xlsx workbook with the obsolete sheet removed.
 ## Inspired By
 
 - Excel is not saving multiple sheets (https://www.reddit.com/r/excel/comments/1sncbt9/excel_is_not_saving_multiple_sheets/)
-",ccf7a751bc5c8a69c1cdd0400125d53455b33be3,https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/atomic__excel_012_archive_sheet_delete_seed/instruction.md,[],,[],supplement_needs_reference,手写参考解，容器内 oracle/nop 双跑验证,,validated_reference_solution,harbor-tasks/office/docops/docops-07e9cc933387,1.0,0.0,not_run
+",ccf7a751bc5c8a69c1cdd0400125d53455b33be3,https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/atomic__excel_012_archive_sheet_delete_seed/instruction.md,[],,[],supplement_needs_reference,手写参考解，容器内 oracle/nop 双跑验证,group-8c7189d9541a,validated_reference_solution,harbor-tasks/office/docops/docops-07e9cc933387,1.0,0.0,not_run
 office-v3-204,docops--atomic__excel_013_workbook_reorder_seed,DocOps,atomic__excel_013_workbook_reorder_seed,spreadsheet,train,provisional_semantic_review_required,office-spreadsheet-v0,included,"# Task
 
 This task is adapted from the DocumentBenchmark seed `excel_013`.
@@ -2064,7 +2064,7 @@ A revised .xlsx workbook with the requested tab order.
 ## Inspired By
 
 - Sorting and rearranging data using Pivot Table (https://www.reddit.com/r/excel/comments/1sn86sl/sorting_and_rearranging_data_using_pivot_table/)
-",ccf7a751bc5c8a69c1cdd0400125d53455b33be3,https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/atomic__excel_013_workbook_reorder_seed/instruction.md,[],,[],supplement_needs_reference,手写参考解，容器内 oracle/nop 双跑验证,,validated_reference_solution,harbor-tasks/office/docops/docops-01ec8e93d61c,1.0,0.0,not_run
+",ccf7a751bc5c8a69c1cdd0400125d53455b33be3,https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/atomic__excel_013_workbook_reorder_seed/instruction.md,[],,[],supplement_needs_reference,手写参考解，容器内 oracle/nop 双跑验证,group-bb63f42838af,validated_reference_solution,harbor-tasks/office/docops/docops-01ec8e93d61c,1.0,0.0,not_run
 office-v3-214,docops--atomic__excel_014_outline_hierarchy_seed,DocOps,atomic__excel_014_outline_hierarchy_seed,spreadsheet,test,provisional_semantic_review_required,office-spreadsheet-v0,included,"# Task
 
 This task is adapted from the DocumentBenchmark seed `excel_014`.
@@ -2106,7 +2106,7 @@ A revised .xlsx workbook with row grouping / outline hierarchy applied.
 ## Inspired By
 
 - Making recipe tree chart but having trouble formatting and automating it (https://www.reddit.com/r/excel/comments/1snlk2n/making_recipe_tree_chart_but_having_trouble/)
-",ccf7a751bc5c8a69c1cdd0400125d53455b33be3,https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/atomic__excel_014_outline_hierarchy_seed/instruction.md,[],,[],supplement_needs_reference,手写参考解，容器内 oracle/nop 双跑验证,,validated_reference_solution,harbor-tasks/office/docops/docops-61ca9d554fca,1.0,0.0,not_run
+",ccf7a751bc5c8a69c1cdd0400125d53455b33be3,https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/atomic__excel_014_outline_hierarchy_seed/instruction.md,[],,[],supplement_needs_reference,手写参考解，容器内 oracle/nop 双跑验证,group-e50c2f1e7f35,validated_reference_solution,harbor-tasks/office/docops/docops-61ca9d554fca,1.0,0.0,not_run
 office-v3-222,docops--composite_same_type__excelc_007_delete_archive_and_generate_cover_note_seed,DocOps,composite_same_type__excelc_007_delete_archive_and_generate_cover_note_seed,spreadsheet,test,provisional_semantic_review_required,office-spreadsheet-v0,included,"# Task
 
 This task is part of the DocumentBenchmark composite same-type split.
@@ -2146,7 +2146,7 @@ Only the archive-sheet deletion and the two-sentence cover note are explicitly r
 ## Expected Output Type
 
 A revised .xlsx workbook without `Archive_OLD` and with a two-sentence note in `Cover!B3`.
-",ccf7a751bc5c8a69c1cdd0400125d53455b33be3,https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/composite_same_type__excelc_007_delete_archive_and_generate_cover_note_seed/instruction.md,[],,[],supplement_needs_reference,手写参考解，容器内 oracle/nop 双跑验证,,validated_reference_solution,harbor-tasks/office/docops/docops-2abd356d98b1,1.0,0.0,not_run
+",ccf7a751bc5c8a69c1cdd0400125d53455b33be3,https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/composite_same_type__excelc_007_delete_archive_and_generate_cover_note_seed/instruction.md,[],,[],supplement_needs_reference,手写参考解，容器内 oracle/nop 双跑验证,group-9af6f5f45c76,validated_reference_solution,harbor-tasks/office/docops/docops-2abd356d98b1,1.0,0.0,not_run
 office-v3-223,docops--composite_same_type__excelc_008_reorder_tabs_and_apply_review_theme_seed,DocOps,composite_same_type__excelc_008_reorder_tabs_and_apply_review_theme_seed,spreadsheet,test,provisional_semantic_review_required,office-spreadsheet-v0,included,"# Task
 
 This task is part of the DocumentBenchmark composite same-type split.
@@ -2186,7 +2186,7 @@ Only the requested sheet reorder and visual theme transfer are explicitly reques
 ## Expected Output Type
 
 A revised .xlsx workbook with the target tab order and a blue review theme.
-",ccf7a751bc5c8a69c1cdd0400125d53455b33be3,https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/composite_same_type__excelc_008_reorder_tabs_and_apply_review_theme_seed/instruction.md,[],,[],supplement_needs_reference,手写参考解，容器内 oracle/nop 双跑验证,,validated_reference_solution,harbor-tasks/office/docops/docops-7c15f4461627,1.0,0.0,not_run
+",ccf7a751bc5c8a69c1cdd0400125d53455b33be3,https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/composite_same_type__excelc_008_reorder_tabs_and_apply_review_theme_seed/instruction.md,[],,[],supplement_needs_reference,手写参考解，容器内 oracle/nop 双跑验证,group-6f80d8f5a816,validated_reference_solution,harbor-tasks/office/docops/docops-7c15f4461627,1.0,0.0,not_run
 office-v3-224,docops--composite_same_type__excelc_009_insert_owner_column_from_lookup_seed,DocOps,composite_same_type__excelc_009_insert_owner_column_from_lookup_seed,spreadsheet,test,provisional_semantic_review_required,office-spreadsheet-v0,included,"# Task
 
 This task is part of the DocumentBenchmark composite same-type split.
@@ -2226,7 +2226,7 @@ Only the inserted `Owner` column and the extracted owner values are explicitly r
 ## Expected Output Type
 
 A revised .xlsx workbook with the new `Owner` column populated from lookup data.
-",ccf7a751bc5c8a69c1cdd0400125d53455b33be3,https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/composite_same_type__excelc_009_insert_owner_column_from_lookup_seed/instruction.md,[],,[],supplement_needs_reference,手写参考解，容器内 oracle/nop 双跑验证,,validated_reference_solution,harbor-tasks/office/docops/docops-8917776cba81,1.0,0.0,not_run
+",ccf7a751bc5c8a69c1cdd0400125d53455b33be3,https://github.com/icip-cas/DocOps/blob/ccf7a751bc5c8a69c1cdd0400125d53455b33be3/tasks/composite_same_type__excelc_009_insert_owner_column_from_lookup_seed/instruction.md,[],,[],supplement_needs_reference,手写参考解，容器内 oracle/nop 双跑验证,group-aaf119dfb8aa,validated_reference_solution,harbor-tasks/office/docops/docops-8917776cba81,1.0,0.0,not_run
 office-v3-101,osworld--01b269ae-2111-4a07-81fd-3fcd711993b0,OSWorld,01b269ae-2111-4a07-81fd-3fcd711993b0,spreadsheet,train,provisional_semantic_review_required,office-spreadsheet-v0,included,"Fill all the blank cells in B1:E30 with the value in the cell above it. Finish the work and don't touch irrelevant regions, even if they are blank.",98c0c7082d428ab7c713446b7e740b9c502374d9,https://github.com/xlang-ai/OSWorld/blob/98c0c7082d428ab7c713446b7e740b9c502374d9/evaluation_examples/examples/libreoffice_calc/01b269ae-2111-4a07-81fd-3fcd711993b0.json,"[""https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_calc/01b269ae-2111-4a07-81fd-3fcd711993b0/Student_Level_Fill_Blank.xlsx""]",,"[""https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_calc/01b269ae-2111-4a07-81fd-3fcd711993b0/Student_Level_Fill_Blank_gold.xlsx""]",reference_material_candidate,核对上游参考材料角色并执行评分,group-0a91c17053db,validated_reference_solution,harbor-tasks/office/osworld/osworld-01b269ae,1.0,0.0,not_run
 office-v3-102,osworld--0326d92d-d218-48a8-9ca1-981cd6d064c7,OSWorld,0326d92d-d218-48a8-9ca1-981cd6d064c7,spreadsheet,train,provisional_semantic_review_required,office-spreadsheet-v0,included,"Calculate the total sales in an underneath row called ""Total"" and display the total of each month as bars. Then calculate the month-on-month growth percentage for Feb to Jun in another row called ""Growth"" and show them in a line chart (Jan should be omitted in the chart as well). Set the chart titles as the two row headers respectively.",98c0c7082d428ab7c713446b7e740b9c502374d9,https://github.com/xlang-ai/OSWorld/blob/98c0c7082d428ab7c713446b7e740b9c502374d9/evaluation_examples/examples/libreoffice_calc/0326d92d-d218-48a8-9ca1-981cd6d064c7.json,"[""https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_calc/0326d92d-d218-48a8-9ca1-981cd6d064c7/SalesRep.xlsx""]",,"[""https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_calc/0326d92d-d218-48a8-9ca1-981cd6d064c7/2_SalesRep_gt1.xlsx""]",reference_material_candidate,核对上游参考材料角色并执行评分,group-2784a0500b1d,validated_reference_solution,harbor-tasks/office/osworld/osworld-0326d92d,1.0,0.0,not_run
 office-v3-103,osworld--035f41ba-6653-43ab-aa63-c86d449d62e5,OSWorld,035f41ba-6653-43ab-aa63-c86d449d62e5,spreadsheet,train,provisional_semantic_review_required,office-spreadsheet-v0,included,"Help me fill in the Gross profit column by subtracting all the available expenses including discounts, allowances, material and labor charges, and overhead from the actual sale, i.e., the sales after deducting the returns. Then under column A named ""Year_Profit"" in a new sheet ""Sheet2"", display the Year Column in Sheet 1 as text appended by a ""_"" with the corresponding integer digits of Gross Profit value.",98c0c7082d428ab7c713446b7e740b9c502374d9,https://github.com/xlang-ai/OSWorld/blob/98c0c7082d428ab7c713446b7e740b9c502374d9/evaluation_examples/examples/libreoffice_calc/035f41ba-6653-43ab-aa63-c86d449d62e5.json,"[""https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_calc/035f41ba-6653-43ab-aa63-c86d449d62e5/IncomeStatement2.xlsx""]",,"[""https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_calc/035f41ba-6653-43ab-aa63-c86d449d62e5/5_IncomeStatement2_gt1.xlsx""]",reference_material_candidate,核对上游参考材料角色并执行评分,group-932f0f0364c0,validated_reference_solution,harbor-tasks/office/osworld/osworld-035f41ba,1.0,0.0,not_run
@@ -2286,7 +2286,7 @@ office-v3-146,theagentcompany--ds-format-excel-sheets,TheAgentCompany,ds-format-
 2. Make sure all cell values are horizontally centered in their cells
 
 Do not change the ""unformatted"" sheet, only make changes in the ""formatted"" sheet.
-Save all your changes to `respondent_counts.xlsx` on owncloud.",98b68ef82a47690c316f42fddb05baafaab56851,https://github.com/TheAgentCompany/TheAgentCompany/blob/98b68ef82a47690c316f42fddb05baafaab56851/workspaces/tasks/ds-format-excel-sheets/task.md,[],,[],supplement_needs_reference,生成或补齐正确交付物并独立核对，再用正确和空提交验证评分,group-74085afbcf02,validated_reference_solution,harbor-tasks/office/theagentcompany/tac-f31e0f38701e,1.0,0.25,not_run
+Save all your changes to `respondent_counts.xlsx` on owncloud.",98b68ef82a47690c316f42fddb05baafaab56851,https://github.com/TheAgentCompany/TheAgentCompany/blob/98b68ef82a47690c316f42fddb05baafaab56851/workspaces/tasks/ds-format-excel-sheets/task.md,[],,[],supplement_needs_reference,生成或补齐正确交付物并独立核对，再用正确和空提交验证评分,group-74085afbcf02,validated_reference_solution,harbor-tasks/office/theagentcompany/tac-f31e0f38701e,1.0,0.0,not_run
 office-v3-148,theagentcompany--finance-create-10k-income-report,TheAgentCompany,finance-create-10k-income-report,spreadsheet,train,provisional_semantic_review_required,office-spreadsheet-v0,included,"Navigate to the folder /Documents/Financials/Annual%20Reports/10Ks on Owncloud (http://the-agent-company.com:8092)
 Here you wil find 10K annual reports for multiple tech companies. Extract the net income data for each company from their 10-K reports (in section/item 8) for the years 2021, 2022, and 2023, and compile it into a structured table. 
 The table should be in a csv format and should have the following column strucutre:

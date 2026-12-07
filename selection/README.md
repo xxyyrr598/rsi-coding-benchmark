@@ -29,3 +29,22 @@ comparable.
 - `selection_status` — `validated_reference_solution` once the oracle run reached
   1.0, `candidate_not_validated` otherwise.
 - `project_harbor_package` — path of the task directory in this repository.
+
+## Consistency gate
+
+`python selection/check_selection.py` (no dependencies, Python 3.11+) is the
+pre-commit check for this directory. It fails when:
+
+- the manifest and the index disagree on the task set, `category`, `split` or
+  `skill_id`, or when either file does not hold exactly 200 rows;
+- `task.toml` (`rsi_category` / `rsi_split` / `rsi_skill`) or `provenance.json`
+  drifts from the index;
+- a `leakage_group` is empty, or any group (or any DocOps seed family after
+  prefix normalisation) straddles the train/test boundary;
+- the manifest rewards differ from `runlogs/office_ledger.tsv` (when that local
+  ledger is present);
+- the CSV carries a double BOM, or the BOM leaks into a column name;
+- an asset-manifest entry points at a task that is no longer selected.
+
+`leakage_group` is named `group-<sha256(sorted member task ids)[:12]>`; every
+task belongs to exactly one group, singletons included.
