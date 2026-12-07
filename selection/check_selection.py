@@ -13,6 +13,8 @@ and that the train/test split cannot leak:
 * manifest rewards equal the measured ledger rewards (when the ledger exists)
 * manifest CSV carries exactly one BOM and clean column names
 * every asset-manifest entry points at a live task directory
+* coding manifest: 200 rows, every ``task_package_path`` exists, the
+  train/test id lists match the ``split`` column and are 100/100
 """
 
 from __future__ import annotations
@@ -157,6 +159,24 @@ def main() -> int:
             if len(parts) > 2 and f'{parts[0]}/{parts[1]}' not in live:
                 err(f'asset-manifest entry points at a removed task: {entry["target"]}')
 
+    # ---- coding half ----
+    coding_rows = [json.loads(line) for line in (SELECTION / 'coding_manifest.jsonl').open()]
+    if len(coding_rows) != 200:
+        err(f'coding_manifest.jsonl has {len(coding_rows)} rows, expected 200')
+    for rec in coding_rows:
+        if not (ROOT / rec.get('task_package_path', '')).is_dir():
+            err(f"coding {rec.get('task_id')}: task_package_path does not exist: {rec.get('task_package_path')}")
+    train_ids = set((SELECTION / 'train_ids.txt').read_text().split())
+    test_ids = set((SELECTION / 'test_ids.txt').read_text().split())
+    if len(train_ids) != 100 or len(test_ids) != 100:
+        err(f'coding split is not 100/100: train={len(train_ids)} test={len(test_ids)}')
+    if train_ids & test_ids:
+        err(f'coding ids appear in both splits: {sorted(train_ids & test_ids)[:5]}')
+    declared = {r['task_id'] for r in coding_rows if r.get('split') == 'train'}
+    if declared != train_ids:
+        err(f'coding_manifest split column disagrees with train_ids.txt '
+            f'({len(declared ^ train_ids)} mismatches)')
+
     for note in notes:
         print(f'note: {note}')
     if errors:
@@ -166,9 +186,10 @@ def main() -> int:
         if len(errors) > 40:
             print(f'  ... and {len(errors) - 40} more')
         return 1
-    print(f'OK: {len(index)} tasks consistent '
+    print(f'OK: office {len(index)} tasks consistent '
           f'({dict(Counter(r["split"] for r in index))}, '
-          f'{len(group_splits)} leakage groups, {len(family_splits)} DocOps seed families)')
+          f'{len(group_splits)} leakage groups, {len(family_splits)} DocOps seed families); '
+          f'coding {len(coding_rows)} tasks consistent (train={len(train_ids)}, test={len(test_ids)})')
     return 0
 
 

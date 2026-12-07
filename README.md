@@ -38,9 +38,16 @@ harbor-tasks/
     └── theagentcompany/ 8  TheAgentCompany file tasks
 ```
 
-- `skills/`: three draft initial skills for the coding half and four for the
-  office half (`office-document-v0`, `office-spreadsheet-v0`,
-  `office-presentation-v0`, `office-sql-analysis-v0`).
+- `skills/`: three initial skills for the coding half and four for the office
+  half (`office-document-v0`, `office-spreadsheet-v0`,
+  `office-presentation-v0`, `office-sql-analysis-v0`). **They are deliberately
+  naive** — a few generic steps, no preservation or verification discipline — so
+  that the train-split pass rate lands in the intended 30%-60% band rather than
+  near saturation. The stronger drafts they replaced remain in git history.
+- `tools/calibrate_train.py`: measures the train pass rate of one
+  (skills, agent, model) combination with a Wilson 95% confidence interval, so
+  the skills can be tuned against a target band instead of by guesswork.
+- `selection/check_selection.py`: consistency gate (see `selection/README.md`).
 - `selection/`: source IDs, provisional splits, categories, skill mapping and
   package paths for **both** halves (`coding_manifest.*`, `office_manifest.*`),
   plus the office validation index (`office_index.jsonl`), the pinned download
@@ -90,8 +97,20 @@ harbor run -p harbor-tasks/coding/swegym/swe-gym--bokeh__bokeh-13289 \
 Replace `YOUR_MODEL_ID` with the actual model identifier accepted by your API provider. `--ak reasoning_effort=xhigh` configures the Codex agent's reasoning effort; the selected model and provider must support that setting. Use the same agent, model, reasoning effort, and initial skill version across comparable runs.
 
 Reference and unchanged-input runs were verified on a Docker host for all 400
-task directories. Model baselines are still unmeasured, so the 30%-60%
-difficulty target remains unvalidated.
+task directories. Model baselines are still unmeasured; use
+`tools/calibrate_train.py` to fill them in:
+
+```bash
+export OPENAI_API_KEY=...          # or the provider your agent needs
+python tools/calibrate_train.py --half both --agent codex --model <model> \
+    --per-category 5      # 20 tasks, first pass
+python tools/calibrate_train.py --half both --agent codex --model <model> \
+    --per-category 0      # all 200 train tasks, final check
+```
+
+The script prints per-category and overall pass rates plus the 95% CI and says
+whether the run is inside the 30%-60% band. Results land in
+`selection/baseline_runs/<tag>/results.csv`.
 
 ## Sources
 
