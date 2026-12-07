@@ -22,7 +22,8 @@ verifier_mode = "semantic-strict"
 rsi_task_id = "docops-0816bbebcf4e"
 rsi_source_id = "atomic__ppt_006_delete_outdated_slide_seed"
 rsi_split = "train"
-rsi_skill = "office-document-v0"
+rsi_skill = "office-presentation-v0"
+rsi_category = "presentation"
 
 [verifier]
 timeout_sec = 600.0

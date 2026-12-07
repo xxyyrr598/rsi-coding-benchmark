@@ -23,6 +23,7 @@ rsi_task_id = "docops-d9ea4fb290c6"
 rsi_source_id = "atomic__word_006_section_reorder_seed"
 rsi_split = "train"
 rsi_skill = "office-document-v0"
+rsi_category = "document"
 
 [verifier]
 timeout_sec = 600.0

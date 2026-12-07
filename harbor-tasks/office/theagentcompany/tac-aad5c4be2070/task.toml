@@ -6,7 +6,8 @@ split = "train"
 rsi_task_id = "tac-aad5c4be2070"
 rsi_source_id = "hr-organize-talent-info"
 rsi_split = "train"
-rsi_skill = "office-document-v0"
+rsi_skill = "office-spreadsheet-v0"
+rsi_category = "spreadsheet"
 
 [verifier]
 timeout_sec = 600

@@ -22,7 +22,8 @@ verifier_mode = "semantic-strict"
 rsi_task_id = "docops-2342ac7b1390"
 rsi_source_id = "atomic__excel_007_exception_credit_extraction_seed"
 rsi_split = "test"
-rsi_skill = "office-document-v0"
+rsi_skill = "office-spreadsheet-v0"
+rsi_category = "spreadsheet"
 
 [verifier]
 timeout_sec = 600.0

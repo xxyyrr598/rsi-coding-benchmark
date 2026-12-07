@@ -23,6 +23,7 @@ rsi_task_id = "docops-b25d49cd2dbb"
 rsi_source_id = "atomic__word_010_image_layout_seed"
 rsi_split = "test"
 rsi_skill = "office-document-v0"
+rsi_category = "document"
 
 [verifier]
 timeout_sec = 600.0

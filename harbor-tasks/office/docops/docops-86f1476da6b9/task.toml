@@ -26,6 +26,7 @@ rsi_task_id = "docops-86f1476da6b9"
 rsi_source_id = "cross_doc_docops__wordxr_004_mou_template_scope_term_and_contacts_seed"
 rsi_split = "train"
 rsi_skill = "office-document-v0"
+rsi_category = "document"
 
 [verifier]
 timeout_sec = 600.0

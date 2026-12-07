@@ -26,6 +26,7 @@ rsi_task_id = "docops-848be3232121"
 rsi_source_id = "composite_same_type__wordc_002_reorder_sections_then_generate_summary_seed"
 rsi_split = "train"
 rsi_skill = "office-document-v0"
+rsi_category = "document"
 
 [verifier]
 timeout_sec = 600.0

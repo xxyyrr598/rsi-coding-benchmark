@@ -23,6 +23,7 @@ rsi_task_id = "docops-58bc2e734a4a"
 rsi_source_id = "atomic__word_012_table_structure_seed"
 rsi_split = "train"
 rsi_skill = "office-document-v0"
+rsi_category = "document"
 
 [verifier]
 timeout_sec = 600.0

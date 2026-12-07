@@ -23,6 +23,7 @@ rsi_task_id = "docops-802b5bc41101"
 rsi_source_id = "atomic__word_004_transcript_style_consistency_seed"
 rsi_split = "train"
 rsi_skill = "office-document-v0"
+rsi_category = "document"
 
 [verifier]
 timeout_sec = 600.0

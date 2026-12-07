@@ -6,8 +6,9 @@ reference_status = "verified"
 
 rsi_task_id = "spider2-local038"
 rsi_source_id = "local038"
-rsi_split = "test"
-rsi_skill = "office-sql-v0"
+rsi_split = "train"
+rsi_skill = "office-sql-analysis-v0"
+rsi_category = "sql"
 
 [verifier]
 timeout_sec = 600

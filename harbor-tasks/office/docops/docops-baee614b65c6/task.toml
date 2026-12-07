@@ -26,6 +26,7 @@ rsi_task_id = "docops-baee614b65c6"
 rsi_source_id = "cross_doc_docops__wordxr_001_publish_minutes_from_agenda_attendance_and_motion_log_seed"
 rsi_split = "test"
 rsi_skill = "office-document-v0"
+rsi_category = "document"
 
 [verifier]
 timeout_sec = 600.0

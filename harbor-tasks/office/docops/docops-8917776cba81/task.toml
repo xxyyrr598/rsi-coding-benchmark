@@ -25,7 +25,8 @@ atomic_operations = ["C1 Extraction", "S4 Table/Sheet ops"]
 rsi_task_id = "docops-8917776cba81"
 rsi_source_id = "composite_same_type__excelc_009_insert_owner_column_from_lookup_seed"
 rsi_split = "test"
-rsi_skill = "office-document-v0"
+rsi_skill = "office-spreadsheet-v0"
+rsi_category = "spreadsheet"
 
 [verifier]
 timeout_sec = 600.0

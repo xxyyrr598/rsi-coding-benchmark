@@ -34,5 +34,5 @@
   "runtime_validation": "oracle_run",
   "category": "spreadsheet",
   "planned_skill_id": "office-spreadsheet-v0",
-  "planned_skill_status": "not_included"
+  "planned_skill_status": "included"
 }

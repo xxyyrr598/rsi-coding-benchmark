@@ -10,9 +10,22 @@ the same way as `harbor-tasks/coding/`:
 | `spider2/` | 40 | Spider2-Lite local SQLite instances |
 | `theagentcompany/` | 8 | TheAgentCompany file-based tasks |
 
+By task type and split (recorded per task in `selection/office_index.jsonl`):
+
+| Category | Skill | Train | Test | Total |
+| --- | --- | ---: | ---: | ---: |
+| `spreadsheet` | `office-spreadsheet-v0` | 26 | 36 | 62 |
+| `document` | `office-document-v0` | 27 | 23 | 50 |
+| `presentation` | `office-presentation-v0` | 22 | 26 | 48 |
+| `sql` | `office-sql-analysis-v0` | 25 | 15 | 40 |
+| **Total** | | **100** | **100** | **200** |
+
+The four initial office skills live in `skills/` next to the coding skills.
+
 Every task scores `oracle = 1.0` in Harbor 0.27.0; 198 of 200 also score
-`nop = 0.0`. The two exceptions and their causes are recorded in
-`REFERENCE_VALIDATION.md`. Tasks that cannot reach a passing oracle for reasons
+`nop = 0.0`. The two exceptions are named, with their causes, in
+`REFERENCE_VALIDATION.md` — the summary table there reports the two checks in
+separate columns. Tasks that cannot reach a passing oracle for reasons
 outside the conversion are listed in `known-issues.md` and are not part of the
 counted 200.
 

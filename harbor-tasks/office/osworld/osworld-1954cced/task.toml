@@ -7,7 +7,8 @@ reference_status = "verified"
 rsi_task_id = "osworld-1954cced"
 rsi_source_id = "1954cced-e748-45c4-9c26-9855b97fbc5e"
 rsi_split = "test"
-rsi_skill = "office-osworld-v0"
+rsi_skill = "office-spreadsheet-v0"
+rsi_category = "spreadsheet"
 
 [verifier]
 timeout_sec = 600

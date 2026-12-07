@@ -26,6 +26,7 @@ rsi_task_id = "docops-f578ab0f40d2"
 rsi_source_id = "composite_same_type__wordc_001_repair_hierarchy_and_standardize_styles_seed"
 rsi_split = "train"
 rsi_skill = "office-document-v0"
+rsi_category = "document"
 
 [verifier]
 timeout_sec = 600.0

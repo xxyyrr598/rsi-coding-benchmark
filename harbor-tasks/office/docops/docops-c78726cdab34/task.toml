@@ -22,7 +22,8 @@ verifier_mode = "semantic-strict"
 rsi_task_id = "docops-c78726cdab34"
 rsi_source_id = "atomic__ppt_007_cross_slide_extraction_seed"
 rsi_split = "test"
-rsi_skill = "office-document-v0"
+rsi_skill = "office-presentation-v0"
+rsi_category = "presentation"
 
 [verifier]
 timeout_sec = 600.0

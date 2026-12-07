@@ -7,7 +7,8 @@ reference_status = "verified"
 rsi_task_id = "osworld-04578141"
 rsi_source_id = "04578141-1d42-4146-b9cf-6fab4ce5fd74"
 rsi_split = "train"
-rsi_skill = "office-osworld-v0"
+rsi_skill = "office-presentation-v0"
+rsi_category = "presentation"
 
 [verifier]
 timeout_sec = 600

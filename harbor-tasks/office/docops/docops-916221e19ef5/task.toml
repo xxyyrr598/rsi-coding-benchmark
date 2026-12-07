@@ -26,6 +26,7 @@ rsi_task_id = "docops-916221e19ef5"
 rsi_source_id = "composite_same_type__wordc_007_delete_blank_page_and_generate_profile_seed"
 rsi_split = "test"
 rsi_skill = "office-document-v0"
+rsi_category = "document"
 
 [verifier]
 timeout_sec = 600.0

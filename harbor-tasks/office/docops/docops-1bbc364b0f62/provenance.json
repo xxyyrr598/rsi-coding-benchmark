@@ -24,5 +24,5 @@
     "Upstream base image must be obtained or rebuilt."
   ],
   "planned_skill_id": "office-document-v0",
-  "planned_skill_status": "not_included"
+  "planned_skill_status": "included"
 }

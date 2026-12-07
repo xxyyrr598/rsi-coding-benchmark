@@ -22,7 +22,8 @@ verifier_mode = "semantic-strict"
 rsi_task_id = "docops-b5919206f2ec"
 rsi_source_id = "atomic__excel_006_summary_generation_seed"
 rsi_split = "test"
-rsi_skill = "office-document-v0"
+rsi_skill = "office-spreadsheet-v0"
+rsi_category = "spreadsheet"
 
 [verifier]
 timeout_sec = 600.0

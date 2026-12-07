@@ -6,7 +6,8 @@ split = "train"
 rsi_task_id = "tac-e78081639fa7"
 rsi_source_id = "finance-expense-validation"
 rsi_split = "train"
-rsi_skill = "office-document-v0"
+rsi_skill = "office-spreadsheet-v0"
+rsi_category = "spreadsheet"
 
 [verifier]
 timeout_sec = 600

@@ -22,7 +22,8 @@ verifier_mode = "semantic-strict"
 rsi_task_id = "docops-9958b2a92ee4"
 rsi_source_id = "atomic__excel_010_print_layout_control_seed"
 rsi_split = "test"
-rsi_skill = "office-document-v0"
+rsi_skill = "office-spreadsheet-v0"
+rsi_category = "spreadsheet"
 
 [verifier]
 timeout_sec = 600.0

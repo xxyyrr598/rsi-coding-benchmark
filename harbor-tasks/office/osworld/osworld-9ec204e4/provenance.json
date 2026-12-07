@@ -18,5 +18,5 @@
   "runtime_validation": "oracle_run",
   "category": "presentation",
   "planned_skill_id": "office-presentation-v0",
-  "planned_skill_status": "not_included"
+  "planned_skill_status": "included"
 }

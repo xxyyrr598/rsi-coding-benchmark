@@ -23,6 +23,7 @@ rsi_task_id = "docops-b6bbcd4514de"
 rsi_source_id = "atomic__word_003_client_letter_editing_seed"
 rsi_split = "test"
 rsi_skill = "office-document-v0"
+rsi_category = "document"
 
 [verifier]
 timeout_sec = 600.0

@@ -23,6 +23,7 @@ rsi_task_id = "docops-1bbc364b0f62"
 rsi_source_id = "atomic__word_005_meeting_minutes_extraction_seed"
 rsi_split = "test"
 rsi_skill = "office-document-v0"
+rsi_category = "document"
 
 [verifier]
 timeout_sec = 600.0

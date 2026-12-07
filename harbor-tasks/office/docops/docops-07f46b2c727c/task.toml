@@ -26,6 +26,7 @@ rsi_task_id = "docops-07f46b2c727c"
 rsi_source_id = "composite_same_type__wordc_008_reorder_sections_and_apply_blue_heading_theme_seed"
 rsi_split = "train"
 rsi_skill = "office-document-v0"
+rsi_category = "document"
 
 [verifier]
 timeout_sec = 600.0

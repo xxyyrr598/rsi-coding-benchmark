@@ -6,7 +6,8 @@ split = "test"
 rsi_task_id = "tac-f8621c9a0c06"
 rsi_source_id = "ds-fix-table-values-and-missing-answers"
 rsi_split = "test"
-rsi_skill = "office-document-v0"
+rsi_skill = "office-spreadsheet-v0"
+rsi_category = "spreadsheet"
 
 [verifier]
 timeout_sec = 600

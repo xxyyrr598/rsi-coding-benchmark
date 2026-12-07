@@ -25,7 +25,8 @@ atomic_operations = ["S2 Reorder", "F4 Theme transfer"]
 rsi_task_id = "docops-7c15f4461627"
 rsi_source_id = "composite_same_type__excelc_008_reorder_tabs_and_apply_review_theme_seed"
 rsi_split = "test"
-rsi_skill = "office-document-v0"
+rsi_skill = "office-spreadsheet-v0"
+rsi_category = "spreadsheet"
 
 [verifier]
 timeout_sec = 600.0

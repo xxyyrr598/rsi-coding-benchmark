@@ -26,6 +26,7 @@ rsi_task_id = "docops-fce03fed532d"
 rsi_source_id = "composite_same_type__wordc_004_insert_status_column_and_formalize_notes_seed"
 rsi_split = "train"
 rsi_skill = "office-document-v0"
+rsi_category = "document"
 
 [verifier]
 timeout_sec = 600.0

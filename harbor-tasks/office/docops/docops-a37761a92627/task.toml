@@ -26,6 +26,7 @@ rsi_task_id = "docops-a37761a92627"
 rsi_source_id = "composite_same_type__wordc_010_reason_and_rewrite_summary_note_seed"
 rsi_split = "test"
 rsi_skill = "office-document-v0"
+rsi_category = "document"
 
 [verifier]
 timeout_sec = 600.0

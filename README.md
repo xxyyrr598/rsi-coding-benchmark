@@ -9,6 +9,9 @@ baseline runs have not been measured yet.
 | Coding | 200 | 200 | - | SWE-Gym, SWE-bench-Live, Terminal-Bench 2.1, terminal-bench-1 |
 | Office | 200 | 200 | 198 | OSWorld, DocOps, Spider2-Lite, TheAgentCompany |
 
+Train/Test split: 100 / 100 for each half. Office task types (skill):
+spreadsheet 62, document 50, presentation 48, sql 40.
+
 Coding task categories:
 
 | Category | Total | Train | Test | Skill |
@@ -35,7 +38,9 @@ harbor-tasks/
     └── theagentcompany/ 8  TheAgentCompany file tasks
 ```
 
-- `skills/`: three draft initial skills for the coding half.
+- `skills/`: three draft initial skills for the coding half and four for the
+  office half (`office-document-v0`, `office-spreadsheet-v0`,
+  `office-presentation-v0`, `office-sql-analysis-v0`).
 - `selection/`: source IDs, provisional splits, categories, skill mapping and
   package paths for **both** halves (`coding_manifest.*`, `office_manifest.*`),
   plus the office validation index (`office_index.jsonl`), the pinned download

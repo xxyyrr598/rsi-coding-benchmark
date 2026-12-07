@@ -26,6 +26,7 @@ rsi_task_id = "docops-492837bf4fc3"
 rsi_source_id = "composite_same_type__wordc_005_extract_fields_into_cover_table_and_highlight_seed"
 rsi_split = "train"
 rsi_skill = "office-document-v0"
+rsi_category = "document"
 
 [verifier]
 timeout_sec = 600.0

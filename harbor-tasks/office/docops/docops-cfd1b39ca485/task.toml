@@ -26,6 +26,7 @@ rsi_task_id = "docops-cfd1b39ca485"
 rsi_source_id = "composite_same_type__wordc_006_rewrite_letter_and_match_body_style_seed"
 rsi_split = "test"
 rsi_skill = "office-document-v0"
+rsi_category = "document"
 
 [verifier]
 timeout_sec = 600.0

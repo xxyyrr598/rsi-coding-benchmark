@@ -23,6 +23,7 @@ rsi_task_id = "docops-883f2724c110"
 rsi_source_id = "atomic__word_011_theme_transfer_seed"
 rsi_split = "test"
 rsi_skill = "office-document-v0"
+rsi_category = "document"
 
 [verifier]
 timeout_sec = 600.0

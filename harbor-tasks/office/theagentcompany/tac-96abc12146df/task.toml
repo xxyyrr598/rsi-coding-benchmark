@@ -5,8 +5,9 @@ split = "test"
 
 rsi_task_id = "tac-96abc12146df"
 rsi_source_id = "admin-mass-forms-filling"
-rsi_split = "test"
+rsi_split = "train"
 rsi_skill = "office-document-v0"
+rsi_category = "document"
 
 [verifier]
 timeout_sec = 600

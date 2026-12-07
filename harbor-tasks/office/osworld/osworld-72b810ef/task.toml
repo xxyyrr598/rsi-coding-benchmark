@@ -7,7 +7,8 @@ reference_status = "verified"
 rsi_task_id = "osworld-72b810ef"
 rsi_source_id = "72b810ef-4156-4d09-8f08-a0cf57e7cefe"
 rsi_split = "test"
-rsi_skill = "office-osworld-v0"
+rsi_skill = "office-document-v0"
+rsi_category = "document"
 
 [verifier]
 timeout_sec = 600

@@ -1,7 +1,7 @@
 {
   "source": "TheAgentCompany",
   "source_id": "admin-remove-pages-pdf",
-  "split": "test",
+  "split": "train",
   "upstream_revision": "98b68ef82a47690c316f42fddb05baafaab56851",
   "original_service_and_trajectory_checkpoints": "not preserved; see local instruction and selected checks",
   "warnings": [],
@@ -11,5 +11,5 @@
   "runtime_validation": "oracle_run",
   "category": "document",
   "planned_skill_id": "office-document-v0",
-  "planned_skill_status": "not_included"
+  "planned_skill_status": "included"
 }

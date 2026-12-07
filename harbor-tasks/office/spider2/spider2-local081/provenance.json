@@ -10,7 +10,7 @@
   "database_sha256": "80a1d9591da7aeaaa439ba0002023d5ab69d3f15a3d8b2ac9389dfd30543c1e7",
   "category": "sql",
   "planned_skill_id": "office-sql-analysis-v0",
-  "planned_skill_status": "not_included",
+  "planned_skill_status": "included",
   "reference_solution": "ground_truth_artifact_copy",
   "runtime_validation": "oracle_run"
 }

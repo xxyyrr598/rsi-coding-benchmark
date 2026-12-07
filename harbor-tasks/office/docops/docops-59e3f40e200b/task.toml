@@ -26,6 +26,7 @@ rsi_task_id = "docops-59e3f40e200b"
 rsi_source_id = "composite_same_type__wordc_003_find_conflict_and_highlight_evidence_seed"
 rsi_split = "test"
 rsi_skill = "office-document-v0"
+rsi_category = "document"
 
 [verifier]
 timeout_sec = 600.0
