@@ -1,0 +1,493 @@
+# Dataset manifest for rsi-coding/bench-v1
+# Add tasks using: harbor dataset add <org>/<name>
+# Publish using: harbor publish
+
+[dataset]
+name = "rsi-coding/bench-v1"
+version = "1.0.0"
+description = "RSI coding benchmark: 60 train (30 solved / 30 unsolved) + 60 test tasks drawn from SWE-Gym and SWE-bench-Live, codex + deepseek-flash at reasoning_effort=xhigh."
+keywords = []
+[[dataset.authors]]
+name = "xyr"
+
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--aiogram__aiogram-1575"
+digest = "sha256:1037259c8fcded603ef8f36e753a29d835dfccae74ca8dd02b86c843c07d25a2"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--aiogram__aiogram-1670"
+digest = "sha256:6af54105d593335e976e0c9f232aed44673a9023c265ceef6e10d04a12c7a32a"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--arviz-devs__arviz-2404"
+digest = "sha256:169de30b09f697cce28ff18d40e4192639090b8e43c6c30fd2b9115ba5ac8bb7"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--aws-cloudformation__cfn-lint-3982"
+digest = "sha256:6dcd6bb228e8bba07d1f43e074c742b7e78ea697ec5a366c7e3418bf888143e3"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--aws-cloudformation__cfn-lint-4009"
+digest = "sha256:cfb6d7d08cbbe755ff3146c33e18ecc66eacc929a45e0bcc3ca701bba22bd562"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--aws-cloudformation__cfn-lint-4051"
+digest = "sha256:03f24a570d30cf08b4b865aa473834a6a288bf53660549e03b1735509bf037a4"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--beancount__beancount-931"
+digest = "sha256:15010075b8334d1f2af00f6242d34ff13fe959d47cb68daadc3554f94e023f79"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--deepset-ai__haystack-8973"
+digest = "sha256:673a7b22df48ebeba0ab8fcca08eed950f5c45909ca1114609049c47c33bb1f2"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--deepset-ai__haystack-9132"
+digest = "sha256:e0b8454422aec9d854f80cebb0d2ed66724ac7acaca2a0c2cfe4dfa6c23e7093"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--deepset-ai__haystack-9242"
+digest = "sha256:ae13ed400c4dcb84fa79c91f000379ed88d758b320b96dbfdfb46c6cea3c8cf1"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--deepset-ai__haystack-9270"
+digest = "sha256:21f0d3b28001f5c03c0e17b4f894bc4b5eea7edc2cb2efdb0773bfbc418fab77"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--delgan__loguru-1299"
+digest = "sha256:0948772d750c09eec99095200245daaeef0a640f2481a66495f261ae51b57055"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--encode__starlette-2697"
+digest = "sha256:3ef6b23e072607bf8dacc9f4446541f4c68fb9c51c989f15eaead9fb0b836720"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--falconry__falcon-2248"
+digest = "sha256:35e6f19802fca3564cada2b11d7af68accfa4203130631ae7979990b812849f5"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--falconry__falcon-2426"
+digest = "sha256:31ea5ff3aa25cf76c6d88b0d90cd6c85b317c6cc3eb719a6f8aca700c9d8325b"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--falconry__falcon-2450"
+digest = "sha256:968210c170b44e869bcd0cd4b0904b8aa20b8f7137cb47d2272395a40bd335a4"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--feature-engine__feature_engine-856"
+digest = "sha256:7c59311d0026f66aae397983ac073511005fb1e28bf3e195773c91beac11a5f1"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--instructlab__instructlab-2540"
+digest = "sha256:89cac5f3609c4c024825b3522c4cd2e4ccb83d0ada92a13d299783f136d328ba"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--instructlab__instructlab-2789"
+digest = "sha256:3dd4ab7f0e64f26a1f57b8755e43c217d5c216af418b6a920cc0bb143dea2df1"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--instructlab__instructlab-2927"
+digest = "sha256:ac7adaca6a66e0f0e2e9b1a370bc213a78488c3c76e81e270468dd1e1acf08e1"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--instructlab__instructlab-3125"
+digest = "sha256:314496e58fc00c86fc3af49be827cba0f67aa820e2d9479e4a9745671ad78c2b"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--instructlab__instructlab-3184"
+digest = "sha256:0a9af36f935e82519e90fe5b791a3b083fab3247e3be8ac206902caab8241554"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--joke2k__faker-2099"
+digest = "sha256:54be39f4079ecc4d8197cc45230eb4f412c3232a06b8007669004d9b664def2a"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--jupyterlab__jupyter-ai-962"
+digest = "sha256:2afc3077d1f2f5f79285252ce1ef7a06ec981622e0ceba3566b75172f77db381"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--jupyterlab__jupyter-ai-989"
+digest = "sha256:361dd8024b126b61d937ed1057baa9bd8502faa82dd0e83a893f3a345e6f6f70"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--kubernetes-client__python-2303"
+digest = "sha256:f12030d3b253b24a9776a390711da08422f8b503d4c4ea9c5bbd6dfff3afc0cd"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--openai__openai-agents-python-357"
+digest = "sha256:9ff39364f8ad366e0e48e60bd404ce1ba51b5755cbd3ba0cd5d5ad9beb331954"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--pallets__flask-5626"
+digest = "sha256:179f52607ba5e829f7b7214128f12564612afee9349e1e51663c4cb867358a6c"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--pallets__flask-5637"
+digest = "sha256:da60b0f757e67139767c835c7f12d849964b45234b2c323f37ec92664e19be9e"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--privacyidea__privacyidea-4233"
+digest = "sha256:18a8917135ea7962926d87ec7bcedcc7cc83d1195440cf42fcb646130b5d421d"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--projectmesa__mesa-2418"
+digest = "sha256:29c9566bba0af954e12632068cefe16548df0fef72f65a97420a74e49ddbddb8"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--pvlib__pvlib-python-2286"
+digest = "sha256:c07a818a7cee5951d73fce147bef7f47354bef837d49d45cf52011458d3284ab"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--pwr-solaar__solaar-2745"
+digest = "sha256:da9f4a8b24ff6cdf26e49e4414b8e550bdf06faa5d1d5576b71893d2168e1161"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--pytorch__torchtune-1368"
+digest = "sha256:d09f6e7d294d719e621ca012ecc673e3ef96d0edbda10d9618212208aacf5cc5"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--run-llama__llama_deploy-397"
+digest = "sha256:e95b26b3a005647676f225206619339a0ecb40711b5c7fbce788c00da53d274b"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--sissbruecker__linkding-812"
+digest = "sha256:cf45a95384cdddd8432da8306913ea6c1f21e059844d2d291284289e7de5b380"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--sissbruecker__linkding-984"
+digest = "sha256:f9796f630db371506306d1635f6fd4ad3d3dbf6819120c0700e62e68d429291e"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--sissbruecker__linkding-995"
+digest = "sha256:7e9682f01d530d7c891c0725532f3524d34c59fb3a3cb1b54e15daec716f506d"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--theoehrly__fast-f1-701"
+digest = "sha256:f66fb3a1aedc39992316367c706f8ceeb62884af00f2e6d0fe2ebad000ba61f8"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--tox-dev__tox-3409"
+digest = "sha256:1f41412d97b21eef1b6f7518b56294ea6a7840e0437e6b68622fa1a1780712da"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--wireservice__csvkit-1274"
+digest = "sha256:c652fa30dd63016a10fe0dc17e271eb4a9563005d0f9d4b0243dac0aa5f23892"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--wireservice__csvkit-1281"
+digest = "sha256:ba276382e88170fb5e0708977a9de0b1679daa726d0493a964139c4aee55938d"
+
+[[tasks]]
+name = "rsi-coding/swe-gym--bokeh__bokeh-13800"
+digest = "sha256:923c79e9d21d411ea25918fa8ca373fc3523ce466d579c339eb2a17c78f2c1c9"
+
+[[tasks]]
+name = "rsi-coding/swe-gym--conan-io__conan-12854"
+digest = "sha256:1637c02ac8a72160617e5779d2508890caeabf4cfffcd9ea88f2018d4af82210"
+
+[[tasks]]
+name = "rsi-coding/swe-gym--conan-io__conan-13721"
+digest = "sha256:38d0abdb2a30a461da12ccfa07fa3dce203ed835e62b03db8b3bc59dafa1d102"
+
+[[tasks]]
+name = "rsi-coding/swe-gym--conan-io__conan-13729"
+digest = "sha256:4636e77d1f99193d327bbb2c9d969f7c19648aba85e34c5118acfbdfbf0d26c9"
+
+[[tasks]]
+name = "rsi-coding/swe-gym--conan-io__conan-14195"
+digest = "sha256:eeaf137cbf1422bbd6af9df477c2ebf463310ff8675d0c3683539feed93fc61a"
+
+[[tasks]]
+name = "rsi-coding/swe-gym--conan-io__conan-15422"
+digest = "sha256:84ecabd70400fd170cb17ed075dbccfcff20a116f55ddd998fcd8d0388b6d078"
+
+[[tasks]]
+name = "rsi-coding/swe-gym--dask__dask-6992"
+digest = "sha256:99655faebf8f3dd1cbee4980adda3801975b918b0851a978d35a1016e886d180"
+
+[[tasks]]
+name = "rsi-coding/swe-gym--dask__dask-7688"
+digest = "sha256:2bfd8ebf768c11ebdf148ab6e6aafb728a36e606cb14ca8af9818ed8bc7937dc"
+
+[[tasks]]
+name = "rsi-coding/swe-gym--dask__dask-8820"
+digest = "sha256:30293290b5fb2ac96a6139e6169e89bd9fc661c06ffb3fb90934996487638d31"
+
+[[tasks]]
+name = "rsi-coding/swe-gym--facebookresearch__hydra-2014"
+digest = "sha256:7f4e55ed7e795253aae6a2cba204e2b077e51c74d962722ec98b41161d26cdea"
+
+[[tasks]]
+name = "rsi-coding/swe-gym--getmoto__moto-4808"
+digest = "sha256:397612000dcccab519b683ba01f672ec09225c4d1d93c92a6ef07c75125455c2"
+
+[[tasks]]
+name = "rsi-coding/swe-gym--getmoto__moto-5444"
+digest = "sha256:3bcce87ffee45b46d4fdec11a665db203ffd2ed44f68cda6f919156cd89ecd43"
+
+[[tasks]]
+name = "rsi-coding/swe-gym--iterative__dvc-4075"
+digest = "sha256:d05039cb4693014eb3e73e8b9108d4f08cff74e0144ed926f17cbbcc39b86f28"
+
+[[tasks]]
+name = "rsi-coding/swe-gym--iterative__dvc-5888"
+digest = "sha256:298faa0d12b4063f4ca5ac8a0c262890bad9bf0e4027f669ccb7339dded63670"
+
+[[tasks]]
+name = "rsi-coding/swe-gym--modin-project__modin-6400"
+digest = "sha256:011c9d37e7ef3089af20897b83361a7347b7fdcb422d91fa0bdf7971a34a9fd6"
+
+[[tasks]]
+name = "rsi-coding/swe-gym--modin-project__modin-6648"
+digest = "sha256:542d272db518774cf619d52c857c2868fa9bd43919082cc144feea42223fc171"
+
+[[tasks]]
+name = "rsi-coding/swe-gym--pandas-dev__pandas-48540"
+digest = "sha256:435602a4db89248c18e8b6578a325037c04393095aee54ae1d45276db4cf637a"
+
+[[tasks]]
+name = "rsi-coding/swe-gym--pandas-dev__pandas-50844"
+digest = "sha256:542ad29f9a9cd38d79596f0b09d79f2f076f00a4fe1051b202edece6f785454b"
+
+[[tasks]]
+name = "rsi-coding/swe-gym--pandas-dev__pandas-57102"
+digest = "sha256:ec615dedb23a4c6959edd965fe887f3af5f5b364f6953d59bfb6de77751843bd"
+
+[[tasks]]
+name = "rsi-coding/swe-gym--project-monai__monai-2061"
+digest = "sha256:64f39080fda683205f0abf75c02f74dfc1c99680c58d30d136e5422ab8373a3d"
+
+[[tasks]]
+name = "rsi-coding/swe-gym--project-monai__monai-3378"
+digest = "sha256:9649b2e777d43c1c9752288f8c2df9b3f507c786eee4da461e896f2c0b9f3d2b"
+
+[[tasks]]
+name = "rsi-coding/swe-gym--pydantic__pydantic-9023"
+digest = "sha256:e543d2d88fe6fc8449cf9b330dfb4aeb1ad86a8b371d9a8d7476de261953e3a4"
+
+[[tasks]]
+name = "rsi-coding/swe-gym--python__mypy-11521"
+digest = "sha256:7a2ddf1b71ff5792494e902fe14df5b47b8df3a2fdb28240d47812b845a57056"
+
+[[tasks]]
+name = "rsi-coding/swe-gym--python__mypy-15271"
+digest = "sha256:376a042a7455b15543a4c15c6130f8d72e0e77b9a4bddcacaaa06b0bdba25dda"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--amoffat__sh-750"
+digest = "sha256:16a002e9ce25ad837d4b601785657ac49f899940e4c6b16e1fb72aefbd103677"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--aws-cloudformation__cfn-lint-3498"
+digest = "sha256:54ce3b69a917abd16a795c2bf28fc0828b45dba8f7d1bb5cdcd31928c0f84894"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--aws-cloudformation__cfn-lint-3563"
+digest = "sha256:54c0175d913273c2ebc8fe07f59fc8ba4c71a22b21d992416e2ad670ca2ddf6e"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--beetbox__beets-5561"
+digest = "sha256:dc65fd70ec02eb4effe54923a7a927e8f488d90dcd53bceca246649eee900587"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--berriai__litellm-10284"
+digest = "sha256:fbb42293aa94a76f2b7df21a41f1ddc82656ce40a1721f0d0383a0c45c093073"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--cyclotruc__gitingest-115"
+digest = "sha256:240ea3f615bf0cc3cb107daf88bf388e246ad6f88eb6bacc60cb9a24aa1bb8c1"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--delgan__loguru-1240"
+digest = "sha256:c78c4513b17300be8ce14745e7a0c0cf3ad442ed0a2e51f86201418a1f288dcc"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--dynaconf__dynaconf-1241"
+digest = "sha256:98cc74b89503e6a18bc3c1c8a30960f019fdb54639999af1373f3c4c89d116f3"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--encode__starlette-2812"
+digest = "sha256:570a001e8b66913d58688ba8c7fd63a9592d57ef3324bf0ab87c2e3cf2c3ed74"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--facelessuser__pymdown-extensions-2651"
+digest = "sha256:aec9dc69f9d0b7ae9b40c7e0d4b63a6d5bc5754750d3883c764b65dc531b30fd"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--ipython__ipython-14693"
+digest = "sha256:aaebaf1750b7f3dd8c78725bb93ae845fa0a6cb55a972f92ce89334a098707b8"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--jlowin__fastmcp-252"
+digest = "sha256:e59f4fadbef6ca126fe9c1cfebe200d3209de144d5dee1a356a468fe866107ce"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--jlowin__fastmcp-279"
+digest = "sha256:cf783f8e137398d11bdcb1b466c0c09d4358d7628da91bd420054439ff5f3115"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--joke2k__faker-2093"
+digest = "sha256:43c945937921bb2b2b7e281ab4eceefce1bb6ac058846b63e94cbf6c30efab32"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--koxudaxi__datamodel-code-generator-2257"
+digest = "sha256:a8cb89c9c879a38e84675712b79a86a0e38f37938989b69a8c51caf4e69097ec"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--koxudaxi__datamodel-code-generator-2259"
+digest = "sha256:f268c3f2a03d48b9d6a41c9b9f4b2709353db26d3e2cc194cfc42f952babf715"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--koxudaxi__datamodel-code-generator-2260"
+digest = "sha256:1add0c10687c978f322ea7f10ec50ca33a37ebf326017e84f7b20595b0b3aa39"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--koxudaxi__datamodel-code-generator-2334"
+digest = "sha256:5bf3c83102220299150f36a31ea971435bc28ade9ee1c9c906073bffa019dc4a"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--kozea__radicale-1766"
+digest = "sha256:f54ee7cd91702f2c050ddbb9c6951a3dd608f54d050213361ebbf6993f5e3edf"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--olofk__fusesoc-720"
+digest = "sha256:8d9978c6b12b4485e7dcbcabbe4f512772306be8508c6478875382e83a268454"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--pdm-project__pdm-3109"
+digest = "sha256:1a1145e06cde5c4d38fb08dbdec1eb214b2d8dd97f77fb5998c94f7b2023911f"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--pdm-project__pdm-3435"
+digest = "sha256:adeb2ba86ebdae90ce17043cce9b83be7fc926828be4c86f9728d727f6ac4400"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--piskvorky__smart_open-833"
+digest = "sha256:cf5847690ef58f2eea51f92f168691d7c3dc3bbeec1f8b3875cc89a647060e06"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--pvlib__pvlib-python-2190"
+digest = "sha256:25f3719b9c3346e66e96ddd2d46844d91468cbdae70f1e49c6f8f13e78c7a143"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--pvlib__pvlib-python-2291"
+digest = "sha256:a8ddcd7ea63829f3a51a4601ef8cb697ed5de495d71d256ff5d1d59e2154671b"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--pypa__twine-1188"
+digest = "sha256:cb7462e502c9f4c200681c2151ef8bdaf2997667e40c447d6249fc89f0e451a5"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--python-attrs__attrs-1372"
+digest = "sha256:c0c4119bcdec3cbcc8a42dcdfa87436d87f12e29a23f61ff3019bcebacf6d105"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--reata__sqllineage-694"
+digest = "sha256:37665782b04456d59c1ee9232952fd628477d1e2301e9e14edd9e596ced02925"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--run-llama__llama_deploy-384"
+digest = "sha256:91f496f4b54a7a6063c01f98c1c8b0f8caf3fe797a6960c34148d7d7579954e7"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--run-llama__llama_deploy-457"
+digest = "sha256:2a40958ccfa2151db5812e88fd4f5609023f110630dcaecb08d25fef3e536be5"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--theoehrly__fast-f1-699"
+digest = "sha256:360e2ba1a89262afaad16b2d14c71d32bc6f5a3ab6bcbcceb62097a6e28290bf"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--yt-dlp__yt-dlp-11425"
+digest = "sha256:cdf53653776d30081e7097dbd47e751c2fac1c63464ae5e21ca75ff531e71441"
+
+[[tasks]]
+name = "rsi-coding/swe-bench-live--yt-dlp__yt-dlp-12714"
+digest = "sha256:802b8ed9ad37755163cbd70d2cf9cd1146b0bfadbea7a52605efc06727a922b9"
+
+[[tasks]]
+name = "rsi-coding/swe-gym--conan-io__conan-12397"
+digest = "sha256:c878aaadba55f545601ead17a25b2e7378889d81205bebf068bdd34d4f017baf"
+
+[[tasks]]
+name = "rsi-coding/swe-gym--conan-io__conan-13326"
+digest = "sha256:115319b636bf95a4b1c4510ecd85bf79faf7cd2209a71f6af337cf97f364cd53"
+
+[[tasks]]
+name = "rsi-coding/swe-gym--dask__dask-7138"
+digest = "sha256:945c544cff5461f4abd5de0df89560ae95aad60744a2f6c5641f3ecbb28ecb97"
+
+[[tasks]]
+name = "rsi-coding/swe-gym--dask__dask-8597"
+digest = "sha256:412683e3a00205390fa17835a489623994475830714652ec7ea716ff0747e2f2"
+
+[[tasks]]
+name = "rsi-coding/swe-gym--dask__dask-9212"
+digest = "sha256:9972be2695809518565b4f45957049efdc0b18847a71a92d48106cd2702903c9"
+
+[[tasks]]
+name = "rsi-coding/swe-gym--facebookresearch__hydra-1006"
+digest = "sha256:be0a164ab0406e9121fa38718c6004c259fa90385b42c0a54ff083a76fba110d"
+
+[[tasks]]
+name = "rsi-coding/swe-gym--facebookresearch__hydra-1915"
+digest = "sha256:f95b2c546ebfdfbe4820f51851faf581e2ead1139e108c25c18d7a16dc263ada"
+
+[[tasks]]
+name = "rsi-coding/swe-gym--facebookresearch__hydra-2290"
+digest = "sha256:e19061fc27c8b2551a91adb6c2b2087764648177d34fb7b67054b31cf1a01f66"
+
+[[tasks]]
+name = "rsi-coding/swe-gym--facebookresearch__hydra-893"
+digest = "sha256:b1fdac75c8033f6eb5f2c7947ac82d4aa73a2c92c3c15f31e113bc1a5d7927b6"
+
+[[tasks]]
+name = "rsi-coding/swe-gym--getmoto__moto-5321"
+digest = "sha256:82f132f88c41e5c6811711ca2bc2595cc1965d9ba1e74080f9664636ee4f6f95"
+
+[[tasks]]
+name = "rsi-coding/swe-gym--getmoto__moto-5752"
+digest = "sha256:ae30541127cd0ff84e3a51cf4dcbc339e8c64f3f9e9d3758da63fc29af956fab"
+
+[[tasks]]
+name = "rsi-coding/swe-gym--getmoto__moto-5794"
+digest = "sha256:ab5d981e7c6f5de288c9e9b1b3f495fcc8911c4f6f16b9df2eba3dfed9e9bf2a"
+
+[[tasks]]
+name = "rsi-coding/swe-gym--getmoto__moto-6121"
+digest = "sha256:24ba5f43415e0472ea8ff7c793ca36cd1fa3cb2dc79716a92dfb43c89007e178"
+
+[[tasks]]
+name = "rsi-coding/swe-gym--iterative__dvc-2231"
+digest = "sha256:18f1f0eabc384dd2db9d7a649aeb6c083477ce862acdee69351a464c6d56555c"
+
+[[tasks]]
+name = "rsi-coding/swe-gym--iterative__dvc-3576"
+digest = "sha256:451ea584b67eab547fff0a4e3e77b96a970f1836cea6b375f79bc0b04c7735b8"
+
+[[tasks]]
+name = "rsi-coding/swe-gym--iterative__dvc-9212"
+digest = "sha256:7ad3c20d7644173c70ca9d8ba52cb6d96eb699f3084f4885a94107b3a01f6501"
+
+[[tasks]]
+name = "rsi-coding/swe-gym--modin-project__modin-6298"
+digest = "sha256:f59b614ab452c70ae6b6486579c03c571b39cced959f5650df1f37ed35420792"
+
+[[tasks]]
+name = "rsi-coding/swe-gym--project-monai__monai-5932"
+digest = "sha256:4973b585826c13f87292ca6c89787b16bd9bbb718b7edff8c5b8f27068087160"
+
+[[tasks]]
+name = "rsi-coding/swe-gym--pydantic__pydantic-8500"
+digest = "sha256:71f84fe7c603d5247c43b424c9571eb00278f2af63337cf138c9143be5094e68"
+
+[[tasks]]
+name = "rsi-coding/swe-gym--pydantic__pydantic-9214"
+digest = "sha256:28a4fe84eb0cd024380b22c90d4b22cc16eebb4a2303c76839e280b3d66f096d"
+
+[[tasks]]
+name = "rsi-coding/swe-gym--python__mypy-10430"
+digest = "sha256:b1b2377621b008a6c4b6920172634bb8003b7387794941089cc571cc185c32aa"
+

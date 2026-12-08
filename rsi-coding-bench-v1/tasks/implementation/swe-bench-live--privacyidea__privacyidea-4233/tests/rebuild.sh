@@ -1,0 +1,4 @@
+#!/bin/bash
+git restore --source=328e4197df16fbcfe2ac4a779c687a2ff7e1557e -- tests/testdata/ca/index.txt tests/testdata/ca/serial tests/testdata/testuser-api.sqlite tests/testdata/testuser.sqlite tests/testdata/testusercache.sqlite
+python -m pip install time-machine==2.15.0
+python -c 'from pathlib import Path; import base64; p=Path("/tmp/swe100-clock/swe100_fixture_clock.py"); p.parent.mkdir(parents=True, exist_ok=True); p.write_bytes(base64.b64decode('"'"'aW1wb3J0IG9zCmltcG9ydCBweXRlc3QKaW1wb3J0IHRpbWVfbWFjaGluZQoKQHB5dGVzdC5ob29raW1wbChob29rd3JhcHBlcj1UcnVlKQpkZWYgcHl0ZXN0X3J1bnRlc3RfcHJvdG9jb2woaXRlbSwgbmV4dGl0ZW0pOgogICAgaWYgaXRlbS5sb2NhdGlvblswXSA9PSAidGVzdHMvdGVzdF9saWJfc3Vic2NyaXB0aW9ucy5weSI6CiAgICAgICAgd2l0aCB0aW1lX21hY2hpbmUudHJhdmVsKG9zLmVudmlyb25bIlNXRTEwMF9GUkVFWkVfREFURSJdLCB0aWNrPVRydWUpOgogICAgICAgICAgICB5aWVsZAogICAgZWxzZToKICAgICAgICB5aWVsZAo='"'"'))'

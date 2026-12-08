@@ -1,0 +1,46 @@
+schema_version = "1.4"
+artifacts = []
+
+[task]
+name = "rsi-coding/swe-gym--modin-project__modin-6400"
+version = "1.0.0"
+description = "RSI coding benchmark task"
+authors = []
+keywords = []
+
+[metadata]
+benchmark = "SWE-Gym"
+benchmark_url = "https://github.com/SWE-Gym/SWE-Gym"
+author_name = "Jiayi Pan"
+author_email = "jypan@berkeley.edu"
+difficulty = "hard"
+category = "debugging"
+tags = [ "debugging", "swe-bench",]
+rsi_task_id = "swe-gym--modin-project__modin-6400"
+rsi_source_id = "modin-project__modin-6400"
+rsi_split = "test"
+rsi_category = "implementation"
+rsi_skill = "coding-implementation-v0"
+
+[verifier]
+timeout_sec = 3000.0
+collect = []
+
+[verifier.env]
+
+[agent]
+network_mode = "allowlist"
+timeout_sec = 3000.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 1800.0
+os = "linux"
+cpus = 1
+memory_mb = 8192
+storage_mb = 10240
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]
