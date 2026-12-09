@@ -1,0 +1,25 @@
+[metadata]
+source = "OSWorld"
+source_id = "6a33f9b9-0a56-4844-9c3f-96ec3ffb3ba2"
+split = "test"
+reference_status = "verified"
+
+rsi_task_id = "osworld-6a33f9b9"
+rsi_source_id = "6a33f9b9-0a56-4844-9c3f-96ec3ffb3ba2"
+rsi_split = "test"
+rsi_skill = "office-document-v0"
+rsi_category = "document"
+
+[verifier]
+timeout_sec = 600
+
+[agent]
+network_mode = "allowlist"
+timeout_sec = 1200
+
+[environment]
+build_timeout_sec = 2400
+cpus = 1
+memory_mb = 4096
+storage_mb = 10240
+gpus = 0

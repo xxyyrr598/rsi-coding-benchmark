@@ -1,0 +1,25 @@
+[metadata]
+source = "OSWorld"
+source_id = "eb303e01-261e-4972-8c07-c9b4e7a4922a"
+split = "train"
+reference_status = "verified"
+
+rsi_task_id = "osworld-eb303e01"
+rsi_source_id = "eb303e01-261e-4972-8c07-c9b4e7a4922a"
+rsi_split = "train"
+rsi_skill = "office-presentation-v0"
+rsi_category = "presentation"
+
+[verifier]
+timeout_sec = 600
+
+[agent]
+network_mode = "allowlist"
+timeout_sec = 1200
+
+[environment]
+build_timeout_sec = 2400
+cpus = 1
+memory_mb = 4096
+storage_mb = 10240
+gpus = 0

@@ -1,0 +1,24 @@
+[metadata]
+source = "TheAgentCompany"
+source_id = "hr-organize-talent-info"
+split = "train"
+
+rsi_task_id = "tac-aad5c4be2070"
+rsi_source_id = "hr-organize-talent-info"
+rsi_split = "train"
+rsi_skill = "office-spreadsheet-v0"
+rsi_category = "spreadsheet"
+
+[verifier]
+timeout_sec = 600
+
+[agent]
+network_mode = "allowlist"
+timeout_sec = 1200
+
+[environment]
+build_timeout_sec = 1200
+cpus = 1
+memory_mb = 4096
+storage_mb = 10240
+gpus = 0

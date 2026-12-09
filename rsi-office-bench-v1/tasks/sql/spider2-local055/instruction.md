@@ -1,0 +1,3 @@
+Identify the artist with the highest overall sales of albums (tie broken by alphabetical order) and the artist with the lowest overall sales of albums (tie broken by alphabetical order), then calculate the amount each customer spent specifically on those two artists’ albums. Next, compute the average spending for the customers who purchased from the top-selling artist and the average spending for the customers who purchased from the lowest-selling artist, and finally return the absolute difference between these two averages.
+
+The SQLite database is at `/workspace/database.sqlite`. Write one SQLite query to `/workspace/solution.sql`. Do not modify the database.

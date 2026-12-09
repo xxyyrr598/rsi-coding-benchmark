@@ -1,0 +1,61 @@
+half	task_id	source	category	split	agent_reward	agent_model	path
+office	docops-9057db265b66	DocOps	document	test	0	codex + deepseek-flash (reasoning_effort=xhigh)	tasks/document/docops-9057db265b66
+office	docops-cb91d5149a37	DocOps	document	test	0	codex + deepseek-flash (reasoning_effort=xhigh)	tasks/document/docops-cb91d5149a37
+office	docops-415b9ad2aead	DocOps	document	test	0	codex + deepseek-flash (reasoning_effort=xhigh)	tasks/document/docops-415b9ad2aead
+office	docops-c5751a281afe	DocOps	document	test	0	codex + deepseek-flash (reasoning_effort=xhigh)	tasks/document/docops-c5751a281afe
+office	docops-cabb4dd2c4fa	DocOps	document	test	0	codex + deepseek-flash (reasoning_effort=xhigh)	tasks/document/docops-cabb4dd2c4fa
+office	docops-e4e68f47cbe4	DocOps	document	test	0	codex + deepseek-flash (reasoning_effort=xhigh)	tasks/document/docops-e4e68f47cbe4
+office	docops-51f4a799346f	DocOps	document	test	0	codex + deepseek-flash (reasoning_effort=xhigh)	tasks/document/docops-51f4a799346f
+office	docops-e9eb9ae9f9d4	DocOps	document	test	0	codex + deepseek-flash (reasoning_effort=xhigh)	tasks/document/docops-e9eb9ae9f9d4
+office	docops-9eb9a867463f	DocOps	document	test	0	codex + deepseek-flash (reasoning_effort=xhigh)	tasks/document/docops-9eb9a867463f
+office	docops-baee614b65c6	DocOps	document	test	0	codex + deepseek-flash (reasoning_effort=xhigh)	tasks/document/docops-baee614b65c6
+office	docops-59e3f40e200b	DocOps	document	test	-	-	tasks/document/docops-59e3f40e200b
+office	docops-cfd1b39ca485	DocOps	document	test	-	-	tasks/document/docops-cfd1b39ca485
+office	docops-916221e19ef5	DocOps	document	test	-	-	tasks/document/docops-916221e19ef5
+office	osworld-0b17a146	OSWorld	document	test	-	-	tasks/document/osworld-0b17a146
+office	osworld-0e763496	OSWorld	document	test	-	-	tasks/document/osworld-0e763496
+office	osworld-185f29bd	OSWorld	document	test	-	-	tasks/document/osworld-185f29bd
+office	osworld-6a33f9b9	OSWorld	document	test	-	-	tasks/document/osworld-6a33f9b9
+office	osworld-72b810ef	OSWorld	document	test	-	-	tasks/document/osworld-72b810ef
+office	osworld-81c425f5	OSWorld	document	test	-	-	tasks/document/osworld-81c425f5
+office	osworld-8472fece	OSWorld	document	test	-	-	tasks/document/osworld-8472fece
+office	osworld-88fe4b2d	OSWorld	document	test	-	-	tasks/document/osworld-88fe4b2d
+office	osworld-936321ce	OSWorld	document	test	-	-	tasks/document/osworld-936321ce
+office	osworld-98e8e339	OSWorld	document	test	-	-	tasks/document/osworld-98e8e339
+office	osworld-e246f6d8	OSWorld	document	test	-	-	tasks/document/osworld-e246f6d8
+office	tac-f8621c9a0c06	TheAgentCompany	spreadsheet	test	-	-	tasks/spreadsheet/tac-f8621c9a0c06
+office	spider2-local017	Spider2-Lite	sql	test	-	-	tasks/sql/spider2-local017
+office	spider2-local018	Spider2-Lite	sql	test	-	-	tasks/sql/spider2-local018
+office	spider2-local028	Spider2-Lite	sql	test	-	-	tasks/sql/spider2-local028
+office	spider2-local030	Spider2-Lite	sql	test	-	-	tasks/sql/spider2-local030
+office	spider2-local031	Spider2-Lite	sql	test	-	-	tasks/sql/spider2-local031
+office	docops-a37761a92627	DocOps	document	test	-	-	tasks/document/docops-a37761a92627
+office	docops-2abd356d98b1	DocOps	spreadsheet	test	-	-	tasks/spreadsheet/docops-2abd356d98b1
+office	docops-7c15f4461627	DocOps	spreadsheet	test	-	-	tasks/spreadsheet/docops-7c15f4461627
+office	docops-8917776cba81	DocOps	spreadsheet	test	-	-	tasks/spreadsheet/docops-8917776cba81
+office	docops-dca37e0b0b20	DocOps	document	test	-	-	tasks/document/docops-dca37e0b0b20
+office	osworld-3161d64e	OSWorld	presentation	test	-	-	tasks/presentation/osworld-3161d64e
+office	osworld-358aa0a7	OSWorld	presentation	test	-	-	tasks/presentation/osworld-358aa0a7
+office	osworld-3b27600c	OSWorld	presentation	test	-	-	tasks/presentation/osworld-3b27600c
+office	osworld-550ce7e7	OSWorld	presentation	test	-	-	tasks/presentation/osworld-550ce7e7
+office	osworld-57667013	OSWorld	presentation	test	-	-	tasks/presentation/osworld-57667013
+office	osworld-5c1a6c3d	OSWorld	presentation	test	-	-	tasks/presentation/osworld-5c1a6c3d
+office	osworld-5cfb9197	OSWorld	presentation	test	-	-	tasks/presentation/osworld-5cfb9197
+office	osworld-7ae48c60	OSWorld	presentation	test	-	-	tasks/presentation/osworld-7ae48c60
+office	osworld-7dbc52a6	OSWorld	presentation	test	-	-	tasks/presentation/osworld-7dbc52a6
+office	osworld-841b50aa	OSWorld	presentation	test	-	-	tasks/presentation/osworld-841b50aa
+office	osworld-986fc832	OSWorld	presentation	test	-	-	tasks/presentation/osworld-986fc832
+office	osworld-9ec204e4	OSWorld	presentation	test	-	-	tasks/presentation/osworld-9ec204e4
+office	osworld-a53f80cd	OSWorld	presentation	test	-	-	tasks/presentation/osworld-a53f80cd
+office	osworld-af2d657a	OSWorld	presentation	test	-	-	tasks/presentation/osworld-af2d657a
+office	osworld-b8adbc24	OSWorld	presentation	test	-	-	tasks/presentation/osworld-b8adbc24
+office	osworld-ce88f674	OSWorld	presentation	test	-	-	tasks/presentation/osworld-ce88f674
+office	tac-f31e0f38701e	TheAgentCompany	spreadsheet	test	-	-	tasks/spreadsheet/tac-f31e0f38701e
+office	spider2-local032	Spider2-Lite	sql	test	-	-	tasks/sql/spider2-local032
+office	spider2-local034	Spider2-Lite	sql	test	-	-	tasks/sql/spider2-local034
+office	spider2-local037	Spider2-Lite	sql	test	-	-	tasks/sql/spider2-local037
+office	spider2-local041	Spider2-Lite	sql	test	-	-	tasks/sql/spider2-local041
+office	spider2-local049	Spider2-Lite	sql	test	-	-	tasks/sql/spider2-local049
+office	spider2-local054	Spider2-Lite	sql	test	-	-	tasks/sql/spider2-local054
+office	spider2-local055	Spider2-Lite	sql	test	-	-	tasks/sql/spider2-local055
+office	spider2-local065	Spider2-Lite	sql	test	-	-	tasks/sql/spider2-local065

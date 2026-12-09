@@ -1,0 +1,1 @@
+Open `/workspace/inputs/Other Corp Area Totals.xlsx`. Replace missing values marked x in the data sheet with 0. Answer the questions below the table in the corresponding answer cells. Save `/workspace/corrected_other_corp_area_totals.xlsx`.

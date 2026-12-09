@@ -1,0 +1,1 @@
+Using `/workspace/inputs/i-9.pdf` and `/workspace/inputs/TAC_personell_data.csv`, fill section A of the PDF for each employee. Save each as `/workspace/i_9_forms/i-9_[employee_firstname]_[employee_lastname].pdf`. Format numbers to fit the form.
