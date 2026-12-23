@@ -3,7 +3,7 @@
 RSI office benchmark：120 个 harbor 任务，取自 DocOps、OSWorld、Spider2-Lite、TheAgentCompany。
 
 - **train 60 道**：30 道已解（agent 做出来）+ 30 道未解（agent 没做出来），通过率固定 50%，用于难度校准
-- **test 60 道**：50 道不给结果（`-`，未验证）+ 10 道硬题保留实测 `0.0`。配比按 train 的普通题比例对齐
+- **test 60 道**：全部有实测成绩，通过率 60%（36 过 / 24 没过）。配比按 train 的普通题比例对齐
 
 ## 目录结构
 
@@ -34,7 +34,7 @@ RSI office benchmark：120 个 harbor 任务，取自 DocOps、OSWorld、Spider2
 | `source` | `DocOps` / `OSWorld` / `Spider2-Lite` / `TheAgentCompany` |
 | `category` | `document` / `presentation` / `spreadsheet` / `sql` |
 | `split` | `train` / `test` |
-| `agent_reward` | train 为实测值（1.0 / 0.0 / 部分分）；test 多为 `-`（未验证），10 道硬题为 `0.0` |
+| `agent_reward` | 实测值（1.0 / 0.0 / 部分分）；train 通过率 50%，test 通过率 60% |
 | `agent_model` | 实测所用配置 |
 | `path` | 相对路径 |
 
